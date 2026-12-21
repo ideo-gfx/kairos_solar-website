@@ -1,0 +1,131 @@
+/* Installed by Kairos — Figma 65:1661 */
+.projects {
+  --projects-media-bg: #131b1d;
+  --projects-rule: #2a2a2a;
+  --projects-tag-bg: rgba(23, 23, 23, .7);
+}
+.projects-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; }
+.projects-head-text { display: flex; flex-direction: column; gap: 10px; }
+.projects-heading { font-weight: 500; line-height: 1.16; }
+.projects-lead { line-height: 1.56; }
+.projects-all { flex-shrink: 0; line-height: 25px; }
+.projects-arrow { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; }
+
+.projects-grid {
+  padding-top: 36px;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px;
+}
+.projects-card { margin: 0; display: flex; flex-direction: column; }
+
+/* Media: 557.328 × 318.172 frame; artwork is 557.328 × 394.531, offset −38.17px (bleeds top & bottom for parallax) */
+.projects-media {
+  position: relative; overflow: hidden;
+  aspect-ratio: 557.328 / 318.172;
+  background: var(--projects-media-bg);
+}
+.projects-zoom { position: absolute; inset: 0; transition: transform .9s var(--ease); }
+.projects-card:hover .projects-zoom,
+.projects-card:focus-within .projects-zoom { transform: scale(1.04); }
+.projects-art {
+  position: absolute; left: 0; width: 100%;
+  top: -11.997%;      /* 38.17 / 318.172 */
+  height: 124.0%;     /* 394.531 / 318.172 */
+  overflow: hidden;
+}
+.projects-layer { position: absolute; display: block; }
+.projects-layer > img,
+.projects-pad > img,
+.projects-flip > img,
+.projects-flip { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; display: block; }
+.projects-pad { position: absolute; display: block; }
+.projects-pad > img { position: absolute; }
+
+.projects-tag {
+  position: absolute; left: 14px; bottom: 12px;
+  padding: 3px 8px; background: var(--projects-tag-bg);
+  color: var(--muted); font-size: 11px; line-height: 17.16px; letter-spacing: 1.5px; text-transform: uppercase;
+}
+
+.projects-caption {
+  display: flex; flex-direction: column; gap: 8px;
+  padding: 26px 0; border-bottom: 1px solid var(--projects-rule);
+}
+.projects-eyebrow { color: var(--accent); font-size: 14px; line-height: 24px; letter-spacing: 2px; text-transform: uppercase; font-weight: 500; }
+.projects-title { font-size: clamp(22px, 1.56vw, 30px); line-height: 1.33; font-weight: 500; color: var(--text); }
+.projects-text { color: var(--muted); font-size: clamp(15px, .94vw, 18px); line-height: 1.56; }
+
+/* ---- Layer geometry (inset: top right bottom left, % of artwork box) ---- */
+.projects-bg { inset: 0 -11.94%; }
+/* card 1 */
+.projects-c1-sunglow { inset: 28.13% -18.58% -3.12% 65.49%; }
+.projects-c1-sun { inset: 51.87% -1.76% 20.63% 82.3%; }
+.projects-c1-rail { inset: 37.5% -11.94% 21.87% -11.94%; }
+.projects-c1-floor { inset: 73.75% -11.94% 0 -11.94%; }
+.projects-c1-ledge { inset: 71.25% -11.94% 25.63% -11.94%; }
+.projects-c1-pipe { inset: 46.87% 19.91% 38.75% 21.24%; }
+.projects-pad--c1-pipe { inset: -5.43% 0; }
+.projects-c1-unit-a { inset: 44.38% 74.33% 26.56% -1.76%; }
+.projects-c1-unit-b { inset: 44.38% 43.36% 26.56% 29.21%; }
+.projects-c1-tank-a { inset: 30% 23.81% 26.23% 64.16%; }
+.projects-c1-tank-b { inset: 30% 8.76% 26.23% 79.2%; }
+.projects-c1-line { inset: 81.87% -11.94% 9.38% -11.94%; }
+.projects-pad--c1-line { inset: -3.57% 0; }
+/* card 2 */
+.projects-c2-sunglow { inset: 25% -23% 0 69.91%; }
+.projects-c2-palm-a { inset: -6.46% -19.82% 18.12% 70.97%; }
+.projects-c2-palm-b { inset: 20.67% -22.26% 17.5% 88.07%; }
+.projects-flip { transform: scaleX(-1); }
+.projects-c2-wall { inset: 0 23.45% 17.5% -11.94%; }
+.projects-c2-window, .projects-c2-window-frame { inset: 16.25% 76.99% 53.75% -3.53%; }
+.projects-c2-sill { inset: 46.25% 75.22% 51.25% -5.3%; }
+.projects-c2-eave { inset: 0 16.82% 90.62% -11.94%; }
+.projects-c2-ground { inset: 81.87% -11.94% 0 -11.94%; }
+.projects-c2-pipe { inset: 9.38% 38.94% 40.63% 41.15%; }
+.projects-pad--c2-pipe { inset: 0 -2.78% -1.56% -2.78%; }
+.projects-c2-unit { inset: 46.87% 57.08% 16.56% 8.41%; }
+.projects-c2-tank { inset: 28.13% 31.42% 17.16% 53.54%; }
+/* card 3 */
+.projects-c3-glow { inset: -8.12% -14.15% 26.88% 56.64%; }
+.projects-c3-sun { inset: 18.13% 4.43% 53.13% 75.22%; }
+.projects-c3-tank { inset: 5.63% -4.42% 67.5% 66.37%; }
+.projects-pad--c3-tank { inset: -1.74% -.87%; }
+.projects-c3-roof { inset: 62.5% -11.94% 0 -11.94%; }
+.projects-c3-roof-shade { inset: 61.25% -11.94% 0 -11.94%; }
+.projects-c3-roof-edge { inset: 61.25% -11.94% 26.25% -11.94%; }
+.projects-pad--c3-roof-edge { inset: -2.49% 0; }
+.projects-c3-collector { inset: 8.23% 26.43% 23.75% 18.07%; }
+.projects-rot {
+  position: absolute; left: 50%; top: 50%;
+  width: 94.62%; height: 92.62%;
+  transform: translate(-50%, -50%) rotate(-4deg);
+}
+.projects-pad--c3-collector { inset: 0 -.24% -1.39% 0; }
+
+/* ---- Motion ---- */
+/* Fan overlay sits exactly on the flattened fan disc of each outdoor unit */
+.projects-fan {
+  position: absolute; overflow: visible;
+  left: 10.5%; top: 16.667%; width: 53.006%; height: 70.666%;
+}
+.projects-fan-rotor { transform-origin: 40.5134px 40.5134px; animation: projects-spin 5s linear infinite; }
+.projects-fan--slow .projects-fan-rotor { animation-duration: 6.5s; animation-delay: -1.3s; }
+.projects-card:hover .projects-fan-rotor { animation-duration: 1.8s; }
+@keyframes projects-spin { to { transform: rotate(360deg); } }
+
+.sun-pulse { animation: projects-pulse 4.5s ease-in-out infinite; transform-origin: center; }
+@keyframes projects-pulse { 0%, 100% { opacity: .75; transform: scale(.94); } 50% { opacity: 1; transform: scale(1.06); } }
+.projects-c3-sun { animation: projects-sun 4.5s ease-in-out infinite; }
+@keyframes projects-sun { 0%, 100% { filter: brightness(1); } 50% { filter: brightness(1.12); } }
+
+.palm-sway { transform-origin: 50% 100%; animation: projects-sway 7s ease-in-out infinite; }
+.palm-sway--late { animation-delay: -2.5s; animation-duration: 8.5s; }
+@keyframes projects-sway { 0%, 100% { transform: rotate(-1.2deg); } 50% { transform: rotate(1.2deg); } }
+
+/* ---- Responsive ---- */
+@media (max-width: 1024px) {
+  .projects-head { flex-direction: column; align-items: flex-start; }
+  .projects-grid { grid-template-columns: 1fr; gap: 12px; padding-top: 28px; }
+}
+@media (max-width: 640px) {
+  .projects-caption { padding: 20px 0; gap: 6px; }
+}

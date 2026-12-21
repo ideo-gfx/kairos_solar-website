@@ -1,0 +1,133 @@
+/* Section: Where do you need hot water? (Figma 65:466) */
+.need {
+  --need-card: #2a2a2a;
+  --need-art-bg: #131b1d;
+  --need-title: 500 clamp(36px, 3.33vw, 64px) / 1.16 var(--font);
+}
+
+.need-title { font: var(--need-title); text-wrap: balance; }
+
+.need-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 34px;
+}
+
+/* Card */
+.need-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--need-card);
+  border: 1px solid var(--need-card);
+  color: var(--text);
+  text-decoration: none;
+  overflow: hidden;
+  transition: opacity .8s var(--ease), transform .5s var(--ease), border-color .35s var(--ease), box-shadow .5s var(--ease);
+}
+.need-card.reveal.is-in:hover,
+.need-card.reveal.is-in:focus-visible {
+  transform: translateY(-6px);
+  border-color: rgba(255, 202, 85, .45);
+  box-shadow: 0 24px 48px -24px rgba(0, 0, 0, .8), 0 0 0 1px rgba(255, 202, 85, .12);
+}
+
+/* Illustration: 844 x 208 window onto an 844 x 257.906 scene offset by -24.95px */
+.need-art {
+  position: relative;
+  aspect-ratio: 844 / 208;
+  background: var(--need-art-bg);
+  overflow: hidden;
+}
+.need-scene {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  top: -12%;            /* -24.95 / 208 */
+  aspect-ratio: 844 / 257.906;
+  overflow: hidden;
+}
+.need-layer { position: absolute; inset: 0; }
+/* Each layer is placed with the design's own insets (% of the 844 x 257.906 scene). */
+.need-l {
+  position: absolute;
+  top: var(--t);
+  left: var(--l);
+  width: calc(100% - var(--l) - var(--r));
+  height: calc(100% - var(--t) - var(--b));
+  max-width: none;
+  transform: scaleX(var(--flip, 1));
+}
+.need-flip { --flip: -1; }
+
+.need-sky { transition: transform 1.2s var(--ease); }
+.need-card:hover .need-sky { transform: scale(1.04); }
+
+/* Ambient motion */
+.need-halo { animation: need-halo 6s ease-in-out infinite; transform-origin: 50% 50%; }
+.need-sun { animation: need-sun 9s ease-in-out infinite; }
+.need-sway { transform-origin: 50% 100%; animation: need-sway 7s ease-in-out infinite; }
+.need-sway--slow { animation-duration: 10s; animation-delay: -3s; }
+.need-house { animation: need-house 5s ease-in-out infinite; }
+.need-win { animation: need-win 4.5s ease-in-out infinite; }
+.need-win--b { animation-delay: -1.6s; }
+.need-win--c { animation-delay: -3s; animation-duration: 6s; }
+
+@keyframes need-halo { 0%, 100% { opacity: .85; transform: scale(1); } 50% { opacity: 1; transform: scale(1.06); } }
+@keyframes need-sun { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3%); } }
+@keyframes need-sway {
+  0%, 100% { transform: scaleX(var(--flip, 1)) rotate(0deg); }
+  50% { transform: scaleX(var(--flip, 1)) rotate(1.4deg); }
+}
+@keyframes need-house {
+  0%, 100% { filter: drop-shadow(0 0 0 rgba(255, 202, 85, 0)); }
+  50% { filter: drop-shadow(0 0 6px rgba(255, 202, 85, .22)); }
+}
+@keyframes need-win {
+  0%, 100% { filter: drop-shadow(0 0 0 rgba(255, 202, 85, 0)) brightness(1); }
+  50% { filter: drop-shadow(0 0 5px rgba(255, 202, 85, .55)) brightness(1.06); }
+}
+
+/* Body */
+.need-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 11px;
+  padding: 28px 30px;
+}
+.need-name { font-size: clamp(24px, 1.56vw, 30px); line-height: 1.33; font-weight: 500; }
+.need-text { color: var(--muted); font-size: clamp(15px, .94vw, 18px); line-height: 1.56; }
+.need-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--accent);
+  font-size: 15px;
+  line-height: 25px;
+  font-weight: 500;
+}
+.need-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  transition: transform .3s var(--ease);
+}
+.need-card:hover .need-arrow { transform: translateX(5px); }
+
+@media (max-width: 1024px) {
+  .need-body { padding: 24px; }
+}
+@media (max-width: 760px) {
+  .need-grid { grid-template-columns: 1fr; margin-top: 26px; }
+}
+@media (max-width: 640px) {
+  .need-art { aspect-ratio: 844 / 300; }
+  .need-scene { height: 124%; width: auto; left: 50%; transform: translateX(-50%); }
+  .need-body { padding: 20px; gap: 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .need-card:hover .need-sky { transform: none; }
+}

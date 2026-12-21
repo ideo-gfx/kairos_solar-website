@@ -1,0 +1,22 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon" clip-path="url(#clip0_0_250)">
+<path id="Vector" d="M960 1370C1247.19 1370 1480 1137.19 1480 850C1480 562.812 1247.19 330 960 330C672.812 330 440 562.812 440 850C440 1137.19 672.812 1370 960 1370Z" fill="url(#paint0_radial_0_250)"/>
+<path id="Vector_2" d="M1240 850C1240 1004.64 1114.64 1130 960 1130C805.36 1130 680 1004.64 680 850C680 695.36 805.36 570 960 570C1114.64 570 1240 695.36 1240 850Z" stroke="#FFCA55" stroke-opacity="0.16"/>
+<path id="Vector_3" d="M1320 850C1320 1048.82 1158.82 1210 960 1210C761.177 1210 600 1048.82 600 850C600 651.177 761.177 490 960 490C1158.82 490 1320 651.177 1320 850Z" stroke="#FFCA55" stroke-opacity="0.09"/>
+<path id="Vector_4" d="M960 1040C1064.93 1040 1150 954.934 1150 850C1150 745.066 1064.93 660 960 660C855.066 660 770 745.066 770 850C770 954.934 855.066 1040 960 1040Z" fill="url(#paint1_radial_0_250)"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_250" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 850) scale(520)">
+<stop stop-color="#FFCA55" stop-opacity="0.5"/>
+<stop offset="1" stop-color="#FFCA55" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint1_radial_0_250" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 850) scale(190)">
+<stop stop-color="#FFF0BF"/>
+<stop offset="0.55" stop-color="#FFCA55"/>
+<stop offset="1" stop-color="#F2993A"/>
+</radialGradient>
+<clipPath id="clip0_0_250">
+<rect width="1920" height="1080" fill="white"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,135 @@
+/* Section: Why heat pumps? (Figma 65:868) */
+.why {
+  --why-panel: #1c1c1c;
+  --why-rule: #2a2a2a;
+  --why-heat: #ffca55;
+  --why-return: #8fa3a8;
+  --why-label: #cfcfcb;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 840fr) minmax(0, 802fr);
+  column-gap: clamp(32px, 3.65vw, 70px);
+  align-items: center;
+}
+
+/* ---------- Diagram: 840 x 490 window onto an 840 x 607.594 stage (offset -58.797) ---------- */
+.why-art {
+  position: relative;
+  margin: 11.3px 0;
+  aspect-ratio: 840 / 490;
+  background: var(--why-panel);
+  overflow: hidden;
+  container-type: inline-size;
+}
+.why-stage {
+  position: absolute;
+  left: 0;
+  top: -12%;               /* -58.797 / 490 */
+  width: 100%;
+  height: 124%;            /* 607.594 / 490 */
+}
+.why-stage > * { position: absolute; display: block; max-width: none; }
+.why-stage img { margin: 0; }
+
+.why-dots { left: -11.881%; top: -11.265%; width: 124.354%; height: 118.449%; }
+.why-dots img, .why-sparkles img { width: 100%; height: 100%; }
+.why-glow {
+  left: 10.143%; top: 2.449%; width: 73.81%; height: 102.04%;
+  animation: why-glow 5s ease-in-out infinite;
+}
+.why-sparkles { inset: 0; }
+.why-sparkles img { animation: why-twinkle 4s ease-in-out infinite; }
+
+.why-air    { left: 5.536%;  top: 43.005%; width: 18.791%; height: 19.585%; }
+.why-ground { left: 27.381%; top: 71.396%; width: 67.857%; height: .329%; }
+.why-pump   { left: 27.619%; top: 34.364%; width: 35.714%; height: 37.031%; }
+.why-fan    { left: 31.369%; top: 40.537%; width: 18.929%; height: 26.169%; overflow: visible; }
+.why-out    { left: 83.631%; top: 18.647%; width: 11.845%; height: 6.83%; }
+.why-tank   { left: 77.381%; top: 23.831%; width: 13.333%; height: 47.466%; }
+.why-tank-led {
+  left: 83.298%; top: 43.532%; width: 1.5%; height: 2.074%;
+  border-radius: 50%;
+  animation: why-led 2.4s ease-in-out infinite;
+}
+
+/* Pipes: same geometry and colours as the design's dashed pipe vectors; dashes flow pump -> tank (heat) and back (return). */
+.why-flow { left: 63.333%; width: 14.048%; height: 1.152%; overflow: visible; }
+.why-flow--heat   { top: 45.638%; stroke: var(--why-heat); }
+.why-flow--return { top: 61.439%; stroke: var(--why-return); }
+.why-flow line {
+  stroke-width: 7;
+  stroke-dasharray: 10.7273 12.8727;
+  stroke-dashoffset: 5.3636;
+  animation: why-flow-r 1.4s linear infinite;
+}
+.why-flow--return line { animation-name: why-flow-l; animation-duration: 2s; }
+
+/* Air: a brightness wave runs through the dashed arrows in the direction of flow. */
+.why-air {
+  -webkit-mask: linear-gradient(90deg, rgba(0,0,0,.35) 0 30%, #000 45%, rgba(0,0,0,.35) 60% 100%) 0 0 / 300% 100%;
+          mask: linear-gradient(90deg, rgba(0,0,0,.35) 0 30%, #000 45%, rgba(0,0,0,.35) 60% 100%) 0 0 / 300% 100%;
+  animation: why-air 2.6s linear infinite;
+}
+.why-out { animation: why-pulse 2.4s ease-in-out infinite; }
+
+.why-fan-blades {
+  transform-box: view-box;
+  transform-origin: 111px 117px;
+  animation: why-spin 2.8s linear infinite;
+}
+.why-fan-hub { filter: drop-shadow(0 0 4px rgba(255, 202, 85, .6)); }
+
+/* Labels (12px at 840px wide; scale with the diagram) */
+.why-label {
+  font-size: max(9px, 1.4286cqw);
+  line-height: 1.25;
+  white-space: nowrap;
+  color: var(--why-label);
+  letter-spacing: .01em;
+}
+.why-label--accent, .why-label--heat, .why-label--out { color: var(--accent); }
+.why-label--air    { left: 5.714%;  top: 36.665%; }
+.why-label--heat   { left: 66.19%;  top: 41.606%; }
+.why-label--return { left: 65.238%; top: 64.647%; }
+.why-label--out    { left: 77.381%; top: 14.285%; }
+.why-label--pump   { left: 27.619%; top: 75.51%; }
+.why-label--tank   { left: 72.619%; top: 75.51%; }
+
+@keyframes why-spin { to { transform: rotate(360deg); } }
+@keyframes why-flow-r { from { stroke-dashoffset: 5.3636; } to { stroke-dashoffset: -18.2364; } }
+@keyframes why-flow-l { from { stroke-dashoffset: 5.3636; } to { stroke-dashoffset: 28.9636; } }
+@keyframes why-air { from { -webkit-mask-position: 100% 0; mask-position: 100% 0; } to { -webkit-mask-position: 0% 0; mask-position: 0% 0; } }
+@keyframes why-glow { 0%, 100% { opacity: .8; transform: scale(.96); } 50% { opacity: 1; transform: scale(1.04); } }
+@keyframes why-twinkle { 0%, 100% { opacity: 1; } 50% { opacity: .55; } }
+@keyframes why-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .65; } }
+@keyframes why-led { 0%, 100% { box-shadow: 0 0 0 0 rgba(255, 202, 85, 0); } 50% { box-shadow: 0 0 10px 3px rgba(255, 202, 85, .55); } }
+
+/* ---------- Copy ---------- */
+.why-copy { display: flex; flex-direction: column; gap: 18px; }
+.why-title { font-weight: 500; line-height: 1.16; text-wrap: balance; }
+.why-lead { color: var(--muted); font-size: clamp(15px, .94vw, 18px); line-height: 1.56; max-width: 802px; }
+.why-points { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 18px; }
+.why-point {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  padding-top: 18px;
+  border-top: 1px solid var(--why-rule);
+}
+.why-num { color: var(--accent); font-size: 14px; line-height: 24px; font-weight: 500; letter-spacing: 2px; min-width: 20px; }
+.why-point-title { display: block; font-size: 15px; line-height: 25px; font-weight: 500; }
+.why-point-text { color: var(--muted); font-size: clamp(15px, .94vw, 18px); line-height: 1.56; padding-top: 3px; }
+
+@media (max-width: 1200px) {
+  .why-grid { grid-template-columns: 1fr; row-gap: 40px; }
+  .why-art { max-width: 840px; width: 100%; }
+}
+@media (max-width: 640px) {
+  .why-grid { row-gap: 28px; }
+  .why-point { gap: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .why-air { -webkit-mask: none; mask: none; }
+}

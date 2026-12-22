@@ -1,6 +1,7 @@
 /* Kairos Solar · Thermal Solutions — shared tokens and primitives.
    Design frame is 1920px wide; content column is 1712px (104px side gutters). */
 :root {
+  --vw: 1vw; /* becomes 19.2px when the 1920px design is scaled to fit (see js/main.js) */
   --bg: #171717;
   --surface: #262626;
   --surface-2: #2a2a2a;
@@ -10,8 +11,8 @@
   --accent: #ffca55;
   --ink: #171717;
   --font: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --gutter: clamp(20px, 5.42vw, 104px);
-  --section-y: clamp(48px, 4.06vw, 78px);
+  --gutter: clamp(20px, calc(5.42 * var(--vw)), 104px);
+  --section-y: clamp(48px, calc(4.06 * var(--vw)), 78px);
   --ease: cubic-bezier(.2, .7, .2, 1);
 }
 
@@ -34,9 +35,9 @@ h1, h2, h3, h4, p { margin: 0; }
 .wrap { width: 100%; max-width: calc(1712px + 2 * var(--gutter)); margin: 0 auto; padding: 0 var(--gutter); }
 .section { padding: var(--section-y) 0; }
 
-.h2 { font-size: clamp(36px, 3.33vw, 64px); line-height: 1.1; font-weight: 400; letter-spacing: -0.01em; }
-.h3 { font-size: clamp(20px, 1.46vw, 28px); line-height: 1.3; font-weight: 500; }
-.lead { color: var(--muted); font-size: clamp(15px, 0.94vw, 18px); }
+.h2 { font-size: clamp(36px, calc(3.33 * var(--vw)), 64px); line-height: 1.1; font-weight: 400; letter-spacing: -0.01em; }
+.h3 { font-size: clamp(20px, calc(1.46 * var(--vw)), 28px); line-height: 1.3; font-weight: 500; }
+.lead { color: var(--muted); font-size: clamp(15px, calc(0.94 * var(--vw)), 18px); }
 .eyebrow { color: var(--accent); font-size: 13px; letter-spacing: .14em; text-transform: uppercase; font-weight: 500; }
 
 .btn {
@@ -73,3 +74,6 @@ h1, h2, h3, h4, p { margin: 0; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* Desktop: the page is the 1920px design scaled to the window (js/main.js sets zoom). */
+html.is-scaled { --vw: 19.2px; }

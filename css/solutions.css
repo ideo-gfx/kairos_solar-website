@@ -3,7 +3,7 @@
 
 .solutions-head { display: flex; flex-direction: column; gap: 10px; }
 .solutions-title { font-weight: 500; line-height: 1.16; text-wrap: balance; }
-.solutions-lead { color: var(--muted); font-size: clamp(15px, .94vw, 18px); line-height: 1.56; }
+.solutions-lead { color: var(--muted); font-size: clamp(15px, calc(.94 * var(--vw)), 18px); line-height: 1.56; }
 
 .solutions-grid {
   display: grid;
@@ -48,8 +48,8 @@
 .solutions-card[data-delay="3"] .solutions-icon { transition-delay: .45s; }
 
 .solutions-tag { color: var(--accent); font-size: 12px; line-height: 1.56; white-space: pre; }
-.solutions-name { font-size: clamp(24px, 1.56vw, 30px); line-height: 1.33; font-weight: 500; }
-.solutions-text { color: var(--muted); font-size: clamp(15px, .94vw, 18px); line-height: 1.56; }
+.solutions-name { font-size: clamp(24px, calc(1.56 * var(--vw)), 30px); line-height: 1.33; font-weight: 500; }
+.solutions-text { color: var(--muted); font-size: clamp(15px, calc(.94 * var(--vw)), 18px); line-height: 1.56; }
 .solutions-link {
   margin-top: auto;
   color: var(--accent);

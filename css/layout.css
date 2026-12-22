@@ -86,7 +86,7 @@
 .footer-bottom a:hover { color: var(--text); }
 
 /* ---------- Responsive ---------- */
-@media (max-width: 1180px) {
+@media (max-width: 1023px) {
   .nav { gap: 24px; }
 }
 @media (max-width: 1024px) {
@@ -116,3 +116,10 @@
 @media (prefers-reduced-motion: reduce) {
   .hero-title .word, .hero-in { opacity: 1; transform: none; }
 }
+
+/* Desktop scaled-to-design mode: fixed 1920x1080 hero exactly as in Figma. */
+html.is-scaled .hero { min-height: 1080px; height: 1080px; }
+html.is-scaled .hero-scene { width: 100%; }
+html.is-scaled .hero-content { padding-top: 248px; }
+html.is-scaled .hero-title { font-size: 96px; line-height: 105.6px; }
+html.is-scaled .hero-sub { font-size: 18px; }

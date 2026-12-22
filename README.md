@@ -12,6 +12,10 @@ python3 -m http.server 8000
 
 then open http://localhost:8000.
 
+## Matches the Figma frame on every desktop
+
+On windows wider than 1024 px the page renders the 1920 px Figma layout scaled to the window width (`zoom`, set in `index.html` and `js/main.js`), so it looks the same as the design on any laptop or monitor. Below that width it switches to a responsive tablet/phone layout.
+
 ## Structure
 
 - `index.html` — the whole page: header, hero, 13 sections, footer

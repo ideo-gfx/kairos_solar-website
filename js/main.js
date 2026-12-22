@@ -5,6 +5,24 @@
   var doc = document.documentElement;
   doc.classList.add("js");
 
+  /* Desktop: render the 1920px Figma layout scaled to the window width, so the page
+     looks the same as the design on every desktop screen. Phones/tablets keep the
+     responsive layout. */
+  var DESIGN_W = 1920, SCALE_FROM = 1025;
+  function fitToDesign() {
+    doc.style.zoom = "";            /* measure the real window width, unzoomed */
+    var w = doc.clientWidth;
+    if (w >= SCALE_FROM) {
+      doc.classList.add("is-scaled");
+      doc.style.zoom = String(w / DESIGN_W);
+    } else {
+      doc.classList.remove("is-scaled");
+      doc.style.zoom = "";
+    }
+  }
+  fitToDesign();
+  window.addEventListener("resize", fitToDesign);
+
   /* Reveal on scroll */
   var reveals = document.querySelectorAll(".reveal");
   if (reduce || !("IntersectionObserver" in window)) {
@@ -52,7 +70,7 @@
     }
     lastY = y;
     if (reduce) return;
-    var scale = small.matches ? 0.5 : 1;
+    var scale = (small.matches ? 0.5 : 1) / (parseFloat(doc.style.zoom) || 1); /* px measured on screen -> page px */
     items.forEach(function (it) {
       var r = it.host.getBoundingClientRect();
       if (r.bottom < -200 || r.top > vh + 200) return;

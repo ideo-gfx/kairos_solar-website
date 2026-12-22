@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kairos Solar · Coming Soon</title>
+<meta name="description" content="Kairos Solar Pvt. Ltd. Heat pumps and solar water heaters, Kochi, Kerala. Our new website is coming soon.">
+<link rel="icon" href="img/logo.png">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{display:grid;place-items:center;min-height:100vh;min-height:100dvh;padding:24px;overflow:hidden;position:relative;background:#fff;color:#2b2b2b;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;text-align:center}
+.glow{position:absolute;left:50%;top:50%;width:min(90vmin,720px);aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,rgba(253,184,19,.28) 0%,rgba(253,184,19,.10) 40%,rgba(253,184,19,0) 70%);animation:breathe 6s ease-in-out infinite;pointer-events:none}
+main{position:relative;display:flex;flex-direction:column;align-items:center;gap:clamp(14px,3vh,24px)}
+img{width:clamp(150px,34vw,240px);height:auto;animation:rise 1.2s ease-out both}
+h1{font-weight:300;font-size:clamp(2rem,7vw,3.75rem);letter-spacing:.02em;animation:rise 1.2s .2s ease-out both}
+p{color:#6b6b6b;font-size:clamp(.95rem,2.4vw,1.1rem);letter-spacing:.04em;animation:rise 1.2s .4s ease-out both}
+.bar{width:64px;height:3px;border-radius:3px;background:linear-gradient(90deg,transparent,#F59A0B,transparent);background-size:200% 100%;animation:sweep 3s ease-in-out infinite}
+@keyframes breathe{0%,100%{transform:scale(.92);opacity:.7}50%{transform:scale(1.06);opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes sweep{0%{background-position:100% 0}100%{background-position:-100% 0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<main>
+<img src="img/logo.png" alt="Kairos Solar Pvt. Ltd. Thermal Solutions" width="240" height="175">
+<h1>Coming Soon...</h1>
+<div class="bar" aria-hidden="true"></div>
+<p>Heat pumps &amp; solar water heaters · Kochi, Kerala</p>
+</main>
+</body>
+</html>

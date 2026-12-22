@@ -136,8 +136,8 @@ a:hover>.chev,a:hover .crow>.chev,a.path:hover>.chev{background:#d2d2d7;transfor
 .hact{display:flex;flex-wrap:wrap;gap:12px;margin:clamp(14px,2.6vh,24px) 0}
 .cred{display:inline-flex;align-items:center;gap:9px;padding:8px 12px;border-radius:var(--rb);background:rgba(6,30,74,.42);font:500 13.5px/1.4 Inter,sans-serif;color:rgba(255,255,255,.92)}
 .cred svg{width:17px;height:17px;color:var(--amber);flex:none}
-.equip{position:relative;overflow:hidden;border-radius:var(--r);border:1px solid rgba(219,241,255,.5);box-shadow:0 30px 60px -30px rgba(3,18,52,.8);align-self:center;justify-self:end;aspect-ratio:1200/1580;width:min(100%,calc((var(--hh) - var(--ng) - var(--navh) - var(--pt) - var(--pb)) * .7595));will-change:transform}
-.equip img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.equip{position:relative;overflow:hidden;border-radius:var(--r);border:1px solid rgba(219,241,255,.5);box-shadow:0 30px 60px -30px rgba(3,18,52,.8);align-self:stretch;justify-self:stretch;width:100%;min-height:240px;will-change:transform}
+.equip img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
 .scrolldown{position:absolute;z-index:3;left:50%;bottom:clamp(4px,1.2vh,12px);translate:-50% 0;display:grid;place-items:center;width:44px;height:44px;color:#fff;filter:drop-shadow(0 2px 6px rgba(3,18,52,.55));transition:opacity .3s}
 .scrolldown svg{width:22px;height:28px}
 .scrolldown path{animation:cascade 1.8s ease-in-out infinite}
@@ -183,7 +183,8 @@ a:hover>.chev,a:hover .crow>.chev,a.path:hover>.chev{background:#d2d2d7;transfor
 @media (max-width:860px){
   .hgrid{grid-template-columns:1fr}
   .hgrid{grid-template-rows:auto minmax(120px,1fr);align-items:start;gap:14px;--pt:clamp(12px,2.2vh,22px);--pb:clamp(12px,2vh,20px)}
-  .equip{height:100%;width:auto;max-width:100%;justify-self:center;align-self:stretch}
+  .equip{min-height:150px}
+  .equip img{object-position:50% 72%}
   .hero h1{font-size:clamp(27px,min(9vw,5vh),44px);margin:0 0 clamp(10px,1.6vh,18px)}
   .hero .lede{font-size:clamp(14.5px,2vh,17px);line-height:1.45}
   .hact{margin:clamp(10px,1.8vh,18px) 0;gap:8px}

@@ -1,6 +1,6 @@
 # Kairos Solar website
 
-`main` is the production branch. It currently shows only a "Coming Soon..." page (static, no build step).
+`main` is the production branch. It shows the V3 Home page (static `index.html` and `img/`, no build step).
 
 Preview versions of the full design live on separate branches:
 

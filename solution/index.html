@@ -746,7 +746,7 @@ let cur='heat-pump';
 function render(k){cur=k;const s=D[k];
 const $i=id=>document.getElementById(id), esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const biz=s.g==='b';document.title='Kairos Solar · '+s.name+(biz?' for business in Kerala':' for homes in Kerala');
-$i('bc0').textContent=biz?'For business':'For homes';$i('bc0').href=biz?'/business':'/homes';$i('compare').hidden=biz;$i('qhome').textContent=biz?'your site':'your home';
+$i('bc0').textContent=biz?'For business':'For homes';$i('bc0').href=biz?'/commercial/':'/domestic/';$i('compare').hidden=biz;$i('qhome').textContent=biz?'your site':'your home';
 const xl=$i('xlink');xl.firstChild.nodeValue=biz?'Looking for home solutions? ':'Looking for business solutions? ';xl.href=biz?'/domestic/':'/commercial/';
 $i('bc').textContent=s.bc;$i('t1').textContent=s.t[0];$i('t2').textContent=s.t[1];$i('lede').textContent=s.lede;$i('how-l').textContent=s.howl;
 $i('hprod').src=s.img;$i('hprod').alt=s.alt;

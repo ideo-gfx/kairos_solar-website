@@ -55,3 +55,5 @@ details[open] summary::after{transform:rotate(180deg)}
 html{scroll-behavior:smooth}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.28s}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}@view-transition{navigation:none}}
+
+.wcard p.bestfor{margin-top:10px}

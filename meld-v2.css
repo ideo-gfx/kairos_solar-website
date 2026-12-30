@@ -38,3 +38,14 @@ svg[stroke="currentColor"]{stroke-width:1.5}
 /* Accordion (Meld: chevron-down that rotates, replaces +/-) */
 summary::after,details[open] summary::after{content:"";width:24px;height:24px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%209l6%206%206-6%22/%3E%3C/svg%3E") center/24px no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%209l6%206%206-6%22/%3E%3C/svg%3E") center/24px no-repeat;color:var(--blue);transition:transform .25s var(--ease)}
 details[open] summary::after{transform:rotate(180deg)}
+
+/* Solution card (Meld): large rounded image, bold title with a round arrow button, grey description and "Best for" line */
+.wcard .wimg{border-radius:24px;corner-shape:round;box-shadow:0 1px 3px rgba(11,42,85,.06),0 20px 36px -26px rgba(11,42,85,.4)}
+.wcard .wtxt{padding:20px 0 0}
+.wcard h3{display:flex;align-items:center;min-height:44px;padding-right:56px;font-size:clamp(22px,1.9vw,26px);font-weight:700;letter-spacing:-.02em;line-height:1.15}
+.wcard .wtxt .warr{top:20px;right:0;bottom:auto;width:44px;height:44px;background:rgba(11,42,85,.09)}
+.wcard .warr svg{width:18px;height:18px}
+.wcard p{margin-top:8px;color:var(--mute);font-size:16px;line-height:1.5}
+.wcard p.wbest{margin-top:10px}
+.wcard .wimg .pop{left:16px;top:16px;padding:9px 14px;background:rgba(255,255,255,.94);color:#8a3b0d;font:700 12px/1 Inter,sans-serif;letter-spacing:.1em;box-shadow:0 4px 12px -6px rgba(11,42,85,.3)}
+@media (max-width:480px){.wcard .wtxt{padding-top:16px}.wcard h3{font-size:22px;padding-right:50px}.wcard .wtxt .warr{top:16px;width:40px;height:40px}.wcard p{font-size:15px}}

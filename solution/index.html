@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kairos Solar · Solution Details</title>
+<title>Kairos Solar · Solution details</title>
 <meta name="claude:search" content="Solution detail page template for a solar water heating company website in Kerala. Shows a hero, how it works, benefits, model card, compare table, related projects, service and AMC, FAQs, specs and a quote band. Frosted glass cards over an animated sky. Switch between heat pump, solar water heater and pressure booster with the Other solutions cards.">
 <meta name="description" content="Heat pump and solar water heaters for homes and villas in Kerala. Free site visit, installation and support from Kairos Solar, Kochi.">
 <link rel="icon" href="img/logo-mark.webp">
@@ -76,9 +76,9 @@ main,footer{position:relative;z-index:2}
         <li><a href="/projects">Projects</a></li>
         <li><a href="/about">About us</a></li>
         <li><a href="/contact">Contact us</a></li>
-        <li class="mcta"><a class="btn btn-main" href="/contact">Get Free Quote</a></li>
+        <li class="mcta"><a class="btn btn-main" href="/contact">Let’s Connect</a></li>
       </ul>
-      <a class="btn btn-main navcta" href="#cta">Get Free Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>
+      <a class="btn btn-main navcta" href="#cta">Let’s Connect <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>
       <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
 </nav></header>
 <main id="top">
@@ -519,7 +519,6 @@ details p{padding:0 56px 18px var(--cp);font-size:15.5px}
 .clist a:hover i{background:#d2e3fa}
 .qleft .qart{margin-top:auto}
 .nav li a[aria-current]{background:#e6effc;color:var(--ink);font-weight:600}
-</style>
 <style>
 .bcrumb{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font:600 13.5px/1.3 Inter,sans-serif;color:rgba(255,255,255,.86);margin:0 0 14px}
 .bcrumb a:hover{text-decoration:underline}.bcrumb i{font-style:normal;opacity:.6}
@@ -527,8 +526,13 @@ details p{padding:0 56px 18px var(--cp);font-size:15.5px}
 .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap);counter-reset:s}
 .steps li{padding:clamp(20px,2vw,28px);counter-increment:s}
 .steps li:before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:linear-gradient(180deg,#ffd451,#f8bd00);color:#1d2a44;font:700 16px/1 Inter,sans-serif;margin-bottom:16px}
+.steps li{transition:opacity .9s var(--ease),transform 1s var(--ease),translate .3s var(--ease),box-shadow .3s var(--ease)}.steps li:before{transition:scale .3s var(--ease)}
+@media (hover:hover){.steps li:hover{translate:0 -6px;box-shadow:inset 0 1px 0 rgba(255,255,255,.85),0 2px 4px rgba(11,42,85,.06),0 28px 44px -22px rgba(11,42,85,.45)}.steps li:hover:before{scale:1.12}}
+.ben{transition:opacity .9s var(--ease),transform 1s var(--ease),translate .3s var(--ease),box-shadow .3s var(--ease)}.ben svg{transition:scale .3s var(--ease)}
+@media (hover:hover){.ben:hover{translate:0 -6px;box-shadow:inset 0 1px 0 rgba(255,255,255,.85),0 2px 4px rgba(11,42,85,.06),0 28px 44px -22px rgba(11,42,85,.45)}.ben:hover svg{scale:1.12}}
 .steps h3{margin-bottom:8px}.steps p,.ben p,.who li,.svcl li{color:var(--body);font-size:15.5px;line-height:1.55}
 .bens{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--gap)}
+.who3{grid-template-columns:repeat(3,minmax(0,1fr))}
 .ben{padding:clamp(20px,2vw,26px)}.ben svg{width:28px;height:28px;color:var(--blue);margin-bottom:14px}.ben h3{font-size:clamp(17px,1.4vw,19px);margin-bottom:6px}
 .pgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:var(--gap);align-items:stretch}
 .pcard{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);overflow:hidden;padding:0}
@@ -539,20 +543,37 @@ details p{padding:0 56px 18px var(--cp);font-size:15.5px}
 .who{padding:clamp(22px,2.4vw,32px)}.who ul,.svcl{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}
 .who li,.svcl li{position:relative;padding-left:26px}.who li:before,.svcl li:before{content:"";position:absolute;left:0;top:.5em;width:14px;height:8px;border-left:2.5px solid var(--blue);border-bottom:2.5px solid var(--blue);transform:rotate(-45deg) translateY(-3px)}
 .svcpanel{padding:clamp(22px,2.4vw,32px);display:grid;grid-template-columns:1fr 1fr;gap:var(--gap) var(--col);align-items:start}
-.faq{display:grid;gap:12px;max-width:900px}
+.faq{display:grid;gap:12px;width:100%}
 .faq details{padding:0}.faq summary{cursor:pointer;list-style:none;padding:18px 22px;font:600 17px/1.35 Inter,sans-serif;color:var(--ink);display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:56px}
 .faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";font-size:24px;line-height:1;color:var(--blue);transition:transform .25s var(--ease)}
-.faq details[open] summary:after{transform:rotate(45deg)}.faq details p{padding:0 22px 20px;color:var(--body)}
-.specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
+.faq details[open] summary:after{content:"−";transform:none}.faq details p{padding:0 22px 20px;color:var(--body)}
+.specs{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--gap)}
 .spec{display:flex;gap:14px;align-items:center;justify-content:space-between;padding:20px 24px;color:var(--ink);font-weight:600}
 .spec small{display:block;color:var(--mute);font-weight:400;font-size:14px;margin-top:2px}
+.qgrid{align-items:center!important}
+@media (min-width:981px){.qleft h2{white-space:nowrap;text-wrap:nowrap;font-size:clamp(30px,3.4vw,52px)}}.qcta{margin-top:0;padding-top:28px;display:flex;flex-direction:column;align-items:flex-start;gap:8px;width:100%}
+.qcta .clist{margin:10px 0 0;border-top:1px solid rgba(255,255,255,.22)}.qcta .clist a{color:#fff}.qcta .clist small{color:rgba(255,255,255,.72)}.qcta .clist i{background:rgba(255,255,255,.14);color:#ffd45a;transition:background-color .25s,color .25s}.qcta .clist a:hover i,.qcta .clist a:focus-visible i{background:#ffd451;color:#0a2f6e}
+.qright{display:grid;place-items:center}.qright .qart{margin:0;padding:0;width:min(100%,420px)}
+@media (max-width:980px){.qright{display:none}}
+.btn-outline{background:transparent;border:1.5px solid var(--ink);color:var(--ink);box-shadow:none}.btn-outline:hover{background:var(--ink);color:#fff}
+.dlbtn{min-height:44px;padding:0 18px;flex:none}.dlbtn:hover svg{transform:translateY(2px)}
 .spec.sec2{background:rgba(255,255,255,.3);font-weight:500}.spec[aria-disabled=true]{opacity:.8}
-.xgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap)}
+.xgrid{display:flex;gap:var(--gap);overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 24px;margin:-4px -4px 0;scrollbar-width:none}.xgrid::-webkit-scrollbar{display:none}.xgrid .wcard{flex:0 0 max(250px,calc((100% - 8px - 3*var(--gap))/4));min-width:0;scroll-snap-align:start}
+.xgrid .wcard.on .wimg{outline:3px solid var(--amber);outline-offset:3px}
 .xcard{padding:22px 24px;display:flex;justify-content:space-between;align-items:center;gap:14px;color:var(--ink);font:600 17px/1.3 Inter,sans-serif}
 .xcard small{display:block;color:var(--mute);font-weight:400;font-size:14px;margin-top:3px}.xcard svg{width:20px;height:20px;flex:none;color:var(--blue)}
 .xcard.on{outline:2px solid var(--amber)}
-@media (max-width:1000px){.steps,.xgrid{grid-template-columns:1fr}.bens{grid-template-columns:repeat(2,minmax(0,1fr))}.pgrid,.svcpanel,.specs{grid-template-columns:1fr}}
+@media (max-width:1000px){.steps,.who3{grid-template-columns:1fr}.bens{grid-template-columns:repeat(2,minmax(0,1fr))}.pgrid,.svcpanel,.specs{grid-template-columns:1fr}}
 @media (max-width:560px){.bens,.pcard{grid-template-columns:1fr}}
+
+.plwrap{position:relative;--cw:clamp(250px,26vw,340px);--inset:max(var(--pad),calc((100vw - 1440px)/2 + var(--pad)))}
+.plwrap .ibtn{top:calc(var(--cw)*.375 + 4px)}
+.plist{display:flex;gap:var(--gap);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--inset);padding:4px var(--inset) 28px;scrollbar-width:none}
+.plist::-webkit-scrollbar{display:none}
+.plist .wcard{flex:0 0 var(--cw);min-width:0;scroll-snap-align:start}
+.plist .wimg .pop{background:rgba(255,255,255,.9);color:var(--tagc)}
+.who ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px var(--gap)}
+@media (max-width:800px){.who ul{grid-template-columns:1fr}}
 </style>
 <section class="hero" aria-labelledby="h-hero">
   <div class="hcard">
@@ -561,33 +582,36 @@ details p{padding:0 56px 18px var(--cp);font-size:15.5px}
       <nav class="bcrumb" aria-label="Breadcrumb"><a href="/homes" id="bc0">For homes</a><i>/</i><span id="bc">Heat pump</span></nav>
       <h1 id="h-hero"><span class="hl" id="t1"></span> <span class="hl" id="t2"></span></h1>
       <p class="lede" id="lede"></p>
-      <div class="hact"><a class="btn btn-main" href="#cta">Get Free Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a><a class="btn btn-ghost" href="#how">See how it works <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a></div>
-      <span class="cred"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10.01c0 4.98-5.54 10.19-7.4 11.79-0.17 0.12-0.38 0.21-0.6 0.21-0.22 0-0.43-0.09-0.6-0.21-1.86-1.6-7.4-6.81-7.4-11.79 0-2.13 0.84-4.16 2.34-5.66 1.5-1.51 3.54-2.35 5.66-2.35 2.12 0 4.16 0.84 5.66 2.35 1.5 1.5 2.34 3.53 2.34 5.66z"/><path d="M15 10.01c0 1.65-1.34 2.99-3 2.99-1.66 0-3-1.34-3-2.99 0-1.66 1.34-3.01 3-3.01 1.66 0 3 1.35 3 3.01z"/></svg>Free site visit · Warranty and AMC support · Kochi, Kerala</span>
+      <div class="hact"><a class="btn btn-main" href="#cta">Get Free Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-ghost" href="#how">See how it works <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <span class="cred"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.800 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Free site visit · Warranty and AMC support · Kochi, Kerala</span>
     </div></div>
-    <a class="scrolldown" id="scrolldown" href="#how" aria-label="Scroll down to how it works"><svg viewBox="0 0 24 30" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 6l5 5 5-5"/><path d="M7 13l5 5 5-5"/></svg></a>
+    <a class="scrolldown" id="scrolldown" href="#how" aria-label="Scroll down to how it works"><svg viewBox="0 0 24 30" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4l6 6 6-6"/><path d="M6 12l6 6 6-6"/><path d="M6 20l6 6 6-6"/></svg></a>
   </div>
 </section>
 
 <section class="sec" id="how" aria-labelledby="h-how"><div class="wrap">
-  <div class="shead reveal"><div class="stxt"><h2 id="h-how">How It Works</h2><p class="lede" id="how-l"></p></div></div>
+  <div class="shead reveal"><div class="stxt"><h2 id="h-how">How it works</h2><p class="lede" id="how-l"></p></div></div>
   <ol class="steps reveal stag" id="steps"></ol>
 </div></section>
 
 <section class="sec" id="benefits" aria-labelledby="h-ben"><div class="wrap">
-  <div class="shead reveal"><div class="stxt"><h2 id="h-ben">Key Benefits</h2></div></div>
+  <div class="shead reveal"><div class="stxt"><h2 id="h-ben">Key benefits</h2></div></div>
   <div class="bens reveal stag" id="bens"></div>
 </div></section>
 
-<section class="sec" id="products" aria-labelledby="h-prod"><div class="wrap">
-  <div class="shead reveal"><div class="stxt"><h2 id="h-prod">Models And Capacities</h2><p class="lede">Product details to be supplied by Kairos. We confirm the right size at your free site visit.</p></div></div>
-  <div class="pgrid reveal stag">
-    <a class="wcard" style="--floor:#dce3ea" href="#cta"><span class="wimg"><img class="cover" id="pimg" src="img/project-2.webp" width="1200" height="900" alt="" loading="lazy"></span><div class="wtxt"><span class="warr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17l10-10"/></svg></span><h3 id="pname"></h3><p id="pdesc"></p><p class="wbest">Best for: <span id="pbest"></span></p><p class="wbest">Capacity: Matched to family size. Warranty: Confirmed on your quote.</p><p class="wbest"><span class="tag">Placeholder · to confirm</span></p></div></a>
-    <aside class="card who" aria-labelledby="h-who"><h3 id="h-who">Who It’s For</h3><ul id="who"></ul></aside>
-  </div>
+<section class="sec" id="products" aria-labelledby="h-prod">
+  <div class="wrap"><div class="shead reveal"><div class="stxt"><h2 id="h-prod">Models and capacities</h2><p class="lede">Product details to be supplied by Kairos. We confirm the right size at your free site visit.</p></div></div></div>
+  <div class="plwrap reveal"><div class="plist" id="plist" tabindex="0" role="region" aria-label="Products, scroll sideways"></div>
+    <button class="ibtn iprev" type="button" data-d="-1" aria-label="Previous products" aria-controls="plist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><button class="ibtn inext" type="button" data-d="1" aria-label="Next products" aria-controls="plist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+</section>
+
+<section class="sec" id="whofor" aria-labelledby="h-who"><div class="wrap">
+  <div class="shead full center reveal"><div class="stxt"><h2 id="h-who">Who it’s for</h2></div></div>
+  <div class="bens who3 reveal stag" id="who"></div>
 </div></section>
 
 <section class="sec" id="compare" aria-labelledby="h-cmp"><div class="wrap">
-  <div class="shead reveal"><div class="stxt"><h2 id="h-cmp">Compare At A Glance</h2><p class="lede">How this system sits against the common alternatives for a home.</p></div><a class="tlink cmplink" href="/compare">See the full comparison <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a></div>
+  <div class="shead reveal"><div class="stxt"><h2 id="h-cmp">Compare at a glance</h2><p class="lede">How this system sits against the common alternatives for a home.</p></div><a class="tlink cmplink" href="/compare">See the full comparison <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   <div class="card tablewrap reveal" tabindex="0" role="region" aria-label="Water heating options compared">
     <table>
       <thead><tr><td></td><th scope="col">Heat pump</th><th scope="col">Solar thermal</th><th scope="col">Electric geyser</th></tr></thead>
@@ -602,49 +626,55 @@ details p{padding:0 56px 18px var(--cp);font-size:15.5px}
 </div></section>
 
 <section class="sec" id="projects" aria-labelledby="h-proj">
-  <div class="wrap"><div class="shead reveal"><div class="stxt"><h2 id="h-proj">Related Projects</h2><p class="lede">Installs by Kairos. Place and capacity to be added by the client.</p></div><a class="tlink cmplink" href="/projects?type=homes">See all home projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a></div></div>
+  <div class="wrap"><div class="shead reveal"><div class="stxt"><h2 id="h-proj">Related projects</h2><p class="lede">Installs by Kairos. Place and capacity to be added by the client.</p></div><a class="tlink cmplink" href="/projects?type=homes">See all home projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
   <div class="icwrap reveal"><div class="icar" id="icar" tabindex="0" role="region" aria-label="Related projects, scroll sideways">
-    <a class="icard" href="/projects"><img style="object-position:70% 50%" src="img/project-2.webp" width="1608" height="896" alt="Heat pump unit beside a storage tank on a terrace" loading="lazy"><div class="itxt"><h3>Domestic Heat Pump</h3><p>Place and capacity to be added.</p></div></a>
-    <a class="icard" href="/projects"><img src="img/range-heat-pump.webp" width="1608" height="896" alt="Heat pump outdoor unit outside a modern villa" loading="lazy"><div class="itxt"><h3>Villa Heat Pump</h3><p>Place and capacity to be added.</p></div></a>
-    <a class="icard" href="/projects"><img src="img/range-solar.webp" width="1608" height="896" alt="Solar water heater on a villa rooftop" loading="lazy"><div class="itxt"><h3>Solar Water Heater</h3><p>Place and capacity to be added.</p></div></a>
-    <a class="icard" href="/projects"><img src="img/project-3.webp" width="1608" height="896" alt="Pressurized solar water heater on a tiled roof" loading="lazy"><div class="itxt"><h3>Pressurized Solar Heater</h3><p>Place and capacity to be added.</p></div></a>
-  </div><button class="ibtn iprev" type="button" data-d="-1" aria-label="Previous project" aria-controls="icar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button class="ibtn inext" type="button" data-d="1" aria-label="Next project" aria-controls="icar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button></div>
+    <a class="icard" href="/projects"><img style="object-position:70% 50%" src="img/project-2.webp" width="1608" height="896" alt="Heat pump unit beside a storage tank on a terrace" loading="lazy"><div class="itxt"><h3>Domestic heat pump</h3><p>Place and capacity to be added.</p></div></a>
+    <a class="icard" href="/projects"><img src="img/range-heat-pump.webp" width="1608" height="896" alt="Heat pump outdoor unit outside a modern villa" loading="lazy"><div class="itxt"><h3>Villa heat pump</h3><p>Place and capacity to be added.</p></div></a>
+    <a class="icard" href="/projects"><img src="img/range-solar.webp" width="1608" height="896" alt="Solar water heater on a villa rooftop" loading="lazy"><div class="itxt"><h3>Solar water heater</h3><p>Place and capacity to be added.</p></div></a>
+    <a class="icard" href="/projects"><img src="img/project-3.webp" width="1608" height="896" alt="Pressurized solar water heater on a tiled roof" loading="lazy"><div class="itxt"><h3>Pressurized solar heater</h3><p>Place and capacity to be added.</p></div></a>
+  </div><button class="ibtn iprev" type="button" data-d="-1" aria-label="Previous project" aria-controls="icar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><button class="ibtn inext" type="button" data-d="1" aria-label="Next project" aria-controls="icar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
   <div class="idots" id="idots" role="group" aria-label="Choose a project"></div>
 </section>
 
 <section class="sec" id="service" aria-labelledby="h-svc"><div class="wrap">
-  <div class="shead reveal"><div class="stxt"><h2 id="h-svc">Service And AMC</h2><p class="lede">Support after installation, from the team that installed your system.</p></div></div>
+  <div class="shead reveal"><div class="stxt"><h2 id="h-svc">Service and AMC</h2><p class="lede">Support after installation, from the team that installed your system.</p></div></div>
   <div class="card svcpanel reveal">
-    <div><h3>After Installation</h3><ul class="svcl"><li>Installed and commissioned by Kairos</li><li>Service visits and annual maintenance contract (AMC) available</li><li>Call or WhatsApp the Kairos team for support</li></ul></div>
-    <div><h3>Warranty And AMC Terms</h3><p style="margin-top:14px">Warranty period and AMC plans are confirmed on your quote.</p><p style="margin-top:12px"><span class="tag">Placeholder · terms to be supplied</span></p><a class="tlink" style="margin-top:10px" href="/service">Service, warranty and AMC <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a></div>
+    <div><h3>After installation</h3><ul class="svcl"><li>Installed and commissioned by Kairos</li><li>Service visits and annual maintenance contract (AMC) available</li><li>Call or WhatsApp the Kairos team for support</li></ul></div>
+    <div><h3>Warranty and AMC terms</h3><p style="margin-top:14px">Warranty period and AMC plans are confirmed on your quote.</p><a class="tlink" style="margin-top:10px" href="/service">Service, warranty and AMC <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   </div>
 </div></section>
 
 <section class="sec" id="faqs" aria-labelledby="h-faq"><div class="wrap">
-  <div class="shead reveal"><div class="stxt"><h2 id="h-faq">Frequently Asked Questions</h2><p class="lede">Answers to be reviewed by Kairos before launch.</p></div><a class="tlink cmplink" href="/faqs">All FAQs <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a></div>
+  <div class="shead reveal"><div class="stxt"><h2 id="h-faq">Frequently asked questions</h2><p class="lede">Answers to be reviewed by Kairos before launch.</p></div><a class="tlink cmplink" href="/faqs">All FAQs <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   <div class="faq reveal stag" id="faq"></div>
 </div></section>
 
 <section class="sec" id="specs" aria-labelledby="h-spec"><div class="wrap">
-  <div class="shead reveal"><div class="stxt"><h2 id="h-spec">Specs And Downloads</h2></div></div>
+  <div class="shead reveal"><div class="stxt"><h2 id="h-spec">Specs and downloads</h2></div></div>
   <div class="specs reveal stag">
-    <div class="card spec" aria-disabled="true"><span>Kairos datasheet (PDF)<small>To be supplied by Kairos</small></span><span class="tag">Placeholder</span></div>
-    <div class="card spec sec2" aria-disabled="true"><span>Manufacturer specifications ↗<small>Link pending client approval. Opens in a new tab when added.</small></span><span class="tag">Pending</span></div>
+    <div class="card spec" aria-disabled="true"><span>Kairos datasheet (PDF)<small>To be supplied by Kairos</small></span><button class="btn btn-outline dlbtn" type="button" aria-label="Download Kairos datasheet (PDF), file to be supplied"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Download</button></div>
   </div>
 </div></section>
 
 <section class="sec" id="more" aria-labelledby="h-more"><div class="wrap">
-  <div class="shead reveal"><div class="stxt"><h2 id="h-more">Other Solutions</h2></div><a class="tlink cmplink" id="xlink" href="/business">Looking for business solutions? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a></div>
+  <div class="shead reveal"><div class="stxt"><h2 id="h-more">Other solutions</h2></div><a class="tlink cmplink" id="xlink" href="/business">Looking for business solutions? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   <div class="xgrid reveal stag" id="xgrid"></div>
 </div></section>
+
 
 <section id="cta" aria-labelledby="h-quote"><div class="pw"><div class="panel">
   <div class="qgrid">
     <div class="qleft">
-      <h2 id="h-quote">Get Your Free Site Visit.</h2>
+      <h2 id="h-quote">Get your free site visit.</h2>
       <p class="lede">Tell us about <span id="qhome">your home</span>. We’ll visit, recommend the right system and share a quote before you commit.</p>
       <ul class="ctachips"><li>Free site visit</li><li>Warranty and AMC support</li><li>Installed by Kairos</li></ul>
-      <svg class="qart" id="qart" viewBox="-14 -16 428 300" aria-hidden="true">
+            <div class="qcta">
+
+      <a class="btn btn-main" href="/contact">Let’s Connect <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>
+          </div>
+    </div>
+    <div class="qright">
+<svg class="qart" id="qart" viewBox="-14 -16 428 300" aria-hidden="true">
         <defs>
           <radialGradient id="qglow"><stop offset="0" stop-color="#ffd451" stop-opacity=".34"/><stop offset=".55" stop-color="#ffd451" stop-opacity=".1"/><stop offset="1" stop-color="#ffd451" stop-opacity="0"/></radialGradient>
           <linearGradient id="qsun" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffdc66"/><stop offset="1" stop-color="#f8bd00"/></linearGradient>
@@ -656,15 +686,6 @@ details p{padding:0 56px 18px var(--cp);font-size:15.5px}
         <circle class="disc" cx="148.8" cy="144.1" r="80" fill="url(#qsun)" clip-path="url(#qcut)"/>
         <g class="cell" style="--i:0"><polygon points="189.2,158.5 168.8,187.8 194.0,212.8 221.0,173.0" fill="url(#qcg)" stroke="rgba(255,255,255,.62)" stroke-width="1.6" stroke-linejoin="round"/><polygon class="glint" points="189.2,158.5 168.8,187.8 194.0,212.8 221.0,173.0" fill="#ffd451"/></g><g class="cell" style="--i:1"><polygon points="263.0,111.8 225.5,107.2 200.0,146.0 231.2,159.0" fill="url(#qcg)" stroke="rgba(255,255,255,.62)" stroke-width="1.6" stroke-linejoin="round"/><polygon class="glint" points="263.0,111.8 225.5,107.2 200.0,146.0 231.2,159.0" fill="#ffd451"/></g><g class="cell" style="--i:2"><polygon points="159.5,202.0 139.2,227.2 154.2,268.5 183.5,228.8" fill="url(#qcg)" stroke="rgba(255,255,255,.62)" stroke-width="1.6" stroke-linejoin="round"/><polygon class="glint" points="159.5,202.0 139.2,227.2 154.2,268.5 183.5,228.8" fill="#ffd451"/></g><g class="cell" style="--i:3"><polygon points="235.0,179.0 203.5,222.0 229.8,251.5 269.5,196.0" fill="url(#qcg)" stroke="rgba(255,255,255,.62)" stroke-width="1.6" stroke-linejoin="round"/><polygon class="glint" points="235.0,179.0 203.5,222.0 229.8,251.5 269.5,196.0" fill="#ffd451"/></g><g class="cell" style="--i:4"><polygon points="321.8,119.0 278.8,113.8 244.0,164.8 280.0,180.0" fill="url(#qcg)" stroke="rgba(255,255,255,.62)" stroke-width="1.6" stroke-linejoin="round"/><polygon class="glint" points="321.8,119.0 278.8,113.8 244.0,164.8 280.0,180.0" fill="#ffd451"/></g><g class="cell" style="--i:5"><polygon points="396.8,129.2 337.0,121.5 292.0,186.8 341.5,207.5" fill="url(#qcg)" stroke="rgba(255,255,255,.62)" stroke-width="1.6" stroke-linejoin="round"/><polygon class="glint" points="396.8,129.2 337.0,121.5 292.0,186.8 341.5,207.5" fill="#ffd451"/></g>
       </svg>
-    </div>
-    <div class="ctacard">
-      <h3>Talk To Kairos</h3>
-      <a class="btn btn-main" href="/contact">Get Free Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>
-      <ul class="clist">
-        <li><a href="tel:+919895565246"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.83 16.57c0.21 0.09 0.44 0.12 0.66 0.05 0.22-0.05 0.42-0.17 0.56-0.35l0.35-0.48c0.19-0.23 0.43-0.44 0.71-0.57 0.27-0.15 0.58-0.22 0.89-0.22h3c0.53 0 1.04 0.22 1.41 0.59 0.38 0.37 0.59 0.88 0.59 1.4v3.01c0 0.53-0.21 1.03-0.59 1.42-0.37 0.37-0.88 0.58-1.41 0.58-4.77 0-9.35-1.9-12.73-5.28-3.37-3.36-5.27-7.94-5.27-12.72 0-0.53 0.21-1.03 0.59-1.42 0.37-0.37 0.88-0.58 1.41-0.58h3c0.53 0 1.04 0.21 1.41 0.58 0.38 0.39 0.59 0.89 0.59 1.42v3.01c0 0.3-0.07 0.6-0.21 0.89-0.14 0.27-0.34 0.51-0.59 0.69l-0.47 0.36c-0.18 0.13-0.31 0.34-0.36 0.56-0.06 0.23-0.03 0.47 0.07 0.67 1.37 2.77 3.61 5.02 6.39 6.39z"/></svg></i><span><small>Call us</small><b>+91 98955 65246</b></span></a></li>
-        <li><a href="https://wa.me/917012530688"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.99 16.34c0.15 0.37 0.18 0.78 0.1 1.17l-1.07 3.29c-0.03 0.17-0.02 0.34 0.03 0.51 0.05 0.15 0.14 0.3 0.26 0.42 0.13 0.12 0.28 0.2 0.44 0.24 0.17 0.05 0.34 0.05 0.51 0l3.41-1c0.37-0.07 0.75-0.05 1.1 0.09 2.13 0.99 4.55 1.21 6.83 0.6 2.28-0.62 4.26-2.01 5.61-3.95 1.34-1.93 1.96-4.28 1.75-6.62-0.22-2.35-1.26-4.55-2.93-6.21-1.68-1.65-3.89-2.67-6.24-2.85-2.35-0.19-4.69 0.47-6.6 1.84-1.92 1.37-3.29 3.36-3.88 5.64-0.58 2.28-0.34 4.7 0.68 6.83z"/></svg></i><span><small>WhatsApp</small><b>+91 70125 30688</b></span></a></li>
-        <li><a href="mailto:thermal@kairossolar.in"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 7l-8.99 5.73c-0.31 0.17-0.65 0.27-1.01 0.27-0.35 0-0.7-0.1-1-0.27l-9-5.73"/><path d="M5.52 3.99h12.96c1.94 0 3.52 1.59 3.52 3.54v8.95c0 1.95-1.58 3.52-3.52 3.52h-12.96c-1.94 0-3.52-1.57-3.52-3.52v-8.95c0-1.95 1.58-3.54 3.52-3.54z"/></svg></i><span><small>Email</small><b>thermal@kairossolar.in</b></span></a></li>
-      </ul>
     </div>
   </div>
 </div></div></section>
@@ -678,48 +699,49 @@ const D={
  howl:'An air-source heat pump moves heat from the surrounding air into your water.',
  steps:[['Draws heat from the air','The outdoor unit takes heat from the surrounding air.'],['Heats the water','That heat is transferred to water without a heating element doing all the work.'],['Stores it for use','Hot water is held in a separate storage tank, ready for your taps and showers.']],
  art:['sun','trend','tank','shield'],bens:[['Works without direct sun','Hot water through the Kerala monsoon.'],['Lower running cost','Typically lower than an electric geyser.'],['Separate storage tank','Sized to your family, confirmed at the site visit.'],['Installed and serviced by Kairos','One team from site visit to AMC.']],
- pdesc:'Air-source water heating with a separate storage tank.',pbest:'Most homes and villas',
- who:['Homes and villas with a ventilated outdoor space','Families who want hot water without depending on the sun','Homes replacing electric geysers']},
+ pool:'hp',pdesc:'Air-source water heating.',pbest:'Most homes and villas',
+ who:[['Homes and villas','With a ventilated outdoor space'],['Sun-independent hot water','For families who prefer not to rely on the sun'],['Replacing a geyser','Homes moving off electric geysers']],whoi:['home','sun','tank']},
 'solar-water-heater':{name:'Solar water heater',t:['Solar hot water','for your home.'],bc:'Solar water heater',img:'img/range-solar.webp',alt:'Solar water heater on a villa rooftop, piped down to a bathroom',pimg:'img/range-solar.webp',palt:'Solar water heater on a villa rooftop',
  lede:'Rooftop solar thermal hot water for homes with a sunny, open roof. We survey the roof, size the system and install it.',
  howl:'Roof collectors capture sunlight and pass the heat to your water.',
  steps:[['Collectors catch the sun','Roof panels absorb heat from sunlight.'],['Water is heated','The heat is passed to the water in the system.'],['Stored in a tank','Hot water is stored for your taps and showers. A backup heat source may be needed in the monsoon.']],
  art:['sun','panel','tank','shield'],bens:[['Uses sunlight','Low running cost in good sunlight.'],['Suits sunny open roofs','We check the roof at the site visit.'],['Backup options','Backup heating can be discussed for cloudy days.'],['Installed and serviced by Kairos','One team from site visit to AMC.']],
- pdesc:'Rooftop solar thermal hot water.',pbest:'Homes with a sunny, open roof',
- who:['Homes with a suitable open, sunny roof','Families who want to use solar energy for hot water','Homes where a roof tank can be placed']},
+ pool:'sol',pdesc:'Rooftop solar hot water.',pbest:'Homes with a sunny, open roof',
+ who:[['Sunny, open roofs','Homes with a suitable roof'],['Solar-minded families','Want solar energy for hot water'],['Roof tank space','Homes where a tank can be placed']],whoi:['panel','sun','tank']},
 'pressure-booster':{name:'Pressure booster',t:['Better water pressure','for your home.'],bc:'Pressure booster',img:'img/hp-domestic.webp',alt:'Pressure booster pumps and pressure tank on a utility wall (placeholder image)',pimg:'img/hp-domestic.webp',palt:'Pressure booster pumps and pressure tank (placeholder image)',
  lede:'Steady water pressure for taps and showers at home. We check your set-up, recommend the right pump and install it.',
  howl:'A booster pump raises the pressure of the water already reaching your home.',
  steps:[['Water reaches the pump','Your existing supply flows to the booster.'],['Pressure is raised','The pump increases pressure and keeps it steady.'],['Taps and showers improve','Water reaches fixtures at a more even pressure.']],
  art:['gauge','drop','tank','shield'],bens:[['Steadier pressure','Smoother flow at taps and showers.'],['Fitted to your set-up','Recommended after a site visit.'],['Works with hot water systems','Can complement a heat pump or solar heater.'],['Installed and serviced by Kairos','One team from site visit to AMC.']],
- pdesc:'Booster pump set to improve water pressure.',pbest:'Homes with weak water pressure',
- who:['Homes with low pressure at taps or showers','Upper floors that get weak flow','Homes adding a new hot water system']},
+ pool:'pump',pdesc:'Steady water pressure.',pbest:'Homes with weak water pressure',
+ who:[['Low pressure','Weak flow at taps or showers'],['Upper floors','Floors that get weak flow'],['New hot water systems','Homes adding a heat pump or solar heater']],whoi:['gauge','building','home']},
 'commercial-heat-pump':{g:'b',name:'Commercial heat pump',t:['Heat pump hot water','for your business.'],bc:'Commercial heat pump',img:'img/range-heat-pump.webp',alt:'Heat pump outdoor unit outside a modern building (illustrative image)',pimg:'img/range-heat-pump.webp',palt:'Heat pump outdoor unit outside a modern building (illustrative image)',
  lede:'Hot water for hotels, hospitals and other commercial sites in Kerala. We survey the site, size the system, install it and support it.',
  howl:'An air-source heat pump moves heat from the surrounding air into your water.',
  steps:[['Draws heat from the air','The outdoor unit takes heat from the surrounding air.'],['Heats the water','That heat is transferred to water for your site.'],['Stores it for use','Hot water is held in storage tanks sized for your demand.']],
  art:['sun','trend','tank','shield'],
  bens:[['Works without direct sun','Hot water through the Kerala monsoon.'],['Lower running cost','Typically lower than electric heating.'],['Sized for your site','Capacity confirmed after a site survey.'],['Installed and serviced by Kairos','One team from survey to AMC.']],
- pdesc:'Air-source water heating with storage, sized to your site.',pbest:'Hotels, hospitals and commercial sites',
- who:['Hotels, resorts and homestays','Hospitals and care facilities','Sites with steady, daily hot water demand']},
+ pool:'hp',pdesc:'Air-source water heating.',pbest:'Hotels, hospitals and commercial sites',
+ who:[['Hotels and resorts','Including homestays'],['Hospitals','And care facilities'],['Steady hot water demand','Sites that use hot water daily']],whoi:['building','building','tank']},
 'hydro-pneumatic':{g:'b',name:'Hydro-pneumatic system',t:['Hydro-pneumatic','pressure systems.'],bc:'Hydro-pneumatic systems',img:'img/hp-domestic.webp',alt:'Pumps and a pressure vessel on a plant room wall (placeholder image)',pimg:'img/hp-domestic.webp',palt:'Pumps and a pressure vessel (placeholder image)',
  lede:'Steady water pressure for buildings with many outlets. We survey the building, specify the system, install it and support it.',
  howl:'Pumps and a pressure vessel work together to keep water pressure steady across a building.',
  steps:[['Pumps feed the system','Pumps move water into the pressure vessel.'],['The vessel holds pressure','A pressure vessel keeps pressure steady as demand changes.'],['Outlets get steady pressure','Taps and showers across the building get a more even supply.']],
  art:['gauge','drop','tank','shield'],
  bens:[['Steadier pressure','Smoother flow at taps and showers.'],['Suited to many outlets','Designed for buildings with several floors or fixtures.'],['Specified for your building','Confirmed after a site survey.'],['Installed and serviced by Kairos','One team from survey to AMC.']],
- pdesc:'Pump and pressure vessel set, specified for your building.',pbest:'Buildings with many outlets',
- who:['Apartments and residential buildings','Hotels and hospitals','Multi-floor commercial buildings']},
+ pool:'pump',pdesc:'Steady pressure for buildings.',pbest:'Buildings with many outlets',
+ who:[['Residential buildings','Including apartments'],['Hotels and hospitals','Many outlets to serve'],['Multi-floor buildings','Commercial and mixed use']],whoi:['building','building','gauge']},
 'industrial-hot-water':{g:'b',name:'Industrial hot water',t:['Industrial hot water','systems.'],bc:'Industrial hot water',img:'img/project-3.webp',alt:'Pressurized solar water heater on a roof (illustrative image)',pimg:'img/project-3.webp',palt:'Pressurized solar water heater on a roof (illustrative image)',
  lede:'Hot water for large and continuous demand. Systems are engineered to your site after a survey, then installed and supported by Kairos.',
  howl:'Every industrial site is different, so we work from your demand.',
  steps:[['Site survey','We study your hot water demand and site conditions.'],['Engineered to your demand','We recommend and size the right system.'],['Installed and supported','Kairos installs it and looks after it afterwards.']],
  art:['tank','panel','gauge','shield'],
  bens:[['Engineered to your demand','Sized after a site survey.'],['Options reviewed on site','Heat sources are compared for your site.'],['One point of contact','A single team from survey to support.'],['Installed and serviced by Kairos','Service and AMC support available.']],
- pdesc:'Hot water system engineered to your site.',pbest:'Factories and large facilities',
- who:['Factories and processing units','Large kitchens and laundries','Sites with high, steady hot water demand']}};
-const icons={sun:'<path d="M15.99 12c0 2.21-1.79 4-3.98 4-2.22 0-4.01-1.79-4.01-4 0-2.22 1.79-4.01 4.01-4.01 2.19 0 3.98 1.79 3.98 4.01z"/><path d="M12.01 1.99v2.01"/><path d="M12.01 20.01v1.99"/><path d="M4.92 4.93l1.42 1.41"/><path d="M17.67 17.66l1.4 1.4"/><path d="M2 12h2"/><path d="M20 12h1.99"/><path d="M6.34 17.66l-1.42 1.4"/><path d="M19.07 4.93l-1.4 1.41"/>',trend:'<path d="M16 7h6v6"/><path d="M22 7l-8.5 8.5-5-5.01-6.5 6.51"/>',tank:'<path d="M21 4.99c0 1.66-4.04 3.01-9 3.01-4.97 0-8.99-1.35-8.99-3.01 0-1.65 4.02-2.99 8.99-2.99 4.96 0 9 1.34 9 2.99z"/><path d="M3.01 4.99v14.01c0 0.8 0.94 1.56 2.63 2.12 1.69 0.57 3.97 0.88 6.36 0.88 2.38 0 4.68-0.31 6.37-0.88 1.69-0.56 2.63-1.32 2.63-2.12v-14.01"/>',shield:'<path d="M20 13c0 5-3.49 7.5-7.67 8.96-0.2 0.07-0.44 0.07-0.66-0.02-4.17-1.44-7.67-3.94-7.67-8.94v-7c0-0.27 0.1-0.52 0.29-0.7 0.18-0.19 0.44-0.29 0.71-0.29 1.99 0 4.49-1.2 6.23-2.72 0.22-0.19 0.49-0.29 0.76-0.29 0.29 0 0.56 0.1 0.77 0.29 1.75 1.52 4.24 2.72 6.25 2.72 0.25 0 0.5 0.1 0.69 0.29 0.19 0.18 0.3 0.43 0.3 0.7v7z"/><path d="M9 12l2 2 4-4.01"/>',panel:'<path d="M11.01 2h1.99"/><path d="M14.29 14l-4.57 7.99"/><path d="M20.99 21.99l-1.55-3.99h-14.89"/><path d="M3 9.99v2.01"/><path d="M6.24 15.05c0.17-0.32 0.42-0.59 0.75-0.76 0.3-0.19 0.65-0.29 1.01-0.29h12c0.18 0 0.35 0.05 0.5 0.13 0.16 0.09 0.28 0.22 0.38 0.38 0.08 0.15 0.11 0.32 0.11 0.49 0 0.18-0.03 0.35-0.13 0.5l-3.11 5.46c-0.17 0.32-0.42 0.58-0.73 0.76-0.3 0.19-0.66 0.27-1.03 0.27h-12c-0.16 0-0.33-0.03-0.49-0.13-0.15-0.09-0.28-0.21-0.37-0.36-0.08-0.15-0.13-0.34-0.13-0.5 0-0.17 0.05-0.36 0.13-0.51l3.11-5.44z"/><path d="M7 2c0 1.06-0.42 2.08-1.16 2.82-0.76 0.76-1.78 1.19-2.84 1.19"/><path d="M8.66 7.66l1.42 1.4"/>',gauge:'<path d="M12 13.99l4-3.99"/><path d="M3.34 18.99c-0.88-1.52-1.34-3.24-1.34-5 0-1.74 0.46-3.46 1.34-4.98 0.88-1.52 2.14-2.79 3.66-3.67 1.52-0.88 3.24-1.34 5-1.34 1.75 0 3.48 0.46 5 1.34 1.52 0.88 2.78 2.15 3.66 3.67 0.88 1.52 1.34 3.24 1.34 4.98 0 1.76-0.46 3.48-1.34 5"/>',drop:'<path d="M12 22.01c1.85 0 3.63-0.75 4.95-2.07 1.32-1.3 2.04-3.09 2.04-4.95 0-1.99-0.99-3.88-2.99-5.49-1.99-1.61-3.5-4-4-6.51-0.49 2.51-2 4.9-3.99 6.51-2.01 1.61-3.01 3.5-3.01 5.49 0 1.86 0.74 3.65 2.04 4.95 1.32 1.32 3.1 2.07 4.96 2.07z"/>'};
-const arrow='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>';
+ pool:'ind',pdesc:'Hot water for large demand.',pbest:'Factories and large facilities',
+ who:[['Factories','And processing units'],['Kitchens and laundries','Large-scale sites'],['High, steady demand','Hot water used continuously']],whoi:['factory','drop','tank']}};
+const icons={sun:'<path d="M12 3v3M5.600 5.600l2.100 2.100M3 12h3M18.400 5.600l-2.100 2.100M21 12h-3"/><circle cx="12" cy="13" r="4"/>',trend:'<path d="M4 18l5-6 4 3 7-9"/><path d="M15 6h5v5"/>',tank:'<rect x="7" y="3" width="10" height="18" rx="3"/><path d="M7 9h10"/>',shield:'<path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>',panel:'<path d="M5 7h14l-2 10H3z"/><path d="M9 7l-1 10M14 7l-.5 10M4 12h14"/>',gauge:'<path d="M4 16a8 8 0 1 1 16 0"/><path d="M12 16l4-5"/>',home:'<path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/><path d="M10 20v-6h4v6"/>',building:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/>',factory:'<path d="M3 20V9l6 4V9l6 4V5h3v15z"/><path d="M3 20h18"/>',drop:'<path d="M12 3c3.500 4.500 6 7.500 6 10.500a6 6 0 0 1-12 0C6 10.500 8.500 7.500 12 3z"/>'};
+const POOL={hp:['project-2','range-heat-pump','hero-garden','dummy-1'],sol:['range-solar','project-3'],pump:['hp-domestic'],ind:['project-3','range-solar','range-heat-pump']};
+const arrow='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 let cur='heat-pump';
 function render(k){cur=k;const s=D[k];
 const $i=id=>document.getElementById(id), esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -727,15 +749,18 @@ const biz=s.g==='b';document.title='Kairos Solar · '+s.name+(biz?' for business
 $i('bc0').textContent=biz?'For business':'For homes';$i('bc0').href=biz?'/business':'/homes';$i('compare').hidden=biz;$i('qhome').textContent=biz?'your site':'your home';
 const xl=$i('xlink');xl.firstChild.nodeValue=biz?'Looking for home solutions? ':'Looking for business solutions? ';xl.href=biz?'/homes':'/business';
 $i('bc').textContent=s.bc;$i('t1').textContent=s.t[0];$i('t2').textContent=s.t[1];$i('lede').textContent=s.lede;$i('how-l').textContent=s.howl;
-$i('hprod').src=s.img;$i('hprod').alt=s.alt;$i('pimg').src=s.pimg;$i('pimg').alt=s.palt;
-$i('pname').textContent=s.name;$i('pdesc').textContent=s.pdesc;$i('pbest').textContent=s.pbest;
+$i('hprod').src=s.img;$i('hprod').alt=s.alt;
+const pool=POOL[s.pool],pos=['50% 50%','70% 50%','30% 50%','60% 40%','40% 60%'],floors=['#dce3ea','#e4eaf1','#dfe7ee','#e6ebf2','#dde5ee'];
+$i('plist').innerHTML=[0,1,2,3,4].map(n=>{const im=pool[n%pool.length];return '<a class="wcard" style="--floor:'+floors[n]+'" href="#cta"><span class="wimg"><img style="object-position:'+pos[n]+'" src="img/'+im+'.webp" width="1200" height="900" alt="'+esc(s.name)+' product image (illustrative)" loading="lazy"></span><div class="wtxt"><span class="warr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8.5 7H17v8.5"/></svg></span><h3>'+esc(s.name)+' · Model '+(n+1)+'</h3><p>'+esc(s.pdesc)+'</p></div></a>'}).join('');
+$i('plist').scrollLeft=0;
 $i('steps').innerHTML=s.steps.map(x=>'<li class="card"><h3>'+esc(x[0])+'</h3><p>'+esc(x[1])+'</p></li>').join('');
-$i('bens').innerHTML=s.bens.map((x,i)=>'<div class="card ben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+icons[s.art[i]]+'</svg><h3>'+esc(x[0])+'</h3><p>'+esc(x[1])+'</p></div>').join('');
-$i('who').innerHTML=s.who.map(x=>'<li>'+esc(x)+'</li>').join('');
+$i('bens').innerHTML=s.bens.map((x,i)=>'<div class="card ben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+icons[s.art[i]]+'</svg><h3>'+esc(x[0])+'</h3><p>'+esc(x[1])+'</p></div>').join('');
+$i('who').innerHTML=s.who.map((x,i)=>'<div class="card ben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+icons[s.whoi[i]]+'</svg><h3>'+esc(x[0])+'</h3><p>'+esc(x[1])+'</p></div>').join('');
 const faqs=[['How big a system do I need?','We size it for your family and your home at the free site visit.'],['How much does it cost?','Pricing depends on the system and your site. We share a quote after the site visit.'],['What warranty and AMC do I get?','Warranty and AMC terms are confirmed on your quote.'],['Who installs and services it?','Kairos installs the system and looks after it afterwards.'],['How do I get started?','Tap Get Free Quote, or call or WhatsApp us, to book a free site visit.']];
 $i('faq').innerHTML=faqs.map(f=>'<details class="card"><summary>'+esc(f[0])+'</summary><p>'+esc(f[1])+'</p></details>').join('');
-$i('xgrid').innerHTML=Object.keys(D).filter(id=>(D[id].g==='b')===biz).map(id=>'<a class="card xcard'+(id===k?' on':'')+'" href="#'+id+'"'+(id===k?' aria-current="page"':'')+'><span>'+esc(D[id].name)+'<small>'+(id===k?'You are viewing this':'View details')+'</small></span>'+arrow+'</a>').join('');
+$i('xgrid').innerHTML=Object.keys(D).filter(id=>(D[id].g==='b')===biz).map((id,n)=>{const o=D[id];return '<a class="wcard'+(id===k?' on':'')+'" style="--floor:'+['#dce3ea','#e4eaf1','#dfe7ee'][n%3]+'" href="#'+id+'"'+(id===k?' aria-current="page"':'')+'><span class="wimg"><img src="'+o.pimg+'" width="1200" height="900" alt="'+esc(o.palt)+'" loading="lazy"></span><div class="wtxt"><span class="warr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8.5 7H17v8.5"/></svg></span><h3>'+esc(o.name)+'</h3><p>'+esc(o.pdesc)+'</p></div></a>'}).join('')+(()=>{const o=biz?{h:'/homes',i:'project-2',t:'Solutions for homes',d:'Heat pumps, solar and boosters.'}:{h:'/business',i:'range-heat-pump',t:'Solutions for business',d:'Hot water and pressure systems.'};return '<a class="wcard" style="--floor:#e6ebf2" href="'+o.h+'"><span class="wimg"><img src="img/'+o.i+'.webp" width="1200" height="900" alt="" loading="lazy"></span><div class="wtxt"><span class="warr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8.5 7H17v8.5"/></svg></span><h3>'+o.t+'</h3><p>'+o.d+'</p></div></a>'})();
 }
+document.querySelectorAll('#products .ibtn').forEach(b=>b.addEventListener('click',()=>{const l=$i('plist');l.scrollBy({left:+b.dataset.d*(l.firstElementChild.offsetWidth+24),behavior:'smooth'})}));
 render(D[location.hash.slice(1)]?location.hash.slice(1):'heat-pump');
 addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(D[h]&&h!==cur){render(h);scrollTo(0,0)}});
 })();

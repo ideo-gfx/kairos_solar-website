@@ -741,6 +741,19 @@ details p{padding:0 56px 18px var(--cp);font-size:15.5px}
 #milestones .mslist:not(.out)>.mcard:nth-child(2){animation-delay:.34s}
 #milestones .mslist:not(.out)>.mcard:nth-child(3){animation-delay:.58s}
 #milestones .mslist:not(.out)>.mcard:nth-child(4){animation-delay:.82s}
+/* section intros: heading then description fade up, then cards appear one by one */
+main .shead.reveal,.shead.reveal{transition:none}.shead.reveal.out{opacity:1;transform:none}
+.shead.reveal h2,.shead.reveal .lede{transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.shead.reveal .lede{transition-delay:.15s}
+.shead.reveal.out h2,.shead.reveal.out .lede{opacity:0;transform:translate3d(0,26px,0)}
+#what .abt4:not(.out)>*,#partners .abt3:not(.out)>*{animation:mspop .9s var(--ease) backwards;animation-delay:.1s}
+#what .abt4:not(.out)>:nth-child(2),#partners .abt3:not(.out)>:nth-child(2){animation-delay:.3s}
+#what .abt4:not(.out)>:nth-child(3),#partners .abt3:not(.out)>:nth-child(3){animation-delay:.5s}
+#what .abt4:not(.out)>:nth-child(4){animation-delay:.7s}
+.tmwrap.reveal{transition:none}.tmwrap.reveal.out{opacity:1;transform:none}
+.tmwrap .tmc{transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.tmwrap .tmc:nth-child(2){transition-delay:.15s}.tmwrap .tmc:nth-child(3){transition-delay:.3s}.tmwrap .tmc:nth-child(4){transition-delay:.45s}.tmwrap .tmc:nth-child(5){transition-delay:.6s}.tmwrap .tmc:nth-child(6){transition-delay:.75s}
+.tmwrap.out .tmc{opacity:0;transform:translate3d(0,40px,0)}
 /* hero intro: card fades in, then title, text and buttons fade up in turn */
 @keyframes hfade{from{opacity:0}}
 @keyframes hfadeup{from{opacity:0;transform:translate3d(0,22px,0)}}

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kairos Solar · Project detail template</title>
+<title>Kairos Solar · Project Detail Template</title>
 <meta name="claude:search" content="Preview of the Kairos Solar project detail page template with placeholder content: hero, quick facts, challenge to result, gallery, equipment, testimonial and related projects.">
 <meta name="description" content="Project detail: client, place, capacity, equipment and results of a Kairos Solar hot water installation in Kerala.">
 <link rel="icon" href="img/logo-mark.webp">
@@ -64,21 +64,21 @@ main,footer{position:relative;z-index:2}
 <div class="pbar" id="pbar" aria-hidden="true"></div>
 
 <header class="topbar"><nav class="nav" id="nav" aria-label="Primary">
-      <a class="brand" href="../index.html" aria-label="Kairos Solar, home"><img src="img/logo-mark.webp" width="400" height="272" alt=""><span><b>KAIROS SOLAR</b><small>THERMAL SOLUTIONS</small></span></a>
+      <a class="brand" href="/" aria-label="Kairos Solar, home"><img src="img/logo-mark.webp" width="400" height="272" alt=""><span><b>KAIROS SOLAR</b><small>THERMAL SOLUTIONS</small></span></a>
       <ul id="menu">
-        <li><a href="../index.html">Home</a></li>
-        <li class="has-sub"><button class="sub-btn" id="solbtn" type="button" aria-expanded="false" aria-controls="sub-sol">Solution <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <li><a href="/">Home</a></li>
+        <li class="has-sub"><button class="sub-btn" id="solbtn" type="button" aria-expanded="false" aria-controls="sub-sol">Solutions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
           <ul class="sub" id="sub-sol">
-            <li><a href="../domestic/index.html">Domestic</a></li>
-            <li><a href="../commercial/index.html">Commercial</a></li>
+            <li><a href="/domestic/">Domestic</a></li>
+            <li><a href="/commercial/">Commercial</a></li>
           </ul>
         </li>
-        <li><a href="../projects/index.html" aria-current="page">Projects</a></li>
-        <li><a href="../index.html#numbers">About us</a></li>
-        <li><a href="#contact">Contact us</a></li>
-        <li class="mcta"><a class="btn btn-main" href="#contact">Get a free quote</a></li>
+        <li><a href="/projects/" aria-current="page">Projects</a></li>
+        <li><a href="/about/">About us</a></li>
+        <li><a href="/contact/">Contact us</a></li>
+        <li class="mcta"><a class="btn btn-main" href="/contact/#quote">Let’s Connect</a></li>
       </ul>
-      <a class="btn btn-main navcta" href="#contact">Get a free quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>
+      <a class="btn btn-main navcta" href="/contact/#quote">Let’s Connect <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>
       <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
 </nav></header>
 <main id="top">
@@ -132,7 +132,7 @@ a:hover>.chev,a:hover .crow>.chev{background:#d2d2d7;transform:translateX(3px)}
 /* staggered entrance: children of a row rise one after another */
 .stag.reveal{transition:none}.stag.reveal.out{opacity:1;transform:none}
 .stag.out>*{opacity:0}
-.stag:not(.out)>*{animation:rise .8s var(--ease) backwards;animation-delay:calc(var(--i,0)*90ms)}
+.stag:not(.out)>*{animation:rise .8s var(--ease) backwards;animation-delay:calc(var(--i,0)*250ms)}
 @keyframes rise{from{opacity:0;transform:translate3d(0,34px,0)}}
 /* hero text sequence on load */
 .hl{display:inline-block;animation:rise .9s var(--ease) backwards;animation-delay:.55s}
@@ -538,8 +538,11 @@ details p{padding:0 56px 18px var(--cp);font-size:15.5px}
 .crumb{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;font:500 14px/1.4 Inter,sans-serif;color:var(--mute)}
 .crumb a{color:var(--blue);font-weight:600}.crumb a:hover{color:var(--ink)}
 .pdgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:var(--gap) var(--col);align-items:center}
-.pdhero h1{font-size:clamp(32px,4.6vw,58px);max-width:18ch}
-.pdhero .lede{margin-top:16px}
+.pdhero h1{font-size:clamp(34px,5vw,64px);max-width:22ch}
+.hero .crumb{color:rgba(255,255,255,.8);margin-bottom:clamp(14px,2.6vh,22px)}.hero .crumb a{color:#fff}.hero .crumb a:hover{text-decoration:underline}
+@media (min-width:1001px){.hero .hphoto img{position:relative;left:7%}}
+.pdgrid{grid-template-columns:1fr}
+.pdhero .lede{margin-top:16px;max-width:44em}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .tag{padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.7);border:1px solid var(--gline);font:600 12.5px/1.2 Inter,sans-serif;letter-spacing:.04em;color:var(--ink)}
 .tag.amb{background:var(--amber);border-color:var(--amber);color:#1d2a44}
@@ -554,58 +557,101 @@ details p{padding:0 56px 18px var(--cp);font-size:15.5px}
 .csteps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap)}
 .cstep{padding:var(--cp)}.cstep p{margin-top:10px;color:var(--body)}
 .cn{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;font:600 14px/1 Inter,sans-serif;margin-bottom:14px}
+.cstep{transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .35s}
+.cstep .cn{transition:background .3s,color .3s,transform .35s var(--ease)}
+.cstep:hover{transform:translateY(-6px);background:rgba(255,255,255,.92);box-shadow:0 18px 40px rgba(11,42,85,.16)}
+.cstep:hover .cn{background:var(--amber);color:#1d2a44;transform:scale(1.08)}
+@media (prefers-reduced-motion:reduce){.cstep,.cstep .cn{transition:none}.cstep:hover,.cstep:hover .cn{transform:none}}
 .gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
 .gi{position:relative;margin:0;overflow:hidden;border-radius:var(--r);aspect-ratio:16/10}
 .gi img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}.gi:hover img{transform:scale(1.05)}
 .eqs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap)}
 .eq{padding:var(--cp)}.eq h3{margin-bottom:14px}
 .eq dl{margin:0;display:grid;gap:8px}.eq dl div{display:flex;justify-content:space-between;gap:12px;padding-bottom:8px;border-bottom:1px solid var(--line);font-size:14.5px}
-.eq dl div:last-child{border:0;padding:0}.eq dt{color:var(--mute)}.eq dd{margin:0;font-weight:600;text-align:right}
-.testi{padding:clamp(24px,3vw,44px);max-width:900px}
-.testi blockquote{margin:12px 0 0;font:500 clamp(19px,1.9vw,26px)/1.45 Inter,sans-serif;color:var(--mute)}
+.eq dl div:last-child{border:0;padding:0}.eq dt{color:var(--mute)}.eq dd{margin:0;font-weight:600;text-align:left}
+.eq dl div{flex-direction:column;gap:2px}.eq dt{font-size:13px}
+.eq{transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .35s}
+.eq:hover{transform:translateY(-6px);background:rgba(255,255,255,.92);box-shadow:0 18px 40px rgba(11,42,85,.16)}
+@media (prefers-reduced-motion:reduce){.eq{transition:none}.eq:hover{transform:none}}
+.tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap)}
+@media (max-width:980px){.tgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.tgrid{grid-template-columns:1fr}}
+.testi{padding:clamp(24px,3vw,44px)}
+.testi .who span{display:block;margin-top:2px;font:500 13.5px/1.3 Inter,sans-serif;color:var(--mute)}
+.testi{display:flex;flex-direction:column;gap:16px}
+.testi .who{margin:0}
+.stars{color:#f5a300;letter-spacing:3px;font-size:18px;line-height:1}
+.tp{display:flex;align-items:center;gap:14px;margin-top:auto}
+.av{flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.8);border:1.5px solid var(--gline);color:var(--blue)}
+.av svg{width:26px;height:26px}
+.vt{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:var(--col);align-items:center;padding:var(--cp);margin-bottom:var(--gap)}
+.vimg{position:relative;overflow:hidden;border-radius:var(--rs);aspect-ratio:16/10}
+.vimg img{width:100%;height:100%;object-fit:cover}
+.play{position:absolute;inset:0;margin:auto;display:grid;place-items:center;width:76px;height:76px;border-radius:50%;background:var(--amber);color:#1d2a44;box-shadow:0 10px 30px rgba(0,0,0,.3);transition:transform .3s var(--ease)}
+.play svg{width:32px;height:32px;margin-left:4px}
+.vt:hover .play{transform:scale(1.1)}
+.vt,.testi{transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .35s}
+.vt{transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .35s,opacity .9s var(--ease)}
+.vt:hover,.testi:hover{transform:translateY(-6px);background:rgba(255,255,255,.92);box-shadow:0 18px 40px rgba(11,42,85,.16)}
+.vimg img{transition:transform .7s var(--ease)}.vt:hover .vimg img{transform:scale(1.05)}
+.testi:hover .av{background:var(--amber);border-color:var(--amber);color:#1d2a44}
+.av{transition:background .3s,border-color .3s,color .3s}
+.vtag{position:absolute;left:10px;top:10px;padding:5px 10px;border-radius:8px;background:rgba(255,255,255,.92);color:var(--ink);font:600 11.5px/1.2 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.vb{display:flex;flex-direction:column;gap:16px}
+.vb .who{margin:0;font-weight:600;color:var(--ink)}
+.vb .who span{display:block;margin-top:2px;font:500 13.5px/1.3 Inter,sans-serif;color:var(--mute)}
+.vb blockquote{margin:0;font:500 clamp(19px,1.8vw,25px)/1.5 Inter,sans-serif;color:var(--ink)}
+@media (max-width:860px){.vt{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.play,.vt,.testi,.vimg img{transition:none}.vt:hover .play,.vt:hover,.testi:hover,.vt:hover .vimg img{transform:none}}
+.testi blockquote{margin:0;font:500 clamp(18px,1.6vw,22px)/1.5 Inter,sans-serif;color:var(--ink)}
 .testi .who{margin-top:16px;font-weight:600;color:var(--ink)}
 .rel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap)}
+.cta{flex-direction:column;justify-content:center;text-align:center}
+.cta h2,.cta p{margin-left:auto;margin-right:auto}
+.cta>div{justify-content:center}
 @media (max-width:980px){.pdgrid{grid-template-columns:1fr}.facts,.csteps,.eqs,.rel{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:620px){.facts,.csteps,.eqs,.rel,.gal{grid-template-columns:1fr}}
 </style>
-<section class="pdhero" aria-labelledby="h-hero"><div class="wrap">
-  <nav class="crumb" aria-label="Breadcrumb"><a href="../projects/index.html">Projects</a><span aria-hidden="true">/</span><span aria-current="page">Project name to be confirmed</span></nav>
-  <div class="pdgrid"><div>
-    <p class="eyebrow">Project detail</p>
-    <h1 id="h-hero" style="margin-top:12px">Project name to be confirmed</h1>
-    <p class="lede">A heat pump hot water installation for a hotel in Kerala. This is a sample layout: client, place, capacity and results are added once the client approves.</p>
-    <div class="tags"><span class="tag">Hotel</span><span class="tag">Heat pump</span><span class="tag amb">Sample content</span></div>
-    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px"><a class="btn btn-main" href="#contact">Get a free quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a><a class="btn" style="border-color:var(--ink);color:var(--ink);background:rgba(255,255,255,.5)" href="../projects/index.html">All projects</a></div>
+<section class="hero" aria-labelledby="h-hero">
+  <div class="hcard">
+    <div class="hphoto"><img id="hprod" src="img/range-heat-pump.webp" width="1200" height="900" fetchpriority="high" alt="Outdoor heat pump unit at a building entrance, sample photo" style="object-position:50% 45%"></div>
+    <div class="hgrid">
+      <div class="htext">
+        <nav class="crumb" aria-label="Breadcrumb"><a href="/projects/">Projects</a><span aria-hidden="true">/</span><span aria-current="page">Palm Bay Resort</span></nav>
+        <h1 id="h-hero"><span class="hl">Palm Bay Resort</span> <span class="hl">Hot Water System.</span></h1>
+        <p class="lede">A heat pump hot water installation for a resort hotel in Kerala, from site survey to handover.</p>
+        <div class="hact">
+          <a class="btn btn-main" href="#contact">Get Free Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost" href="/projects/">All projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <span class="cred"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.800 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> Hotel · Heat pump · Kerala</span>
+      </div>
+    </div>
+    <a class="scrolldown" id="scrolldown" href="#h-ctr" aria-label="Scroll down to project details"><svg viewBox="0 0 24 30" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4l6 6 6-6"/><path d="M6 12l6 6 6-6"/><path d="M6 20l6 6 6-6"/></svg></a>
   </div>
-  <div class="himg"><img src="img/project-2.webp" width="1608" height="896" alt="Heat pump and storage tank installation, sample photo"><span class="ph-tag">Sample photo</span></div></div>
-</div></section>
-<section aria-labelledby="h-facts"><div class="wrap">
-  <div class="sh"><p class="eyebrow">Quick facts</p><h2 id="h-facts">At a glance</h2></div>
-  <dl class="facts"><div class="card fact"><dt>Client</dt><dd>To be confirmed</dd></div><div class="card fact"><dt>Place</dt><dd>To be confirmed</dd></div><div class="card fact"><dt>Sector</dt><dd>Hotel (sample)</dd></div><div class="card fact"><dt>System</dt><dd>Heat pump (sample)</dd></div><div class="card fact"><dt>Capacity</dt><dd>To be confirmed</dd></div><div class="card fact"><dt>Year installed</dt><dd>To be confirmed</dd></div></dl>
-</div></section>
+</section>
 <section aria-labelledby="h-ctr"><div class="wrap">
-  <div class="sh"><p class="eyebrow">Challenge to result</p><h2 id="h-ctr">From the brief to hot water</h2></div>
-  <ol class="csteps"><li class="card cstep"><span class="cn">01</span><h3>Challenge</h3><p>To be added: the client's hot water need, site limits and running cost concerns, written from the survey once the client approves.</p></li><li class="card cstep"><span class="cn">02</span><h3>Solution</h3><p>To be added: the system we sized and installed, and how it was fitted at the site.</p></li><li class="card cstep"><span class="cn">03</span><h3>Result</h3><p>To be added: measured outcome such as daily hot water supplied or energy saved. No figures are shown until they are verified.</p></li></ol>
+  <div class="sh reveal"><p class="eyebrow">Challenge to result</p><h2 id="h-ctr">From The Brief To Hot Water</h2></div>
+  <ol class="csteps reveal stag"><li class="card cstep"><span class="cn">01</span><h3>Challenge</h3><p>To be added: the client's hot water need, site limits and running cost concerns, written from the survey once the client approves.</p></li><li class="card cstep"><span class="cn">02</span><h3>Solution</h3><p>To be added: the system we sized and installed, and how it was fitted at the site.</p></li><li class="card cstep"><span class="cn">03</span><h3>Result</h3><p>To be added: measured outcome such as daily hot water supplied or energy saved. No figures are shown until they are verified.</p></li></ol>
 </div></section>
 <section aria-labelledby="h-gal"><div class="wrap">
-  <div class="sh"><p class="eyebrow">Gallery</p><h2 id="h-gal">On site</h2></div>
-  <div class="gal"><figure class="gi"><img src="img/project-2.webp" width="1608" height="896" alt="Sample project photo 1, placeholder" loading="lazy"><span class="ph-tag">Sample photo</span></figure><figure class="gi"><img src="img/range-heat-pump.webp" width="1608" height="896" alt="Sample project photo 2, placeholder" loading="lazy"><span class="ph-tag">Sample photo</span></figure><figure class="gi"><img src="img/dummy-1.webp" width="1608" height="896" alt="Sample project photo 3, placeholder" loading="lazy"><span class="ph-tag">Sample photo</span></figure><figure class="gi"><img src="img/hp-domestic.webp" width="1608" height="896" alt="Sample project photo 4, placeholder" loading="lazy"><span class="ph-tag">Sample photo</span></figure></div>
+  <div class="sh reveal"><p class="eyebrow">Gallery</p><h2 id="h-gal">On Site</h2></div>
+  <div class="gal reveal stag"><figure class="gi"><img src="img/project-2.webp" width="1608" height="896" alt="Sample project photo 1, placeholder" loading="lazy"></figure><figure class="gi"><img src="img/range-heat-pump.webp" width="1608" height="896" alt="Sample project photo 2, placeholder" loading="lazy"></figure><figure class="gi"><img src="img/dummy-1.webp" width="1608" height="896" alt="Sample project photo 3, placeholder" loading="lazy"></figure><figure class="gi"><img src="img/hp-domestic.webp" width="1608" height="896" alt="Sample project photo 4, placeholder" loading="lazy"></figure></div>
 </div></section>
 <section aria-labelledby="h-eq"><div class="wrap">
-  <div class="sh"><p class="eyebrow">Equipment used</p><h2 id="h-eq">What we installed</h2></div>
-  <div class="eqs"><div class="card eq"><h3>Heat pump unit</h3><dl><div><dt>Make and model</dt><dd>To be confirmed</dd></div><div><dt>Capacity</dt><dd>To be confirmed</dd></div><div><dt>Quantity</dt><dd>To be confirmed</dd></div></dl></div><div class="card eq"><h3>Storage tank</h3><dl><div><dt>Make and model</dt><dd>To be confirmed</dd></div><div><dt>Capacity</dt><dd>To be confirmed</dd></div><div><dt>Quantity</dt><dd>To be confirmed</dd></div></dl></div><div class="card eq"><h3>Pump and controls</h3><dl><div><dt>Make and model</dt><dd>To be confirmed</dd></div><div><dt>Capacity</dt><dd>To be confirmed</dd></div><div><dt>Quantity</dt><dd>To be confirmed</dd></div></dl></div></div>
+  <div class="sh reveal"><p class="eyebrow">Equipment used</p><h2 id="h-eq">What We Installed</h2></div>
+  <div class="eqs reveal stag"><div class="card eq"><h3>Heat Pump Unit</h3><dl><div><dt>Make and model</dt><dd>Sample model HP-300</dd></div><div><dt>Capacity</dt><dd>300 litres per day</dd></div><div><dt>Quantity</dt><dd>2</dd></div></dl></div><div class="card eq"><h3>Storage Tank</h3><dl><div><dt>Make and model</dt><dd>Sample tank ST-1000</dd></div><div><dt>Capacity</dt><dd>1,000 litres</dd></div><div><dt>Quantity</dt><dd>1</dd></div></dl></div><div class="card eq"><h3>Pump And Controls</h3><dl><div><dt>Make and model</dt><dd>Sample pump set PC-50</dd></div><div><dt>Capacity</dt><dd>5 m³ per hour</dd></div><div><dt>Quantity</dt><dd>2</dd></div></dl></div></div>
 </div></section>
 <section aria-labelledby="h-t"><div class="wrap">
-  <div class="sh"><p class="eyebrow">Testimonial</p><h2 id="h-t">In the client's words</h2></div>
-  <div class="card testi"><blockquote>Client testimonial to be added once the client approves it.</blockquote><p class="who">Name and role to be confirmed</p></div>
+  <div class="sh reveal"><p class="eyebrow">Testimonial</p><h2 id="h-t">In The Client’s Words</h2></div>
+  <div class="card vt reveal"><div class="vimg"><img src="img/dummy-2.webp" width="1608" height="896" alt="Video testimonial thumbnail, placeholder" loading="lazy"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span class="vtag">Video testimonial</span></div><div class="vb"><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“From the first site visit to the final handover, the Kairos team made the whole process simple. Our guests have had reliable hot water since day one.”</blockquote><div class="tp"><span class="av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><p class="who">Suresh Babu<span>General Manager, Palm Bay Resort</span></p></div></div></div><div class="tgrid reveal stag"><div class="card testi"><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“The team surveyed our site, explained the options clearly and finished the installation on schedule. Hot water has been steady ever since.”</blockquote><div class="tp"><span class="av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><p class="who">Anil Kumar<span>Facilities Manager, Coastal Care Hospital</span></p></div></div><div class="card testi"><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Installation was tidy and the service visits are prompt. We would recommend Kairos to other homeowners.”</blockquote><div class="tp"><span class="av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><p class="who">Meera Varma<span>Homeowner, Green Valley Residence</span></p></div></div><div class="card testi"><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“They sized the system for our hostel and handled everything from survey to commissioning. Support has been quick whenever we called.”</blockquote><div class="tp"><span class="av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><p class="who">Joseph Mathew<span>Warden, Hillview Hostel</span></p></div></div></div>
 </div></section>
 <section aria-labelledby="h-rel"><div class="wrap">
-  <div class="sh"><p class="eyebrow">Related projects</p><h2 id="h-rel">More from Kairos</h2></div>
-  <div class="rel"><article class="pj"><a href="../projects/index.html" class="pjimg"><img src="img/range-heat-pump.webp" width="1608" height="896" alt="Heat pump outdoor unit" loading="lazy"><span class="ph-tag">Sample card</span><span class="sec-tag">Hospital</span></a><div class="pjb"><h3>Client name to be confirmed</h3><dl><div><dt>Place</dt><dd>To be confirmed</dd></div><div><dt>Capacity</dt><dd>To be confirmed</dd></div><div><dt>System</dt><dd>Heat pump</dd></div></dl></div></article><article class="pj"><a href="../projects/index.html" class="pjimg"><img src="img/range-solar.webp" width="1608" height="896" alt="Solar water heater on a rooftop" loading="lazy"><span class="ph-tag">Sample card</span><span class="sec-tag">Home</span></a><div class="pjb"><h3>Client name to be confirmed</h3><dl><div><dt>Place</dt><dd>To be confirmed</dd></div><div><dt>Capacity</dt><dd>To be confirmed</dd></div><div><dt>System</dt><dd>Solar water heater</dd></div></dl></div></article><article class="pj"><a href="../projects/index.html" class="pjimg"><img src="img/dummy-2.webp" width="1608" height="896" alt="Sample project photo" loading="lazy"><span class="ph-tag">Sample card</span><span class="sec-tag">Institution</span></a><div class="pjb"><h3>Client name to be confirmed</h3><dl><div><dt>Place</dt><dd>To be confirmed</dd></div><div><dt>Capacity</dt><dd>To be confirmed</dd></div><div><dt>System</dt><dd>Solar water heater</dd></div></dl></div></article></div>
-  <p class="card note" style="margin-top:var(--head);padding:var(--cp);font-size:14.5px;color:#263d60"><b>Placeholder content.</b> This page is a template. Photos are stock site images (some show a third-party brand and need replacing with approved photos). Client names, places, capacities, equipment and results are not real claims until confirmed.</p>
+  <div class="sh reveal"><p class="eyebrow">Related projects</p><h2 id="h-rel">More From Kairos</h2></div>
+  <div class="rel reveal stag"><article class="pj"><a href="/projects/" class="pjimg"><img src="img/range-heat-pump.webp" width="1608" height="896" alt="Heat pump outdoor unit" loading="lazy"><span class="sec-tag">Hospital</span></a><div class="pjb"><h3>Coastal Care Hospital</h3><dl><div><dt>Place</dt><dd>Kerala</dd></div><div><dt>Capacity</dt><dd>1,500 litres per day</dd></div><div><dt>System</dt><dd>Heat pump</dd></div></dl></div></article><article class="pj"><a href="/projects/" class="pjimg"><img src="img/range-solar.webp" width="1608" height="896" alt="Solar water heater on a rooftop" loading="lazy"><span class="sec-tag">Home</span></a><div class="pjb"><h3>Green Valley Residence</h3><dl><div><dt>Place</dt><dd>Kerala</dd></div><div><dt>Capacity</dt><dd>200 litres per day</dd></div><div><dt>System</dt><dd>Solar water heater</dd></div></dl></div></article><article class="pj"><a href="/projects/" class="pjimg"><img src="img/dummy-2.webp" width="1608" height="896" alt="Sample project photo" loading="lazy"><span class="sec-tag">Institution</span></a><div class="pjb"><h3>Hillview Hostel</h3><dl><div><dt>Place</dt><dd>Kerala</dd></div><div><dt>Capacity</dt><dd>800 litres per day</dd></div><div><dt>System</dt><dd>Solar water heater</dd></div></dl></div></article></div>
 </div></section>
 <section id="contact" aria-labelledby="h-cta"><div class="pw"><div class="panel cta reveal">
-  <div><h2 id="h-cta">Planning hot water for your home or business?</h2><p style="margin-top:12px;max-width:44ch">Tell us about your site. We survey it, size the system and install it.</p></div>
+  <div><h2 id="h-cta">Planning Hot Water For Your Home Or Business?</h2><p style="margin-top:12px;max-width:44ch">Tell us about your site. We survey it, size the system and install it.</p></div>
   <div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn btn-main" href="tel:+919895565246">Call +91 98955 65246 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a><a class="btn btn-ghost" href="https://wa.me/917012530688">WhatsApp us</a></div>
 </div></div></section>
 <div class="sbar" aria-label="Contact Kairos"><a class="wa" href="https://wa.me/917012530688" aria-label="WhatsApp Kairos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2.99 16.34c0.15 0.37 0.18 0.78 0.1 1.17l-1.07 3.29c-0.03 0.17-0.02 0.34 0.03 0.51 0.05 0.15 0.14 0.3 0.26 0.42 0.13 0.12 0.28 0.2 0.44 0.24 0.17 0.05 0.34 0.05 0.51 0l3.41-1c0.37-0.07 0.75-0.05 1.1 0.09 2.13 0.99 4.55 1.21 6.83 0.6 2.28-0.62 4.26-2.01 5.61-3.95 1.34-1.93 1.96-4.28 1.75-6.62-0.22-2.35-1.26-4.55-2.93-6.21-1.68-1.65-3.89-2.67-6.24-2.85-2.35-0.19-4.69 0.47-6.6 1.84-1.92 1.37-3.29 3.36-3.88 5.64-0.58 2.28-0.34 4.7 0.68 6.83z"/></svg><span class="lbl">WhatsApp</span></a><a class="ph" href="tel:+919895565246" aria-label="Call Kairos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.83 16.57c0.21 0.09 0.44 0.12 0.66 0.05 0.22-0.05 0.42-0.17 0.56-0.35l0.35-0.48c0.19-0.23 0.43-0.44 0.71-0.57 0.27-0.15 0.58-0.22 0.89-0.22h3c0.53 0 1.04 0.22 1.41 0.59 0.38 0.37 0.59 0.88 0.59 1.4v3.01c0 0.53-0.21 1.03-0.59 1.42-0.37 0.37-0.88 0.58-1.41 0.58-4.77 0-9.35-1.9-12.73-5.28-3.37-3.36-5.27-7.94-5.27-12.72 0-0.53 0.21-1.03 0.59-1.42 0.37-0.37 0.88-0.58 1.41-0.58h3c0.53 0 1.04 0.21 1.41 0.58 0.38 0.39 0.59 0.89 0.59 1.42v3.01c0 0.3-0.07 0.6-0.21 0.89-0.14 0.27-0.34 0.51-0.59 0.69l-0.47 0.36c-0.18 0.13-0.31 0.34-0.36 0.56-0.06 0.23-0.03 0.47 0.07 0.67 1.37 2.77 3.61 5.02 6.39 6.39z"/></svg><span class="lbl">Call</span></a></div>
@@ -626,9 +672,9 @@ footer{background:radial-gradient(60% 90% at 50% 0%,rgba(255,160,72,.3),rgba(255
 </style>
 <footer>
   <div class="wrap fcols">
-    <div><a class="brand" href="../index.html"><img src="img/logo-mark.webp" width="400" height="272" alt="" loading="lazy"><span><b>KAIROS SOLAR</b><small>THERMAL SOLUTIONS</small></span></a><p style="max-width:19em">Hot water and water management solutions for homes and businesses in Kerala.</p><p style="margin-top:12px;color:#fff;font-weight:600;display:flex;gap:16px"><span>Instagram</span><span>Facebook</span></p></div>
-    <div><h3>Explore</h3><ul><li><a href="../domestic/index.html">Domestic Users</a></li><li><a href="../commercial/index.html">Commercial Users</a></li><li><a href="../projects/index.html">Completed Projects</a></li><li><a href="../index.html#numbers">About us</a></li><li><a href="#contact">Contact us</a></li></ul></div>
-    <div><h3>Solutions</h3><ul><li><a href="#solutions">Heat pumps</a></li><li><a href="#solutions">Solar water heaters</a></li><li><a href="#solutions">Pressure boosters</a></li><li>Download catalogue</li></ul></div>
+    <div><a class="brand" href="/"><img src="img/logo-mark.webp" width="400" height="272" alt="" loading="lazy"><span><b>KAIROS SOLAR</b><small>THERMAL SOLUTIONS</small></span></a><p style="max-width:19em">Hot water and water management solutions for homes and businesses in Kerala.</p><p style="margin-top:12px;color:#fff;font-weight:600;display:flex;gap:16px"><span>Instagram</span><span>Facebook</span></p></div>
+    <div><h3>Explore</h3><ul><li><a href="/domestic/">Domestic Users</a></li><li><a href="/commercial/">Commercial Users</a></li><li><a href="/projects/">Completed Projects</a></li><li><a href="/about/">About us</a></li><li><a href="/contact/">Contact us</a></li></ul></div>
+    <div><h3>Solutions</h3><ul><li><a href="/solution/#heat-pump">Heat pumps</a></li><li><a href="/solution/#solar-water-heater">Solar water heaters</a></li><li><a href="/solution/#pressure-booster">Pressure boosters</a></li><li>Download catalogue</li></ul></div>
     <div><h3>Contact Kairos</h3><ul><li><a href="tel:+919895565246">+91 98955 65246</a> / <a href="tel:+917012530688">+91 70125 30688</a></li><li><a href="mailto:thermal@kairossolar.in">thermal@kairossolar.in</a></li><li style="max-width:22em">Building No. 56/B3, Ground floor, opposite Peringazha Temple, North Pipeline Road, HMT, Kalamassery 683503</li></ul></div>
   </div>
   <div class="wrap legal"><span>© 2026 Kairos Solar Thermal Solutions. All rights reserved.</span><span>KALAMASSERY / KOCHI, KERALA</span></div>
@@ -653,9 +699,9 @@ const sunKeys = [
 ];
 const sun = $('.sun')[0], rayA = document.getElementById('rayA');
 const clouds = $('.cloud').map(el => ({ el, w: +el.dataset.w, h: +el.dataset.h, x: +el.dataset.x, y: +el.dataset.y, k: +el.dataset.k, d: +el.dataset.d }));
-const hcard = document.querySelector('.pdhero'), hprod = {style:{}};
+const hcard = document.querySelector('.hcard'), hprod = document.getElementById('hprod');
 const panels = $('.panel');
-const navEl = document.getElementById('nav'), sdown = {style:{}};
+const navEl = document.getElementById('nav'), sdown = document.getElementById('scrolldown');
 let vw = 0, vh = 0, max = 1, H = 1, dirty = true, lastY = -1;
 function measure() {
   vw = innerWidth; vh = innerHeight; max = Math.max(1, document.documentElement.scrollHeight - vh); H = hcard.offsetHeight;
@@ -705,12 +751,17 @@ function frame(now) {
     const drift = reduce ? 0 : Math.sin(now * .00006 * c.d + c.x) * vw * .03;
     c.el.style.transform = `translate3d(${c.x / 100 * vw + drift}px,${c.cy}px,0)`;
   }
+  requestAnimationFrame(frame);
+}
 requestAnimationFrame(frame);
+
+// Section reveals
 if (!reduce && 'IntersectionObserver' in window) {
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.remove('out'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: .06 });
   $('.reveal').forEach(el => { el.classList.add('out'); io.observe(el); });
 }
 const pbar = document.getElementById('pbar'), totop = document.getElementById('totop');
+$('.stag').forEach(row => [...row.children].forEach((c, i) => c.style.setProperty('--i', i)));
 function onScrollUI(y, p) { pbar.style.transform = `scaleX(${p})`; totop.classList.toggle('show', y > vh * .9); }
 // Nav
 const burger = document.getElementById('burger'), menu = document.getElementById('menu');

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About Kairos Solar · Heat pumps and solar water heating in Kochi, Kerala</title>
+<title>About Kairos Solar · Heat Pumps And Solar Water Heating In Kochi, Kerala</title>
 <meta name="claude:search" content="About Kairos Solar: who we are, what we do and the brands we work with. Design, supply, installation and service of heat pumps and solar water heaters in Kerala.">
 <meta name="description" content="About Kairos Solar: who we are, what we do and the brands we work with. Design, supply, installation and service of heat pumps and solar water heaters in Kerala.">
 <link rel="icon" href="img/logo-mark.webp">
@@ -100,7 +100,81 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 .pc img{width:100%;aspect-ratio:16/10;object-fit:cover}
 .pc div{padding:var(--cp);display:grid;gap:6px}
 .pc h3{font-size:19px}
+.ph-card .tlink{margin-top:auto;padding-top:12px;border-top:1px solid rgba(150,64,10,.2);width:100%}
+.ph-card a[href^=tel]{margin-bottom:12px}
 .hero .lede{max-width:34em}
+.chead{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;margin-bottom:var(--head)}
+.pill{padding:6px 14px;border-radius:999px;background:var(--amber);color:#1d2a44;font:700 11px/1 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.chead .lede{max-width:40em}
+.cwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:var(--gap) var(--col);align-items:stretch}
+.cinfo{display:flex;flex-direction:column}
+@media (max-width:900px){.cwrap{grid-template-columns:1fr}}
+.ch3{font-size:clamp(22px,2vw,28px);color:var(--ink)}
+.csub{margin:6px 0 0;color:var(--mute);font-size:15px}
+.crows{list-style:none;margin:24px 0 var(--gap);padding:0;display:grid;gap:20px}
+.crows li{display:flex;gap:16px;align-items:flex-start}
+.crows .ci{flex:none;display:grid;place-items:center;width:48px;height:48px;border-radius:var(--rs);background:#e3eefc;color:var(--blue)}
+.crows .ci svg{width:22px;height:22px}
+.crows b{display:block;color:var(--ink);font-size:17px;margin-bottom:3px}
+.crows a,.crows div>span:not(.tag){display:block;font-size:15.5px;color:var(--body);line-height:1.5}
+.crows a{font-weight:600;color:var(--ink)}.crows a:hover{color:var(--blue)}
+.crows .tag{margin-top:6px}
+.wacard{margin-top:auto;background:#fff!important;border:1px solid var(--line);box-shadow:0 30px 60px -34px rgba(8,44,106,.55)!important;border-radius:var(--r);display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:clamp(20px,2.2vw,28px)}
+.wacard .ci{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#e3f6ea;color:#1fa855}
+.wacard .ci svg{width:22px;height:22px}
+.fcard{padding:clamp(22px,3vw,40px);border-radius:var(--r);background:#fff;box-shadow:0 30px 60px -34px rgba(8,44,106,.55);border:1px solid var(--line)}
+.fcard form.qform{margin-top:22px;padding:0;border:0;box-shadow:none;background:none}
+</style>
+<style id="sc-css">
+.sc{position:relative;padding-top:34px}
+.sc-tag{position:absolute;z-index:3;top:0;right:clamp(12px,3vw,40px);display:flex;align-items:center;gap:12px;padding:12px 18px;border-radius:var(--r);background:#fff;border-left:6px solid var(--blue);box-shadow:0 22px 44px -22px rgba(8,44,106,.55)}
+.sc-tag b{display:block;color:var(--ink);font-size:16px}.sc-tag div span{font-size:13.5px;color:var(--mute)}
+.sc-ico{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#e3eefc;color:var(--blue)}
+.sc-ico svg{width:20px;height:20px}
+.sc-card{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);background:#fff;border-radius:var(--rl);border:1px solid var(--line);box-shadow:0 30px 60px -34px rgba(8,44,106,.55);overflow:hidden}
+.sc-left{padding:clamp(24px,3.6vw,52px) clamp(16px,3vw,40px);display:flex;flex-direction:column;align-items:center;gap:18px;border-right:1px solid var(--line)}
+.sc-left h3{font-size:clamp(22px,2vw,28px)}
+.sc-nav{display:flex;align-items:center;gap:22px}
+.sc-nav b{min-width:130px;text-align:center;color:var(--ink);font-size:17px}
+.sc-arrow{display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:50%;background:#e6effc;color:var(--ink);cursor:pointer;transition:background .2s}
+.sc-arrow:hover:not(:disabled){background:#d2e3fa}.sc-arrow:disabled{opacity:.35;cursor:default}
+.sc-arrow svg{width:20px;height:20px}
+.sc-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;width:100%;max-width:480px;justify-items:center}
+#sc-head span{font:600 12px/1 Inter,sans-serif;letter-spacing:.06em;color:#7b8ca6;padding:6px 0}
+.sc-day{position:relative;width:100%;max-width:56px;aspect-ratio:1;border:0;border-radius:50%;background:#e6effc;color:#1f4a8a;font:600 15px/1 Inter,sans-serif;cursor:pointer;transition:background .2s,transform .2s,box-shadow .2s}
+.sc-day:hover:not(:disabled){background:#d2e3fa;transform:translateY(-2px)}
+.sc-day[aria-pressed=true]{background:linear-gradient(150deg,#2a6fd0,#0a2f6e);color:#fff;box-shadow:0 10px 20px -8px rgba(10,47,110,.7)}
+.sc-day.today::after{content:"";position:absolute;left:50%;bottom:7px;translate:-50% 0;width:5px;height:5px;border-radius:50%;background:currentColor}
+.sc-day:disabled{background:transparent;color:#b3c0d3;cursor:default}
+.sc-day.hol:disabled{background:#fff0cd;color:#96400a;cursor:default;font-size:13px}
+.sc-day.hol:disabled::before{content:"H";position:absolute;top:5px;right:9px;font:700 9px/1 Inter,sans-serif;color:#d97706}
+.sc-day.sundy:disabled{text-decoration:line-through;text-decoration-color:rgba(123,140,166,.5)}
+.sc-legend{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margin:4px 0 0;padding:0;font-size:13px;color:var(--mute)}
+.sc-legend li{display:flex;align-items:center;gap:7px}
+.sc-legend i{display:block;width:14px;height:14px;border-radius:50%}
+.l-av{background:#e6effc;border:1px solid #b6cbe8}.l-hol{background:#fff0cd;border:1px solid #f0c36a}.l-cl{background:transparent;border:1px dashed #b3c0d3}
+.sc-right{padding:clamp(24px,3.6vw,52px) clamp(16px,3vw,40px);padding-top:clamp(84px,8vw,110px);display:flex;flex-direction:column;gap:14px;justify-content:flex-start}
+.sc-hrs{display:flex;align-items:center;gap:12px;max-width:340px;padding:12px 14px;border-radius:12px;background:#f3f7fd}.sc-hrs b{display:block;color:var(--ink);font-size:15px}.sc-hrs div span{font-size:13px;color:var(--mute);line-height:1.4}
+.sc-date{font:700 clamp(18px,1.6vw,22px)/1.25 Inter,sans-serif;color:var(--ink);letter-spacing:-.01em}
+.sc-slots{display:grid;gap:10px;max-width:340px}
+.sc-slot{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;border:0;border-radius:12px;background:#e6effc;color:#1f4a8a;font:600 17px/1 Inter,sans-serif;cursor:pointer;transition:background .2s,transform .2s}
+.sc-slot:hover{background:#d2e3fa}
+.sc-slot[aria-pressed=true]{background:linear-gradient(150deg,#2a6fd0,#0a2f6e);color:#fff;transform:scale(1.04)}
+.sc-slot svg{width:20px;height:20px}
+.sc-empty{color:var(--mute);font-size:15px}
+.sc-note{min-height:1.4em;font-size:13.5px;color:var(--mute);margin:0}
+.sc-foot{margin:12px 4px 0;font-size:13px;color:var(--mute)}
+@media (max-width:900px){.sc-card{grid-template-columns:1fr}.sc-left{border-right:0;border-bottom:1px solid var(--line)}.sc-tag{position:static;margin:0 0 14px}.sc{padding-top:0}.sc-right{padding-top:28px}.sc-slots{max-width:none}}
+</style>
+<style id="sc-css2">
+.sc-right{position:relative;padding:0!important}
+.sc-rin{position:absolute;inset:0;display:flex;flex-direction:column;gap:14px;padding:clamp(24px,3.6vw,52px) clamp(16px,3vw,40px);padding-top:clamp(56px,5vw,64px)}
+.sc-rin .sc-hrs,.sc-rin .sc-date,.sc-rin .sc-note{flex:none}
+.sc-rin .sc-slots{flex:1;min-height:0;max-width:none;overflow-y:auto;align-content:start;padding-right:8px;scrollbar-width:thin;scrollbar-color:#b6cbe8 transparent;overscroll-behavior:contain}
+.sc-rin .sc-slots::-webkit-scrollbar{width:6px}.sc-rin .sc-slots::-webkit-scrollbar-thumb{background:#b6cbe8;border-radius:6px}
+.sc-rin .sc-hrs{max-width:none}
+.sc-rin .sc-slot{flex:none}
+@media (max-width:900px){.sc-right{padding:0!important}.sc-rin{position:static;padding:24px 16px}.sc-rin .sc-slots{max-height:340px}}
 </style>
 <link rel="stylesheet" href="../meld-v2.css">
 </head>
@@ -141,16 +215,16 @@ main,footer{position:relative;z-index:2}
         <li><a href="/">Home</a></li>
         <li class="has-sub"><button class="sub-btn" id="solbtn" type="button" aria-expanded="false" aria-controls="sub-sol">Solutions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
           <ul class="sub" id="sub-sol">
-            <li><a href="/homes">Domestic</a></li>
-            <li><a href="/business">Commercial</a></li>
+            <li><a href="/domestic/">Domestic</a></li>
+            <li><a href="/commercial/">Commercial</a></li>
           </ul>
         </li>
-        <li><a href="/projects">Projects</a></li>
-        <li><a href="/about" aria-current="page">About us</a></li>
-        <li><a href="/contact">Contact us</a></li>
-        <li class="mcta"><a class="btn btn-main" href="/contact#quote">Get Free Quote</a></li>
+        <li><a href="/projects/">Projects</a></li>
+        <li><a href="/about/" aria-current="page">About us</a></li>
+        <li><a href="/contact/">Contact us</a></li>
+        <li class="mcta"><a class="btn btn-main" href="/contact/#quote">Let’s Connect</a></li>
       </ul>
-      <a class="btn btn-main navcta" href="/contact#quote">Get Free Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>
+      <a class="btn btn-main navcta" href="/contact/#quote">Let’s Connect <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>
       <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
 </nav></header>
 <main id="top">
@@ -604,6 +678,14 @@ details p{padding:0 56px 18px var(--cp);font-size:15.5px}
 .ac .ico{display:grid;place-items:center;width:48px;height:48px;border-radius:var(--rs);background:#e3eefc;color:var(--blue)}
 .ac .ico svg{width:22px;height:22px}
 .ac h3{font-size:19px}.ac p{font-size:15px}
+.tmtrack{padding-top:12px;padding-bottom:36px;margin-top:-12px;margin-bottom:-36px}
+.tmc img{transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.tmc h3{transition:color .3s}
+#partners .pcard,#partners .ac{transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+@media (hover:hover){.tmc:hover img{transform:translateY(-8px);box-shadow:0 30px 44px -24px rgba(8,44,106,.6)}.tmc:hover h3{color:var(--blue)}#partners .pcard:hover,#partners .ac:hover{transform:translateY(-8px);box-shadow:inset 0 1px 0 rgba(255,255,255,.85),0 30px 50px -26px rgba(8,44,106,.55)}}
+#what .ac{transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+#what .ac .ico{transition:background .3s,color .3s,transform .4s var(--ease)}
+@media (hover:hover){#what .ac:hover{transform:translateY(-8px);box-shadow:inset 0 1px 0 rgba(255,255,255,.85),0 30px 50px -26px rgba(8,44,106,.55)}#what .ac:hover .ico{background:var(--blue);color:#fff;transform:scale(1.08) rotate(-4deg)}}
 .big{font:700 clamp(30px,3.4vw,44px)/1 Inter,sans-serif;color:var(--ink);letter-spacing:-.03em}
 .story{padding:clamp(22px,2.8vw,40px);display:flex;flex-direction:column;gap:14px}
 .story p{font-size:17px;line-height:1.6}
@@ -638,12 +720,15 @@ details p{padding:0 56px 18px var(--cp);font-size:15.5px}
 .msyr::after{content:'';display:block;width:44px;height:5px;border-radius:3px;background:var(--amber);margin-top:14px;-webkit-text-fill-color:initial}
 .mcard h3{font-size:clamp(18px,1.5vw,21px);margin-bottom:8px}
 .mcard p{font-size:14.5px;color:var(--mute)}
+.mcard{transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .3s}
+.msyr::after{transition:width .4s var(--ease)}
+@media (hover:hover){.mcard:hover{transform:translateY(-8px);border-color:rgba(248,189,0,.7);box-shadow:0 34px 56px -30px rgba(8,44,106,.6)}.mcard:hover .msyr::after{width:88px}}
 @media (max-width:1100px){.mslist{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:600px){.mslist{grid-template-columns:1fr}.mcard{min-height:0;gap:32px}}
 .sstory{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);gap:clamp(20px,3vw,40px) clamp(28px,5vw,72px);padding:0;background:none;border:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
 .sside{font-size:15px;line-height:1.45;color:var(--ink);max-width:19em;font-weight:500}
 .smain{display:grid;gap:18px;align-content:start}
-.smain h2{font-size:clamp(28px,3.4vw,46px);line-height:1.1;letter-spacing:-.035em}
+.smain h2{font-size:clamp(28px,3.1vw,42px);line-height:1.1;letter-spacing:-.035em}
 .sp{font-size:16px;color:var(--mute);max-width:46em}
 .snums{display:flex;flex-wrap:wrap;gap:20px clamp(28px,5vw,64px);margin-top:clamp(28px,3.4vw,48px)}
 .snums b{display:block;font:500 clamp(40px,4.6vw,64px)/1 Inter,sans-serif;letter-spacing:-.04em;color:var(--ink)}
@@ -657,34 +742,86 @@ details p{padding:0 56px 18px var(--cp);font-size:15.5px}
 @media (max-width:900px){.sstory{grid-template-columns:1fr}}
 .hcard.short .hphoto::after{background:linear-gradient(90deg,#06265c 0%,rgba(6,38,92,.97) 30%,rgba(8,45,106,.88) 46%,rgba(10,52,120,.55) 62%,rgba(10,52,120,0) 82%),linear-gradient(0deg,rgba(5,26,64,.45),rgba(5,26,64,0) 34%)}
 .hcard.short .htext h1,.hcard.short .htext .lede{text-shadow:0 2px 18px rgba(4,22,56,.45)}
+/* story intro: text, numbers and logos fade up in turn when the section enters view */
+.sstory.reveal{transition:none}.sstory.reveal.out{opacity:1;transform:none}
+.sstory>.sside,.sstory .smain>*,.sstory>.slogos{transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.sstory .smain>h2{transition-delay:.12s}.sstory .smain>.sp{transition-delay:.24s}.sstory .smain>.snums{transition-delay:.36s}.sstory>.slogos{transition-delay:.5s}
+.sstory.out>.sside,.sstory.out .smain>*,.sstory.out>.slogos{opacity:0;transform:translate3d(0,26px,0)}
+/* milestones intro: heading fades up, then the cards appear one by one */
+#milestones .shead.reveal{transition:none}#milestones .shead.reveal.out{opacity:1;transform:none}
+#milestones .shead h2,#milestones .shead .lede{transition:opacity 1s var(--ease),transform 1s var(--ease)}
+#milestones .shead .lede{transition-delay:.15s}
+#milestones .shead.out h2,#milestones .shead.out .lede{opacity:0;transform:translate3d(0,26px,0)}
+@keyframes mspop{from{opacity:0;transform:translate3d(0,48px,0) scale(.94)}}
+#milestones .mslist:not(.out)>.mcard{animation:mspop .9s var(--ease) backwards;animation-delay:.1s}
+#milestones .mslist:not(.out)>.mcard:nth-child(2){animation-delay:.34s}
+#milestones .mslist:not(.out)>.mcard:nth-child(3){animation-delay:.58s}
+#milestones .mslist:not(.out)>.mcard:nth-child(4){animation-delay:.82s}
+/* section intros: heading then description fade up, then cards appear one by one */
+main .shead.reveal,.shead.reveal{transition:none}.shead.reveal.out{opacity:1;transform:none}
+.shead.reveal h2,.shead.reveal .lede{transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.shead.reveal .lede{transition-delay:.15s}
+.shead.reveal.out h2,.shead.reveal.out .lede{opacity:0;transform:translate3d(0,26px,0)}
+#what .abt4:not(.out)>*,#partners .abt3:not(.out)>*{animation:mspop .9s var(--ease) backwards;animation-delay:.1s}
+#what .abt4:not(.out)>:nth-child(2),#partners .abt3:not(.out)>:nth-child(2){animation-delay:.3s}
+#what .abt4:not(.out)>:nth-child(3),#partners .abt3:not(.out)>:nth-child(3){animation-delay:.5s}
+#what .abt4:not(.out)>:nth-child(4){animation-delay:.7s}
+.tmwrap.reveal{transition:none}.tmwrap.reveal.out{opacity:1;transform:none}
+.tmwrap .tmc{transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.tmwrap .tmc:nth-child(2){transition-delay:.15s}.tmwrap .tmc:nth-child(3){transition-delay:.3s}.tmwrap .tmc:nth-child(4){transition-delay:.45s}.tmwrap .tmc:nth-child(5){transition-delay:.6s}.tmwrap .tmc:nth-child(6){transition-delay:.75s}
+.tmwrap.out .tmc{opacity:0;transform:translate3d(0,40px,0)}
+#partners .abt2.reveal{transition:none}#partners .abt2.reveal.out{opacity:1;transform:none}
+#partners .abt2>*{transition:opacity .9s var(--ease),transform .9s var(--ease),box-shadow .4s var(--ease)}
+#partners .abt2.out>*{opacity:0;transform:translate3d(0,48px,0) scale(.94)}
+#partners .abt2.out>:nth-child(2){transition-delay:.2s}
+/* hero intro: card fades in, then title, text and buttons fade up in turn */
+@keyframes hfade{from{opacity:0}}
+@keyframes hfadeup{from{opacity:0;transform:translate3d(0,22px,0)}}
+@keyframes hsettle{from{transform:scale(1.06)}}
+.hcard.short{animation:hfade 1s ease-out backwards}
+.hcard.short .hphoto img{animation:hsettle 1.8s var(--ease) backwards}
+.hcard.short .hl{animation:hfadeup 1.2s var(--ease) backwards;animation-delay:.45s}
+.hcard.short .hl+.hl{animation-delay:.65s}
+.hcard.short .lede{animation:hfadeup 1.2s var(--ease) backwards;animation-delay:.9s}
+.hcard.short .hact{animation:hfadeup 1.2s var(--ease) backwards;animation-delay:1.1s}
 @media (max-width:1000px){.hcard.short .hphoto::after{background:linear-gradient(0deg,#08275c 0%,rgba(8,39,92,.94) 22%,rgba(8,39,92,.7) 48%,rgba(8,39,92,.2) 75%,rgba(8,39,92,0) 100%)}}
 </style>
 <section class="hero" aria-labelledby="h-hero">
   <div class="hcard short">
     <div class="hphoto"><img id="hprod" src="img/hero-contact.webp" width="1672" height="941" fetchpriority="high" alt="Heat pump outdoor unit and storage tank on a sunlit terrace overlooking a city at sunset" style="object-position:60% 40%"></div>
     <div class="hgrid"><div class="htext">
-      <h1 id="h-hero"><span class="hl">Your hot water</span> <span class="hl">partner in Kerala.</span></h1>
+      <h1 id="h-hero"><span class="hl">Your Hot Water</span> <span class="hl">Partner In Kerala</span></h1>
       <p class="lede">We design, supply, install and service heat pumps, solar water heaters and pumping systems for homes and businesses.</p>
-      <div class="hact"><a class="btn btn-main" href="/contact#quote">Get Free Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a><a class="btn btn-ghost" href="#story">Our story <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a></div>
+      <div class="hact"><a class="btn btn-main" href="/contact/#quote">Let’s Connect <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-ghost" href="#story">Our story <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div></div>
-    <a class="scrolldown" id="scrolldown" href="#next" aria-label="Scroll down"><svg viewBox="0 0 24 30" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 6l5 5 5-5"/><path d="M7 13l5 5 5-5"/></svg></a>
+    <a class="scrolldown" id="scrolldown" href="#next" aria-label="Scroll down"><svg viewBox="0 0 24 30" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4l6 6 6-6"/><path d="M6 12l6 6 6-6"/><path d="M6 20l6 6 6-6"/></svg></a>
   </div>
 </section>
 <section class="sec" id="story" aria-labelledby="h-story"><div class="wrap"><div id="next"></div><div class="card sstory reveal">
   <p class="sside">Take the guesswork out of hot water with a team that designs, supplies, installs and services every system.</p>
-  <div class="smain"><h2 id="h-story">Make smarter hot water choices with heat pumps and solar that match your home or business.</h2>
+  <div class="smain"><h2 id="h-story">Make Smarter Hot Water Choices With Heat Pumps And Solar That Match Your Home Or Business.</h2>
   <p class="sp">Gone are the days of confusing quotes and unclear service. Kairos handles one system from the first site visit to long-term support, so you stay in control of every decision.</p>
   <div class="snums" id="stats" aria-label="Key figures (dummy content)"><div><b>15+</b><span>Years in business</span></div><div><b>500+</b><span>Installations completed</span></div><div><b>4.8</b><span>Customer rating</span></div></div></div>
   <div class="slogos" role="region" aria-label="Our clients"><div class="mq"><figure><img src="img/clients/rajagiri-hospital.webp" alt="Rajagiri Hospital logo" loading="lazy"></figure><figure><img src="img/clients/arctic-hotels-resorts.webp" alt="Arctic Hotels & Resorts logo" loading="lazy"></figure><figure><img src="img/clients/kovilakam-heritage.webp" alt="Kovilakam Heritage logo" loading="lazy"></figure><figure><img src="img/clients/bhima-jewellers.webp" alt="Bhima Jewellers logo" loading="lazy"></figure><figure aria-hidden="true"><img src="img/clients/rajagiri-hospital.webp" alt="" data-a="Rajagiri Hospital logo" loading="lazy"></figure><figure aria-hidden="true"><img src="img/clients/arctic-hotels-resorts.webp" alt="" data-a="Arctic Hotels & Resorts logo" loading="lazy"></figure><figure aria-hidden="true"><img src="img/clients/kovilakam-heritage.webp" alt="" data-a="Kovilakam Heritage logo" loading="lazy"></figure><figure aria-hidden="true"><img src="img/clients/bhima-jewellers.webp" alt="" data-a="Bhima Jewellers logo" loading="lazy"></figure></div></div>
 </div></div></section>
-<section class="sec" id="milestones" aria-labelledby="h-ms"><div class="wrap"><div class="shead full center reveal"><div class="stxt"><h2 id="h-ms">Milestones</h2><p class="lede">Key moments in the Kairos journey, from the first installation to today.</p></div></div><ol class="mslist reveal stag"><li class="mcard"><span class="msyr">2012</span><div><h3>Company founded</h3><p>Kairos Solar starts with solar water heaters for homes in Kochi.</p></div></li><li class="mcard"><span class="msyr">2016</span><div><h3>First commercial project</h3><p>The team takes on its first hotel and hospital hot water installation.</p></div></li><li class="mcard"><span class="msyr">2020</span><div><h3>Service and AMC support</h3><p>A dedicated service team is set up to look after installed systems.</p></div></li><li class="mcard"><span class="msyr">2024</span><div><h3>Heat pumps take the lead</h3><p>Heat pumps become the main focus of the range for homes and businesses.</p></div></li></ol></div></section>
-<section class="sec" id="what" aria-labelledby="h-what"><div class="wrap"><div class="shead reveal"><div class="stxt"><h2 id="h-what">What we do </h2><p class="lede">From first site visit to long-term service, one team handles it.</p></div></div><div class="abt4 reveal stag"><div class="card ac"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.17 6.81c0.53-0.53 0.83-1.24 0.83-1.99 0-0.75-0.3-1.47-0.82-1.99-0.53-0.53-1.25-0.83-2-0.83-0.75 0-1.46 0.3-1.99 0.82l-13.35 13.35c-0.23 0.24-0.4 0.52-0.5 0.83l-1.32 4.36c-0.03 0.08-0.03 0.17-0.01 0.26 0.03 0.09 0.07 0.17 0.14 0.23 0.06 0.07 0.14 0.11 0.23 0.13 0.09 0.03 0.18 0.02 0.26 0l4.36-1.32c0.31-0.1 0.59-0.27 0.83-0.5l13.34-13.35z"/><path d="M15 5l4 4"/></svg></span><h3>Design</h3><p>Site survey and system sizing for your hot water and pumping needs.</p></div><div class="card ac"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.99 21.73c0.31 0.17 0.66 0.27 1.02 0.27 0.34 0 0.69-0.1 0.99-0.27l7-4c0.31-0.17 0.56-0.43 0.73-0.73 0.18-0.3 0.27-0.64 0.27-1v-8.01c0-0.34-0.09-0.69-0.27-0.99-0.17-0.31-0.42-0.56-0.73-0.73l-7-4.01c-0.3-0.17-0.65-0.25-0.99-0.25-0.36 0-0.71 0.08-1.02 0.25l-6.99 4.01c-0.31 0.17-0.56 0.42-0.73 0.73-0.19 0.3-0.27 0.65-0.27 0.99v8.01c0 0.36 0.08 0.7 0.27 1 0.17 0.3 0.42 0.56 0.73 0.73l6.99 4z"/><path d="M12.01 22v-10"/><path d="M3.29 7l8.72 5 8.7-5"/><path d="M7.5 4.27l9 5.14"/></svg></span><h3>Supply</h3><p>Heat pumps, solar water heaters and pumps from approved brand partners.</p></div><div class="card ac"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.69 6.3c-0.16 0.18-0.28 0.44-0.28 0.71 0 0.25 0.12 0.5 0.28 0.69l1.61 1.6c0.19 0.19 0.44 0.29 0.69 0.29 0.27 0 0.53-0.1 0.71-0.29l3.11-3.11c0.32-0.32 0.86-0.22 0.98 0.22 0.31 1.1 0.29 2.27-0.05 3.35-0.34 1.1-0.98 2.06-1.84 2.81-0.86 0.74-1.93 1.21-3.06 1.38-1.11 0.15-2.26-0.02-3.31-0.47l-7.91 7.91c-0.39 0.39-0.93 0.61-1.5 0.61-0.56 0-1.1-0.22-1.49-0.61-0.41-0.41-0.63-0.95-0.63-1.51 0-0.55 0.22-1.1 0.63-1.5l7.91-7.91c-0.48-1.03-0.64-2.2-0.48-3.31 0.16-1.13 0.63-2.2 1.37-3.06 0.75-0.86 1.73-1.51 2.81-1.84 1.08-0.34 2.25-0.36 3.34-0.05 0.44 0.11 0.55 0.66 0.22 0.99l-3.11 3.1z"/></svg></span><h3>Install</h3><p>Installation carried out by the Kairos team at your home or site.</p></div><div class="card ac"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.43 12.93c0.36-0.96 0.57-1.94 0.57-2.92 0-2.13-0.84-4.16-2.34-5.66-1.5-1.51-3.54-2.35-5.66-2.35-2.12 0-4.16 0.84-5.66 2.35-1.5 1.5-2.34 3.53-2.34 5.66 0 4.98 5.54 10.19 7.4 11.79 0.17 0.12 0.38 0.21 0.6 0.21 0.22 0 0.43-0.09 0.6-0.21 0.28-0.23 0.55-0.49 0.81-0.72"/><path d="M15 10.01c0 1.65-1.34 2.99-3 2.99-1.66 0-3-1.34-3-2.99 0-1.66 1.34-3.01 3-3.01 1.66 0 3 1.35 3 3.01z"/><path d="M16 18l2 1.99 4-3.98"/></svg></span><h3>Service</h3><p>Warranty, AMC and after-sales support. Terms to be confirmed.</p></div></div><p class="card note2 reveal">Heat pumps lead, with solar water heaters and pumping systems alongside. See <a class="plink" href="/homes">Domestic</a> or <a class="plink" href="/business">Commercial</a>.</p></div></section>
-<section class="sec" id="team" aria-labelledby="h-team"><div class="wrap"><div class="shead reveal"><div class="stxt"><h2 id="h-team" style="font-size:clamp(40px,5.4vw,76px)">Meet our team</h2><p class="lede">Meet the people behind Kairos. A dedicated group of designers, engineers and installers committed to delivering excellence in every project.</p></div></div></div>
+<section class="sec" id="milestones" aria-labelledby="h-ms"><div class="wrap"><div class="shead full center reveal"><div class="stxt"><h2 id="h-ms">Milestones</h2><p class="lede">Key moments in the Kairos journey, from the first installation to today.</p></div></div><ol class="mslist reveal stag"><li class="mcard"><span class="msyr">2012</span><div><h3>Company Founded</h3><p>Kairos Solar starts with solar water heaters for homes in Kochi.</p></div></li><li class="mcard"><span class="msyr">2016</span><div><h3>First Commercial Project</h3><p>The team takes on its first hotel and hospital hot water installation.</p></div></li><li class="mcard"><span class="msyr">2020</span><div><h3>Service And AMC Support</h3><p>A dedicated service team is set up to look after installed systems.</p></div></li><li class="mcard"><span class="msyr">2024</span><div><h3>Heat Pumps Take The Lead</h3><p>Heat pumps become the main focus of the range for homes and businesses.</p></div></li></ol></div></section>
+<section class="sec" id="what" aria-labelledby="h-what"><div class="wrap"><div class="shead reveal"><div class="stxt"><h2 id="h-what">What We Do?</h2><p class="lede">From first site visit to long-term service, one team handles it.</p></div></div><div class="abt4 reveal stag"><div class="card ac"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg></span><h3>Design</h3><p>Site survey and system sizing for your hot water and pumping needs.</p></div><div class="card ac"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg></span><h3>Supply</h3><p>Heat pumps, solar water heaters and pumps from approved brand partners.</p></div><div class="card ac"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 6a4 4 0 0 0 5 5L9 21a2.800 2.800 0 0 1-4-4z"/><path d="M14 6l3-3"/></svg></span><h3>Install</h3><p>Installation carried out by the Kairos team at your home or site.</p></div><div class="card ac"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 1 0-14 0c0 5 7 11 7 11z"/><path d="M9 10l2 2 4-4"/></svg></span><h3>Service</h3><p>Warranty, AMC and after-sales support. Terms to be confirmed.</p></div></div><p class="card note2 reveal">Heat pumps lead, with solar water heaters and pumping systems alongside. See <a class="plink" href="/domestic/">Domestic</a> or <a class="plink" href="/commercial/">Commercial</a>.</p></div></section>
+<section class="sec" id="team" aria-labelledby="h-team"><div class="wrap"><div class="shead reveal"><div class="stxt"><h2 id="h-team">Meet Our Team</h2><p class="lede">The designers, engineers and installers behind Kairos.</p></div></div></div>
 <div class="tmwrap reveal"><ul class="tmtrack" id="tmtrack" tabindex="0" aria-label="Team members"><li class="tmc"><img src="img/team/t1.svg" width="400" height="500" alt="Dummy portrait of Kylee Danford" loading="lazy"><h3>Kylee Danford</h3><p>Managing Director</p></li><li class="tmc"><img src="img/team/t2.svg" width="400" height="500" alt="Dummy portrait of Tynisha Obey" loading="lazy"><h3>Tynisha Obey</h3><p>Head of Design</p></li><li class="tmc"><img src="img/team/t3.svg" width="400" height="500" alt="Dummy portrait of Hannah Burress" loading="lazy"><h3>Hannah Burress</h3><p>Installation Lead</p></li><li class="tmc"><img src="img/team/t4.svg" width="400" height="500" alt="Dummy portrait of Cyndy Lillibridge" loading="lazy"><h3>Cyndy Lillibridge</h3><p>Service Manager</p></li><li class="tmc"><img src="img/team/t5.svg" width="400" height="500" alt="Dummy portrait of Marcus Reyes" loading="lazy"><h3>Marcus Reyes</h3><p>Sales Engineer</p></li><li class="tmc"><img src="img/team/t6.svg" width="400" height="500" alt="Dummy portrait of Priya Ellison" loading="lazy"><h3>Priya Ellison</h3><p>Project Coordinator</p></li></ul></div>
-<div class="wrap tmnav"><button class="tmb" id="tmprev" type="button" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></button><button class="tmb" id="tmnext" type="button" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></button></div></section>
+<div class="wrap tmnav"><button class="tmb" id="tmprev" type="button" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><button class="tmb" id="tmnext" type="button" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></section>
 <script>(function(){var t=document.getElementById('tmtrack');if(!t)return;function st(){var c=t.querySelector('.tmc');return c?c.getBoundingClientRect().width+24:300}document.getElementById('tmprev').addEventListener('click',function(){t.scrollBy({left:-st(),behavior:'smooth'})});document.getElementById('tmnext').addEventListener('click',function(){t.scrollBy({left:st(),behavior:'smooth'})});t.addEventListener('keydown',function(e){if(e.key==='ArrowRight')t.scrollBy({left:st(),behavior:'smooth'});if(e.key==='ArrowLeft')t.scrollBy({left:-st(),behavior:'smooth'})})})();</script>
-<section class="sec" id="partners" aria-labelledby="h-par"><div class="wrap"><div class="shead reveal"><div class="stxt"><h2 id="h-par">Credentials and brand partners </h2><p class="lede">Only confirmed current partners will be shown, each linking to its official site in a new tab. The names below are candidates awaiting client confirmation.</p></div></div><div class="abt3 reveal stag"><div class="card pcard confirm"><h3>Racold</h3><p>Partnership status and approved wording to be confirmed by Kairos before publishing.</p><a class="plink" href="https://www.racold.com" target="_blank" rel="noopener noreferrer">Official website <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14l11-11"/><path d="M18 13v6c0 0.53-0.21 1.04-0.59 1.41-0.37 0.38-0.88 0.59-1.41 0.59h-11c-0.53 0-1.04-0.21-1.41-0.59-0.38-0.37-0.59-0.88-0.59-1.41v-11c0-0.53 0.21-1.04 0.59-1.41 0.37-0.38 0.88-0.59 1.41-0.59h6"/></svg></a></div><div class="card pcard confirm"><h3>KSB</h3><p>Partnership status and approved wording to be confirmed by Kairos before publishing.</p><a class="plink" href="https://www.ksb.com" target="_blank" rel="noopener noreferrer">Official website <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14l11-11"/><path d="M18 13v6c0 0.53-0.21 1.04-0.59 1.41-0.37 0.38-0.88 0.59-1.41 0.59h-11c-0.53 0-1.04-0.21-1.41-0.59-0.38-0.37-0.59-0.88-0.59-1.41v-11c0-0.53 0.21-1.04 0.59-1.41 0.37-0.38 0.88-0.59 1.41-0.59h6"/></svg></a></div><div class="card pcard confirm"><h3>Grundfos</h3><p>Partnership status and approved wording to be confirmed by Kairos before publishing.</p><a class="plink" href="https://www.grundfos.com" target="_blank" rel="noopener noreferrer">Official website <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14l11-11"/><path d="M18 13v6c0 0.53-0.21 1.04-0.59 1.41-0.37 0.38-0.88 0.59-1.41 0.59h-11c-0.53 0-1.04-0.21-1.41-0.59-0.38-0.37-0.59-0.88-0.59-1.41v-11c0-0.53 0.21-1.04 0.59-1.41 0.37-0.38 0.88-0.59 1.41-0.59h6"/></svg></a></div></div><div class="abt2 reveal" style="margin-top:var(--gap)"><div class="card ac confirm"><h3>Certifications and credentials</h3><p>Registrations, licences and certificates to be supplied. None are claimed yet.</p></div><div class="card ac"><h3>Company and locations</h3><p><b>Head office:</b> Building No. 56/B3, Ground floor, opposite Peringazha Temple, North Pipeline Road, HMT, Kalamassery 683503.</p><p><a class="plink" href="/contact#branches">Branches and map</a></p></div></div></div></section>
-<section id="cta" aria-labelledby="h-cta"><div class="pw"><div class="panel"><div class="qgrid" style="display:block;max-width:760px;margin:0 auto;text-align:center"><h2 id="h-cta">Talk to the Kairos team.</h2><p class="lede" style="margin:12px auto 22px">Tell us about your home or site. We will arrange a free site visit and recommend the right system.</p><a class="btn btn-main" href="/contact#quote">Get Free Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a></div></div></div></section>
+<section class="sec" id="partners" aria-labelledby="h-par"><div class="wrap"><div class="shead reveal"><div class="stxt"><h2 id="h-par">Credentials And Brand Partners</h2><p class="lede">The brands and credentials behind our work.</p></div></div><div class="abt3 reveal stag"><div class="card pcard confirm"><h3>Racold</h3><p>Partnership status and approved wording to be confirmed by Kairos before publishing.</p><a class="plink" href="https://www.racold.com" target="_blank" rel="noopener noreferrer">Official website <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div><div class="card pcard confirm"><h3>KSB</h3><p>Partnership status and approved wording to be confirmed by Kairos before publishing.</p><a class="plink" href="https://www.ksb.com" target="_blank" rel="noopener noreferrer">Official website <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div><div class="card pcard confirm"><h3>Grundfos</h3><p>Partnership status and approved wording to be confirmed by Kairos before publishing.</p><a class="plink" href="https://www.grundfos.com" target="_blank" rel="noopener noreferrer">Official website <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div><div class="abt2 reveal" style="margin-top:var(--gap)"><div class="card ac confirm"><h3>Certifications And Credentials</h3><p>Registrations, licences and certificates to be supplied. None are claimed yet.</p></div><div class="card ac"><h3>Company And Locations</h3><p><b>Head office:</b> Building No. 56/B3, Ground floor, opposite Peringazha Temple, North Pipeline Road, HMT, Kalamassery 683503.</p><p><a class="plink" href="/contact/#branches">Branches and map</a></p></div></div></div></section>
+<style>
+#cta .qgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);align-items:center;text-align:left}
+#cta .qleft{display:flex;flex-direction:column;align-items:flex-start}
+#cta .qleft h2{font-size:clamp(34px,4.6vw,64px);line-height:1.05;color:#fff}
+#cta .qleft .lede{margin-top:18px;max-width:27em;line-height:1.5}
+#cta .ctachips{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 30px;padding:0;list-style:none}
+#cta .ctachips li{padding:10px 18px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.34);color:#fff;font-weight:600;font-size:15px}
+#cta .qrt{display:grid;place-items:center}
+#cta .qart{width:min(100%,430px);height:auto;overflow:visible}
+@media (max-width:900px){#cta .qgrid{grid-template-columns:1fr}#cta .qrt{order:-1;max-width:260px}}
+</style><section id="cta" aria-labelledby="h-cta"><div class="pw"><div class="panel"><div class="qgrid"><div class="qleft"><h2 id="h-cta">Get Your Free Site Visit.</h2><p class="lede">Tell us about your home. We’ll visit, recommend the right system and share a quote before you commit.</p><ul class="ctachips"><li>Free site visit</li><li>Warranty and AMC support</li><li>Installed by Kairos</li></ul><a class="btn btn-main" href="/contact/#quote">Let’s Connect <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><div class="qrt"><svg class="qart" viewBox="-14 -16 428 300" aria-hidden="true"> <defs> <radialGradient id="qglow"><stop offset="0" stop-color="#ffd451" stop-opacity=".34"/><stop offset=".55" stop-color="#ffd451" stop-opacity=".1"/><stop offset="1" stop-color="#ffd451" stop-opacity="0"/></radialGradient> <linearGradient id="qsun" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffdc66"/><stop offset="1" stop-color="#f8bd00"/></linearGradient> <linearGradient id="qcg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".24"/><stop offset="1" stop-color="#fff" stop-opacity=".06"/></linearGradient> <clipPath id="qcut"><polygon points="-60,-30 304.7,-30 89.8,300 -60,300"/></clipPath> </defs> <circle class="glow" cx="148.8" cy="144.1" r="170" fill="url(#qglow)"/> <g stroke="#f8bd00" stroke-width="10.5" stroke-linecap="butt"><line class="ray" style="--i:0" x1="93.1" y1="214.8" x2="58.5" y2="258.8"/><line class="ray" style="--i:1" x1="74.6" y1="195.1" x2="28.5" y2="226.8"/><line class="ray" style="--i:2" x1="63.1" y1="171.5" x2="9.7" y2="188.5"/><line class="ray" style="--i:3" x1="58.8" y1="145.7" x2="2.8" y2="146.6"/><line class="ray" style="--i:4" x1="62.3" y1="119.3" x2="8.5" y2="103.9"/><line class="ray" style="--i:5" x1="73.1" y1="95.5" x2="25.9" y2="65.2"/><line class="ray" style="--i:6" x1="90.6" y1="75.5" x2="54.4" y2="32.8"/><line class="ray" style="--i:7" x1="115.7" y1="60.4" x2="95.1" y2="8.4"/><line class="ray" style="--i:8" x1="144.4" y1="54.2" x2="141.7" y2="-1.7"/><line class="ray" style="--i:9" x1="174.5" y1="57.9" x2="190.5" y2="4.2"/><line class="ray" style="--i:10" x1="202.3" y1="71.8" x2="235.6" y2="26.7"/><line class="ray" style="--i:11" x1="222.1" y1="91.8" x2="267.7" y2="59.3"/></g> <circle class="disc" cx="148.8" cy="144.1" r="80" fill="url(#qsun)" clip-path="url(#qcut)"/> <g class="cell" style="--i:0"><polygon points="189.2,158.5 168.8,187.8 194.0,212.8 221.0,173.0" fill="url(#qcg)" stroke="rgba(255,255,255,.62)" stroke-width="1.6" stroke-linejoin="round"/><polygon class="glint" points="189.2,158.5 168.8,187.8 194.0,212.8 221.0,173.0" fill="#ffd451"/></g><g class="cell" style="--i:1"><polygon points="263.0,111.8 225.5,107.2 200.0,146.0 231.2,159.0" fill="url(#qcg)" stroke="rgba(255,255,255,.62)" stroke-width="1.6" stroke-linejoin="round"/><polygon class="glint" points="263.0,111.8 225.5,107.2 200.0,146.0 231.2,159.0" fill="#ffd451"/></g><g class="cell" style="--i:2"><polygon points="159.5,202.0 139.2,227.2 154.2,268.5 183.5,228.8" fill="url(#qcg)" stroke="rgba(255,255,255,.62)" stroke-width="1.6" stroke-linejoin="round"/><polygon class="glint" points="159.5,202.0 139.2,227.2 154.2,268.5 183.5,228.8" fill="#ffd451"/></g><g class="cell" style="--i:3"><polygon points="235.0,179.0 203.5,222.0 229.8,251.5 269.5,196.0" fill="url(#qcg)" stroke="rgba(255,255,255,.62)" stroke-width="1.6" stroke-linejoin="round"/><polygon class="glint" points="235.0,179.0 203.5,222.0 229.8,251.5 269.5,196.0" fill="#ffd451"/></g><g class="cell" style="--i:4"><polygon points="321.8,119.0 278.8,113.8 244.0,164.8 280.0,180.0" fill="url(#qcg)" stroke="rgba(255,255,255,.62)" stroke-width="1.6" stroke-linejoin="round"/><polygon class="glint" points="321.8,119.0 278.8,113.8 244.0,164.8 280.0,180.0" fill="#ffd451"/></g><g class="cell" style="--i:5"><polygon points="396.8,129.2 337.0,121.5 292.0,186.8 341.5,207.5" fill="url(#qcg)" stroke="rgba(255,255,255,.62)" stroke-width="1.6" stroke-linejoin="round"/><polygon class="glint" points="396.8,129.2 337.0,121.5 292.0,186.8 341.5,207.5" fill="#ffd451"/></g> </svg></div></div></div></div></section>
 </main>
 
 <style>
@@ -703,8 +840,8 @@ footer{background:radial-gradient(60% 90% at 50% 0%,rgba(255,160,72,.3),rgba(255
 <footer>
   <div class="wrap fcols">
     <div><a class="brand" href="/"><img src="img/logo-mark.webp" width="400" height="272" alt="" loading="lazy"><span><b>KAIROS SOLAR</b><small>THERMAL SOLUTIONS</small></span></a><p style="max-width:19em">Hot water and water management solutions for homes and businesses in Kerala.</p><p style="margin-top:12px;color:#fff;font-weight:600;display:flex;gap:16px"><span>Instagram</span><span>Facebook</span></p></div>
-    <div><h3>Explore</h3><ul><li><a href="/homes">For homes</a></li><li><a href="/business">For business</a></li><li><a href="/projects">Projects</a></li><li><a href="/about">About us</a></li><li><a href="/contact">Contact us</a></li><li><a href="/privacy">Privacy Policy</a></li><li><a href="/terms">Terms</a></li></ul></div>
-    <div><h3>Solutions</h3><ul><li><a href="/homes/heat-pump">Heat pumps</a></li><li><a href="/homes/solar-water-heater">Solar water heaters</a></li><li><a href="/homes/pressure-booster">Pressure boosters</a></li><li>Download catalogue</li></ul></div>
+    <div><h3>Explore</h3><ul><li><a href="/domestic/">For homes</a></li><li><a href="/commercial/">For business</a></li><li><a href="/projects/">Projects</a></li><li><a href="/about/">About us</a></li><li><a href="/contact/">Contact us</a></li><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms</a></li></ul></div>
+    <div><h3>Solutions</h3><ul><li><a href="/solution/#heat-pump">Heat pumps</a></li><li><a href="/solution/#solar-water-heater">Solar water heaters</a></li><li><a href="/solution/#pressure-booster">Pressure boosters</a></li><li>Download catalogue</li></ul></div>
     <div><h3>Contact Kairos</h3><ul><li><a href="tel:+919895565246">+91 98955 65246</a> / <a href="tel:+917012530688">+91 70125 30688</a></li><li><a href="mailto:thermal@kairossolar.in">thermal@kairossolar.in</a></li><li style="max-width:22em">Building No. 56/B3, Ground floor, opposite Peringazha Temple, North Pipeline Road, HMT, Kalamassery 683503</li></ul></div>
   </div>
   <div class="wrap legal"><span>© 2026 Kairos Solar Thermal Solutions. All rights reserved.</span><span>KALAMASSERY / KOCHI, KERALA</span></div>
@@ -856,6 +993,54 @@ matchMedia('(min-width:1101px)').addEventListener('change', () => setMenu(false)
     location.href='thank-you.html';
   });
 }}
+
+// Site-visit scheduler (UI only, sample hours and holidays)
+{ const days=document.getElementById('sc-days'); if(days){
+  const MN=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  const DN=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  const HOL={'01-01':"New Year's Day",'01-26':'Republic Day','05-01':'May Day','08-15':'Independence Day','10-02':'Gandhi Jayanti','11-01':'Kerala Piravi','12-25':'Christmas'};
+  const SLOTS=[]; for(let m=9*60+30;m<=17*60;m+=30){const h=Math.floor(m/60),mm=m%60;SLOTS.push(((h+11)%12+1)+':'+String(mm).padStart(2,'0')+' '+(h<12?'AM':'PM'));}
+  const tick='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>';
+  const now=new Date(), t0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  let view=new Date(t0.getFullYear(),t0.getMonth(),1), sel=null, slot=null;
+  const $=id=>document.getElementById(id);
+  $('sc-head').innerHTML=['SUN','MON','TUE','WED','THU','FRI','SAT'].map(d=>'<span>'+d+'</span>').join('');
+  const key=d=>String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+  function slotsFor(d){ return d.getDay()===6?SLOTS.slice(0,7):SLOTS; }
+  function drawSlots(){
+    const box=$('sc-slots'), note=$('sc-note'); note.textContent='';
+    if(!sel){ $('sc-date').textContent='Select a date'; box.innerHTML='<div class="sc-empty">Choose an available day to see times.</div>'; return; }
+    $('sc-date').textContent=DN[sel.getDay()]+', '+sel.getDate()+' '+MN[sel.getMonth()];
+    box.innerHTML=slotsFor(sel).map(t=>'<button type="button" class="sc-slot" aria-pressed="'+(slot===t)+'" data-t="'+t+'">'+(slot===t?tick+'Confirmed':t)+'</button>').join('');
+    if(slot) note.textContent='Preview only. Your visit is not sent to Kairos yet.';
+  }
+  function draw(){
+    $('sc-month').textContent=MN[view.getMonth()]+' '+view.getFullYear();
+    $('sc-prev').disabled=view<=new Date(t0.getFullYear(),t0.getMonth(),1);
+    const first=new Date(view.getFullYear(),view.getMonth(),1), n=new Date(view.getFullYear(),view.getMonth()+1,0).getDate();
+    let h='';
+    for(let i=0;i<first.getDay();i++) h+='<span></span>';
+    for(let d=1;d<=n;d++){
+      const dt=new Date(view.getFullYear(),view.getMonth(),d), k=key(dt);
+      const past=dt<t0, sun=dt.getDay()===0, hol=HOL[k], off=past||sun||hol;
+      const cls='sc-day'+(sun?' sundy':'')+(hol?' hol':'')+(+dt===+t0?' today':'');
+      const lab=d+' '+MN[dt.getMonth()]+(hol?', holiday: '+hol:sun?', closed on Sunday':past?', past date':'');
+      h+='<button type="button" class="'+cls+'" data-d="'+d+'" '+(off?'disabled ':'')+'aria-pressed="'+(!!sel&&+dt===+sel)+'" aria-label="'+lab+'" '+(hol?'title="'+hol+'"':'')+'>'+d+'</button>';
+    }
+    days.innerHTML=h;
+  }
+  days.addEventListener('click',e=>{const b=e.target.closest('.sc-day'); if(!b||b.disabled) return;
+    sel=new Date(view.getFullYear(),view.getMonth(),+b.dataset.d); slot=null; draw(); drawSlots();});
+  $('sc-slots').addEventListener('click',e=>{const b=e.target.closest('.sc-slot'); if(!b) return; slot=slot===b.dataset.t?null:b.dataset.t; drawSlots();});
+  $('sc-prev').addEventListener('click',()=>{view=new Date(view.getFullYear(),view.getMonth()-1,1);draw();});
+  $('sc-next').addEventListener('click',()=>{view=new Date(view.getFullYear(),view.getMonth()+1,1);draw();});
+  for(let i=0;i<62&&!sel;i++){const d=new Date(t0.getFullYear(),t0.getMonth(),t0.getDate()+i); if(d.getDay()!==0&&!HOL[key(d)]){sel=d;view=new Date(d.getFullYear(),d.getMonth(),1);}}
+  draw(); drawSlots();
+}}
+</script>
+<script>
+/* Key figures: count up once, the first time the section scrolls into view */
+(function(){var box=document.getElementById('stats');if(!box)return;var items=[].slice.call(box.querySelectorAll('b')).map(function(el){var t=el.textContent.trim(),m=t.match(/^([\d.]+)(.*)$/);return m?{el:el,end:parseFloat(m[1]),dec:(m[1].split('.')[1]||'').length,suf:m[2]}:null}).filter(Boolean);if(!items.length)return;var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;if(reduce||!('IntersectionObserver' in window))return;function show(i,v){i.el.textContent=v.toFixed(i.dec)+i.suf}items.forEach(function(i){show(i,0)});var done=false;function run(){if(done)return;done=true;var t0=performance.now(),D=1800;function f(n){var p=Math.min(1,(n-t0)/D),e=1-Math.pow(1-p,3);items.forEach(function(i){show(i,i.end*e)});if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){run();o.disconnect()}})},{threshold:.4}).observe(box)})();
 </script>
 </body>
 </html>

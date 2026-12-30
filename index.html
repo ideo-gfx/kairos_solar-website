@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kairos Solar · Heat pump and solar water heaters in Kochi, Kerala</title>
+<title>Kairos Solar · Heat Pump And Solar Water Heaters In Kochi, Kerala</title>
 <meta name="claude:search" content="Kairos Solar home page for heat pump and solar water heaters in Kochi, Kerala. All content sits on one frosted white background over an animated sky. A sun moves across the sky as you scroll, faintly visible through the frosted layer; the full-screen hero photo shows a Racold heat pump on a garden patio. A semi-parallax marketing landing page with product cards, comparison table, projects, FAQ and a quote form.">
 <meta name="description" content="Heat pump water heaters for homes and businesses in Kerala. Sized for your site, installed and supported by Kairos Solar, Kochi.">
 <link rel="icon" href="img/logo-mark.webp">
@@ -66,16 +66,16 @@ main,footer{position:relative;z-index:2}
 <header class="topbar"><nav class="nav" id="nav" aria-label="Primary">
       <a class="brand" href="#top" aria-label="Kairos Solar, home"><img src="img/logo-mark.webp" width="400" height="272" alt=""><span><b>KAIROS SOLAR</b><small>THERMAL SOLUTIONS</small></span></a>
       <ul id="menu">
-        <li><a href="#top">Home</a></li>
+        <li><a href="#top" aria-current="page">Home</a></li>
         <li class="has-sub"><button class="sub-btn" id="solbtn" type="button" aria-expanded="false" aria-controls="sub-sol">Solutions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
           <ul class="sub" id="sub-sol">
-            <li><a href="#paths">Domestic</a></li>
-            <li><a href="#paths">Commercial</a></li>
+            <li><a href="/domestic/">Domestic</a></li>
+            <li><a href="/commercial/">Commercial</a></li>
           </ul>
         </li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#numbers">About us</a></li>
-        <li><a href="#quote">Contact us</a></li>
+        <li><a href="/projects/">Projects</a></li>
+        <li><a href="/about/">About us</a></li>
+        <li><a href="/contact/">Contact us</a></li>
         <li class="mcta"><a class="btn btn-main" href="#quote">Get a free quote</a></li>
       </ul>
       <a class="btn btn-main navcta" href="#quote">Get a free quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>
@@ -257,7 +257,7 @@ details[open]::details-content{height:auto}
     <div class="hphoto"><img id="hprod" src="img/hero-garden.webp" width="1672" height="941" fetchpriority="high" alt="Racold heat pump water heater on a garden patio: outdoor unit beside a tall storage tank"></div>
     <div class="hgrid">
       <div class="htext">
-        <h1 id="h-hero"><span class="hl">Efficient hot water.</span> <span class="hl">Powered by air.</span></h1>
+        <h1 id="h-hero"><span class="hl">Efficient Hot Water.</span> <span class="hl">Powered By Air.</span></h1>
         <p class="lede">Heat pump water heaters for homes and businesses in Kerala. Sized for your site, installed and supported by Kairos Solar.</p>
         <div class="hact">
           <a class="btn btn-main" href="#quote">Get a free quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>
@@ -283,8 +283,22 @@ details[open]::details-content{height:auto}
 .dgo{display:flex;align-items:center;gap:clamp(10px,1.2vw,16px);font:600 clamp(15px,1.15vw,16px)/1.3 Inter,sans-serif;white-space:nowrap}
 .dgo i{flex:none;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:linear-gradient(180deg,#ffd451,#f8bd00);color:#1d2a44;transition:transform .35s var(--ease)}
 .dgo svg{width:20px;height:20px}
-.duo:hover .dgo i{transform:translateX(4px)}
-.duo:hover .dico{transform:translateY(-4px)}
+.duo::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:0;transition:opacity .4s var(--ease);background:linear-gradient(135deg,#fff0c2 0%,#ffd45c 100%)}
+.duo.com::before{background:linear-gradient(225deg,#dbeaff 0%,#8dbaf7 100%)}
+.duo>*{position:relative;z-index:1}
+.duo>.edge{position:absolute;z-index:2}
+.duo{transition:transform .45s var(--ease),filter .45s var(--ease)}
+.dico,.dgo i{transition:transform .35s var(--ease),color .35s var(--ease),background .35s var(--ease)}
+.duo .edge path{transition:stroke .4s var(--ease)}
+@media (hover:hover){
+.duo:hover,.duo:focus-visible{transform:translateY(-8px);filter:drop-shadow(0 18px 24px rgba(29,42,68,.16))}
+.duo:hover::before,.duo:focus-visible::before{opacity:1}
+.duo:hover .dgo i,.duo:focus-visible .dgo i{transform:translateX(6px) scale(1.06)}
+.duo.com:hover .dgo i,.duo.com:focus-visible .dgo i{background:linear-gradient(180deg,#2f6fe0,#1d4fb8);color:#fff}
+.duo:hover .dico,.duo:focus-visible .dico{transform:translateY(-6px) scale(1.04);color:#92400e}
+.duo.com:hover .dico,.duo.com:focus-visible .dico{color:#0b3d91}
+}
+@media (prefers-reduced-motion:reduce){.duo,.duo:hover,.duo:focus-visible{transform:none;transition:none}}
 .duo:focus-visible{outline:none}
 .duo:focus-visible .dgo i{outline:3px solid var(--ink);outline-offset:3px}
 @media (max-width:860px){.duos{flex-direction:column;gap:16px}.duo{min-height:300px}.duo.com{margin-left:0;padding-left:clamp(28px,3.4vw,48px)}}
@@ -294,7 +308,7 @@ details[open]::details-content{height:auto}
 .tag{display:block;font:600 15px/1.4 Inter,sans-serif;color:var(--tagc)}
 </style>
 <section class="sec" id="paths" aria-labelledby="h-paths"><div class="wrap">
-  <div class="shead reveal"><div class="stxt"><h2 id="h-paths">Find your solution</h2><p class="lede">Start with your property type.</p></div></div>
+  <div class="shead reveal"><div class="stxt"><h2 id="h-paths">Find Your Solution</h2><p class="lede">Start with your property type.</p></div></div>
   <div>
   <div class="duos reveal stag" id="duos">
     <a class="duo dom" href="#heat-pumps">
@@ -332,11 +346,11 @@ details[open]::details-content{height:auto}
   <figure class="whyfig reveal"><img src="img/why-heat-pump.webp" width="1300" height="1274" alt="All-in-one heat pump water heater on a sunny patio beside planted greenery" loading="lazy">
     <figcaption class="whynote"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14.89c-0.75-0.76-1.3-1.67-1.64-2.68-0.34-1-0.44-2.08-0.29-3.13 0.14-1.05 0.51-2.06 1.1-2.94 0.59-0.9 1.37-1.62 2.28-2.16 0.91-0.54 1.94-0.86 3.01-0.95 1.05-0.08 2.11 0.07 3.11 0.46 0.98 0.39 1.87 0.99 2.58 1.77 0.73 0.78 1.25 1.73 1.56 2.74h1.79c0.96 0 1.91 0.3 2.69 0.88 0.77 0.57 1.33 1.38 1.62 2.31 0.29 0.93 0.25 1.91-0.07 2.83-0.32 0.91-0.93 1.69-1.74 2.23"/><path d="M15.99 14v6"/><path d="M8 14v6"/><path d="M12.01 15.99v6"/></svg></span><span><b>Rain or shine</b>Heats water without direct sunlight</span></figcaption></figure>
   <div>
-    <div class="reveal"><h2 id="h-hp">Why heat pumps?</h2><p class="lede">A heat pump moves heat from the surrounding air into water. That means it uses less electricity to heat water than a conventional electric geyser.</p></div>
+    <div class="reveal"><h2 id="h-hp">Why Heat Pumps?</h2><p class="lede">A heat pump moves heat from the surrounding air into water. That means it uses less electricity to heat water than a conventional electric geyser.</p></div>
     <ul class="whylist reveal stag">
-      <li class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14.89c-0.75-0.76-1.3-1.67-1.64-2.68-0.34-1-0.44-2.08-0.29-3.13 0.14-1.05 0.51-2.06 1.1-2.94 0.59-0.9 1.37-1.62 2.28-2.16 0.91-0.54 1.94-0.86 3.01-0.95 1.05-0.08 2.11 0.07 3.11 0.46 0.98 0.39 1.87 0.99 2.58 1.77 0.73 0.78 1.25 1.73 1.56 2.74h1.79c0.96 0 1.91 0.3 2.69 0.88 0.77 0.57 1.33 1.38 1.62 2.31 0.29 0.93 0.25 1.91-0.07 2.83-0.32 0.91-0.93 1.69-1.74 2.23"/><path d="M15.99 14v6"/><path d="M8 14v6"/><path d="M12.01 15.99v6"/></svg></span><div><h3>Useful in monsoon</h3><p>Does not depend on direct sunlight.</p></div></li>
-      <li class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 13.99l4-3.99"/><path d="M3.34 18.99c-0.88-1.52-1.34-3.24-1.34-5 0-1.74 0.46-3.46 1.34-4.98 0.88-1.52 2.14-2.79 3.66-3.67 1.52-0.88 3.24-1.34 5-1.34 1.75 0 3.48 0.46 5 1.34 1.52 0.88 2.78 2.15 3.66 3.67 0.88 1.52 1.34 3.24 1.34 4.98 0 1.76-0.46 3.48-1.34 5"/></svg></span><div><h3>Sized for actual demand</h3><p>From household routines to commercial peak loads.</p></div></li>
-      <li class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.69 6.3c-0.16 0.18-0.28 0.44-0.28 0.71 0 0.25 0.12 0.5 0.28 0.69l1.61 1.6c0.19 0.19 0.44 0.29 0.69 0.29 0.27 0 0.53-0.1 0.71-0.29l3.11-3.11c0.32-0.32 0.86-0.22 0.98 0.22 0.31 1.1 0.29 2.27-0.05 3.35-0.34 1.1-0.98 2.06-1.84 2.81-0.86 0.74-1.93 1.21-3.06 1.38-1.11 0.15-2.26-0.02-3.31-0.47l-7.91 7.91c-0.39 0.39-0.93 0.61-1.5 0.61-0.56 0-1.1-0.22-1.49-0.61-0.41-0.41-0.63-0.95-0.63-1.51 0-0.55 0.22-1.1 0.63-1.5l7.91-7.91c-0.48-1.03-0.64-2.2-0.48-3.31 0.16-1.13 0.63-2.2 1.37-3.06 0.75-0.86 1.73-1.51 2.81-1.84 1.08-0.34 2.25-0.36 3.34-0.05 0.44 0.11 0.55 0.66 0.22 0.99l-3.11 3.1z"/></svg></span><div><h3>Local installation and service</h3><p>Get help choosing and maintaining your system.</p></div></li>
+      <li class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14.89c-0.75-0.76-1.3-1.67-1.64-2.68-0.34-1-0.44-2.08-0.29-3.13 0.14-1.05 0.51-2.06 1.1-2.94 0.59-0.9 1.37-1.62 2.28-2.16 0.91-0.54 1.94-0.86 3.01-0.95 1.05-0.08 2.11 0.07 3.11 0.46 0.98 0.39 1.87 0.99 2.58 1.77 0.73 0.78 1.25 1.73 1.56 2.74h1.79c0.96 0 1.91 0.3 2.69 0.88 0.77 0.57 1.33 1.38 1.62 2.31 0.29 0.93 0.25 1.91-0.07 2.83-0.32 0.91-0.93 1.69-1.74 2.23"/><path d="M15.99 14v6"/><path d="M8 14v6"/><path d="M12.01 15.99v6"/></svg></span><div><h3>Useful In Monsoon</h3><p>Does not depend on direct sunlight.</p></div></li>
+      <li class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 13.99l4-3.99"/><path d="M3.34 18.99c-0.88-1.52-1.34-3.24-1.34-5 0-1.74 0.46-3.46 1.34-4.98 0.88-1.52 2.14-2.79 3.66-3.67 1.52-0.88 3.24-1.34 5-1.34 1.75 0 3.48 0.46 5 1.34 1.52 0.88 2.78 2.15 3.66 3.67 0.88 1.52 1.34 3.24 1.34 4.98 0 1.76-0.46 3.48-1.34 5"/></svg></span><div><h3>Sized For Actual Demand</h3><p>From household routines to commercial peak loads.</p></div></li>
+      <li class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.69 6.3c-0.16 0.18-0.28 0.44-0.28 0.71 0 0.25 0.12 0.5 0.28 0.69l1.61 1.6c0.19 0.19 0.44 0.29 0.69 0.29 0.27 0 0.53-0.1 0.71-0.29l3.11-3.11c0.32-0.32 0.86-0.22 0.98 0.22 0.31 1.1 0.29 2.27-0.05 3.35-0.34 1.1-0.98 2.06-1.84 2.81-0.86 0.74-1.93 1.21-3.06 1.38-1.11 0.15-2.26-0.02-3.31-0.47l-7.91 7.91c-0.39 0.39-0.93 0.61-1.5 0.61-0.56 0-1.1-0.22-1.49-0.61-0.41-0.41-0.63-0.95-0.63-1.51 0-0.55 0.22-1.1 0.63-1.5l7.91-7.91c-0.48-1.03-0.64-2.2-0.48-3.31 0.16-1.13 0.63-2.2 1.37-3.06 0.75-0.86 1.73-1.51 2.81-1.84 1.08-0.34 2.25-0.36 3.34-0.05 0.44 0.11 0.55 0.66 0.22 0.99l-3.11 3.1z"/></svg></span><div><h3>Local Installation And Service</h3><p>Get help choosing and maintaining your system.</p></div></li>
     </ul>
   </div>
 </div></section>
@@ -362,7 +376,7 @@ details[open]::details-content{height:auto}
 @media (max-width:480px){.solgrid{gap:12px}.wtxt{padding:12px 42px 0 2px}.wcard h3{font-size:19px}.wcard p{margin-top:4px;font-size:14px;line-height:1.35}.warr{width:30px;height:30px}.warr svg{width:14px;height:14px}}
 </style>
 <section class="sec" id="solutions" aria-labelledby="h-sol"><div class="wrap">
-  <div class="shead reveal"><div class="stxt"><h2 id="h-sol">More ways to manage water</h2></div></div>
+  <div class="shead reveal"><div class="stxt"><h2 id="h-sol">More Ways To Manage Water</h2></div></div>
   <div class="solgrid reveal stag">
     <a class="wcard" style="--floor:#dce3ea" href="#quote"><span class="wimg"><img class="cover" src="img/range-heat-pump.webp" width="1200" height="900" alt="Racold heat pump outdoor unit and wall-mounted tank outside a modern villa" loading="lazy"></span><div class="wtxt"><span class="warr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17l10-10"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17l10-10"/></svg></span><h3>Heat Pumps</h3><p>Air-source water heating.</p></div></a>
     <a class="wcard" style="--floor:#e4eaf1" href="#quote"><span class="wimg"><img class="cover" src="img/range-solar.webp" width="1200" height="900" alt="Racold solar water heater with a flat collector and storage tank on a villa rooftop, piped down to a bathroom" loading="lazy"></span><div class="wtxt"><span class="warr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17l10-10"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17l10-10"/></svg></span><h3>Solar Water Heaters</h3><p>Solar thermal hot water.</p></div></a>
@@ -386,7 +400,7 @@ table th:nth-child(2),table td:nth-child(2){background:rgba(255,196,60,.15)}
 .cmplink{flex:none}
 </style>
 <section class="sec" id="compare" aria-labelledby="h-cmp"><div class="wrap">
-  <div class="shead reveal"><div class="stxt"><h2 id="h-cmp">Compare at a glance</h2><p class="lede">Start with how each system heats water and how it fits your building.</p></div><a class="tlink cmplink" href="#quote">See the full comparison <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a></div>
+  <div class="shead reveal"><div class="stxt"><h2 id="h-cmp">Compare At A Glance</h2><p class="lede">Start with how each system heats water and how it fits your building.</p></div><a class="tlink cmplink" href="#quote">See the full comparison <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a></div>
   <div class="card tablewrap reveal" tabindex="0" role="region" aria-label="Water heating options compared">
     <table>
       <thead><tr><td></td><th scope="col">Heat pump <span class="pop">POPULAR</span></th><th scope="col">Solar thermal</th><th scope="col">Electric geyser</th></tr></thead>
@@ -416,7 +430,7 @@ table th:nth-child(2),table td:nth-child(2){background:rgba(255,196,60,.15)}
 @media (max-width:520px){.stats{grid-template-columns:1fr}}
 </style>
 <section id="numbers" aria-labelledby="h-num"><div class="pw"><div class="panel stats reveal stag" id="stats">
-  <div><h2 id="h-num">Experience you can count on.</h2></div>
+  <div><h2 id="h-num">Experience You Can Count On.</h2></div>
   <div class="stat"><i></i><b>1,000+</b><span>Installations</span></div>
   <div class="stat"><i></i><b>50+</b><span>Dealers</span></div>
   <div class="stat"><i></i><b>10+</b><span>Years of expertise</span></div>
@@ -455,21 +469,21 @@ table th:nth-child(2),table td:nth-child(2){background:rgba(255,196,60,.15)}
 @media (max-width:820px){.icar{--cw:76vw;--ch:min(108vw,440px)}}
 </style>
 <section class="sec" id="projects" aria-labelledby="h-proj">
-  <div class="wrap"><div class="shead reveal"><div class="stxt"><h2 id="h-proj">See our installations</h2><p class="lede">Explore solar thermal and heat pump systems installed by Kairos.</p></div><a class="tlink cmplink" href="#quote">See all <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a></div></div>
+  <div class="wrap"><div class="shead reveal"><div class="stxt"><h2 id="h-proj">See Our Installations</h2><p class="lede">Explore solar thermal and heat pump systems installed by Kairos.</p></div><a class="tlink cmplink" href="#quote">See all <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a></div></div>
   <div class="icwrap reveal"><div class="icar" id="icar" tabindex="0" role="region" aria-label="Installations, scroll sideways">
-    <a class="icard" href="#quote"><img style="object-position:70% 50%" src="img/project-1.webp" width="1608" height="896" alt="Commercial heat pump installation with a raised steel storage tank" loading="lazy"><div class="itxt"><h3>Commercial heat pump</h3><p>Air-source water heating for a commercial site.</p></div></a>
-    <a class="icard" href="#quote"><img style="object-position:84% 50%" src="img/project-2.webp" width="1608" height="896" alt="Domestic heat pump unit beside a white storage tank" loading="lazy"><div class="itxt"><h3>Domestic heat pump</h3><p>A residential unit paired with a storage tank.</p></div></a>
-    <a class="icard" href="#quote"><img src="img/project-3.webp" width="1608" height="896" alt="Pressurized solar water heater on a tiled roof" loading="lazy"><div class="itxt"><h3>Pressurized solar water heater</h3><p>A rooftop solar thermal installation.</p></div></a>
-    <a class="icard" href="#quote" data-placeholder><img src="img/range-heat-pump.webp" alt="Racold heat pump outdoor unit outside a modern villa" loading="lazy"><div class="itxt"><h3>Domestic heat pump</h3><p>Outdoor unit and wall tank at a villa entrance.</p></div></a>
-    <a class="icard" href="#quote" data-placeholder><img src="img/range-solar.webp" alt="Racold solar water heater on a villa rooftop" loading="lazy"><div class="itxt"><h3>Solar water heater</h3><p>Thermosiphon system on a sloped roof.</p></div></a>
-    <a class="icard" href="#quote" data-placeholder><img src="img/range-booster.webp" alt="Racold pressure tank and booster pumps in a utility room" loading="lazy"><div class="itxt"><h3>Pressure boosters</h3><p>Booster set and pressure tank in a pump room.</p></div></a>
-    <a class="icard" href="#quote" data-placeholder><img src="img/range-drainage.webp" alt="Submersible drainage pump in a basement car park sump" loading="lazy"><div class="itxt"><h3>Drainage pump</h3><p>Submersible pump in a basement sump.</p></div></a>
-    <a class="icard" href="#quote" data-placeholder><img src="img/hp-domestic.webp" alt="Racold domestic heat pump and storage tank on a villa patio" loading="lazy"><div class="itxt"><h3>Domestic heat pump</h3><p>Patio unit with a separate storage tank.</p></div></a>
-    <a class="icard" href="#quote" data-placeholder><img src="img/hp-commercial.webp" alt="Racold commercial heat pump units on a hotel rooftop" loading="lazy"><div class="itxt"><h3>Commercial heat pump</h3><p>Rooftop units with a horizontal storage tank.</p></div></a>
-    <a class="icard" href="#quote" data-placeholder><img src="img/dummy-1.webp" alt="Wall-mounted Racold heat pump unit on a villa wall" loading="lazy"><div class="itxt"><h3>Wall-hung heat pump</h3><p>Compact unit mounted beside the outdoor module.</p></div></a>
-    <a class="icard" href="#quote" data-placeholder><img src="img/dummy-2.webp" alt="Solar water heater pipework running down to a bathroom" loading="lazy"><div class="itxt"><h3>Rooftop solar thermal</h3><p>Collector piped down to the bathroom below.</p></div></a>
-    <a class="icard" href="#quote" data-placeholder><img src="img/dummy-3.webp" alt="Row of booster pumps with pressure controllers" loading="lazy"><div class="itxt"><h3>Pump room upgrade</h3><p>A row of pumps with pressure controllers.</p></div></a>
-    <a class="icard" href="#quote" data-placeholder><img src="img/dummy-4.webp" alt="Submersible pump with a float switch in a sump pit" loading="lazy"><div class="itxt"><h3>Basement drainage</h3><p>Float-switch pump keeping a sump dry.</p></div></a>
+    <a class="icard" href="#quote"><img style="object-position:70% 50%" src="img/project-1.webp" width="1608" height="896" alt="Commercial heat pump installation with a raised steel storage tank" loading="lazy"><div class="itxt"><h3>Commercial Heat Pump</h3><p>Air-source water heating for a commercial site.</p></div></a>
+    <a class="icard" href="#quote"><img style="object-position:84% 50%" src="img/project-2.webp" width="1608" height="896" alt="Domestic heat pump unit beside a white storage tank" loading="lazy"><div class="itxt"><h3>Domestic Heat Pump</h3><p>A residential unit paired with a storage tank.</p></div></a>
+    <a class="icard" href="#quote"><img src="img/project-3.webp" width="1608" height="896" alt="Pressurized solar water heater on a tiled roof" loading="lazy"><div class="itxt"><h3>Pressurized Solar Water Heater</h3><p>A rooftop solar thermal installation.</p></div></a>
+    <a class="icard" href="#quote" data-placeholder><img src="img/range-heat-pump.webp" alt="Racold heat pump outdoor unit outside a modern villa" loading="lazy"><div class="itxt"><h3>Domestic Heat Pump</h3><p>Outdoor unit and wall tank at a villa entrance.</p></div></a>
+    <a class="icard" href="#quote" data-placeholder><img src="img/range-solar.webp" alt="Racold solar water heater on a villa rooftop" loading="lazy"><div class="itxt"><h3>Solar Water Heater</h3><p>Thermosiphon system on a sloped roof.</p></div></a>
+    <a class="icard" href="#quote" data-placeholder><img src="img/range-booster.webp" alt="Racold pressure tank and booster pumps in a utility room" loading="lazy"><div class="itxt"><h3>Pressure Boosters</h3><p>Booster set and pressure tank in a pump room.</p></div></a>
+    <a class="icard" href="#quote" data-placeholder><img src="img/range-drainage.webp" alt="Submersible drainage pump in a basement car park sump" loading="lazy"><div class="itxt"><h3>Drainage Pump</h3><p>Submersible pump in a basement sump.</p></div></a>
+    <a class="icard" href="#quote" data-placeholder><img src="img/hp-domestic.webp" alt="Racold domestic heat pump and storage tank on a villa patio" loading="lazy"><div class="itxt"><h3>Domestic Heat Pump</h3><p>Patio unit with a separate storage tank.</p></div></a>
+    <a class="icard" href="#quote" data-placeholder><img src="img/hp-commercial.webp" alt="Racold commercial heat pump units on a hotel rooftop" loading="lazy"><div class="itxt"><h3>Commercial Heat Pump</h3><p>Rooftop units with a horizontal storage tank.</p></div></a>
+    <a class="icard" href="#quote" data-placeholder><img src="img/dummy-1.webp" alt="Wall-mounted Racold heat pump unit on a villa wall" loading="lazy"><div class="itxt"><h3>Wall-Hung Heat Pump</h3><p>Compact unit mounted beside the outdoor module.</p></div></a>
+    <a class="icard" href="#quote" data-placeholder><img src="img/dummy-2.webp" alt="Solar water heater pipework running down to a bathroom" loading="lazy"><div class="itxt"><h3>Rooftop Solar Thermal</h3><p>Collector piped down to the bathroom below.</p></div></a>
+    <a class="icard" href="#quote" data-placeholder><img src="img/dummy-3.webp" alt="Row of booster pumps with pressure controllers" loading="lazy"><div class="itxt"><h3>Pump Room Upgrade</h3><p>A row of pumps with pressure controllers.</p></div></a>
+    <a class="icard" href="#quote" data-placeholder><img src="img/dummy-4.webp" alt="Submersible pump with a float switch in a sump pit" loading="lazy"><div class="itxt"><h3>Basement Drainage</h3><p>Float-switch pump keeping a sump dry.</p></div></a>
   </div><button class="ibtn iprev" type="button" data-d="-1" aria-label="Previous installation" aria-controls="icar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button class="ibtn inext" type="button" data-d="1" aria-label="Next installation" aria-controls="icar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button></div>
   <div class="idots" id="idots" role="group" aria-label="Choose an installation"></div>
 </section>
@@ -531,7 +545,7 @@ table th:nth-child(2),table td:nth-child(2){background:rgba(255,196,60,.15)}
 </style>
 <section class="sec" id="how" aria-labelledby="h-how"><div class="howpin" id="howpin"><div class="howstick"><div class="wrap howgrid">
   <div class="howleft reveal">
-    <h2 id="h-how">How it works</h2>
+    <h2 id="h-how">How It Works</h2>
     <p class="lede">From the first call to hot water at your taps, in four simple steps.</p>
     <div class="howscene" id="howscene"><svg class="scn on" viewBox="0 0 520 300" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
   <path stroke="#f5b400" d="M478 40v16M470 48h16M258 30v12M252 36h12"/>
@@ -580,16 +594,16 @@ table th:nth-child(2),table td:nth-child(2){background:rgba(255,196,60,.15)}
   <div class="howarc" id="howarc">
     <svg class="arc" viewBox="0 0 200 560" fill="none" aria-hidden="true"><defs><linearGradient id="arcg" gradientUnits="userSpaceOnUse" x1="0" y1="-70" x2="0" y2="630"><stop offset="0" stop-color="#0b2a55" stop-opacity="0"/><stop offset=".14" stop-color="#0b2a55" stop-opacity=".3"/><stop offset=".86" stop-color="#0b2a55" stop-opacity=".3"/><stop offset="1" stop-color="#0b2a55" stop-opacity="0"/></linearGradient></defs><path d="M-31.1 -70A520 520 0 0 1 -31.1 630" stroke="url(#arcg)" stroke-width="1.5"/><path class="prog" id="howprog" d="M-31.1 -70A520 520 0 0 1 -31.1 630" stroke="#f5b400" stroke-width="2.5"/></svg>
     <ol class="steps" id="steps">
-      <li class="step" style="--x:32px" tabindex="0"><div><h3>Tell us what you need</h3><p>Share your building type, hot-water needs and location.</p></div></li>
-      <li class="step" style="--x:71.6px" tabindex="0"><div><h3>Book a free site visit</h3><p>We assess the space, estimate demand and recommend a suitable system.</p></div></li>
-      <li class="step" style="--x:71.6px" tabindex="0"><div><h3>Plan the installation</h3><p>Review your quote and agree on the installation plan.</p></div></li>
-      <li class="step" style="--x:32px" tabindex="0"><div><h3>Get ongoing support</h3><p>Ask about maintenance, servicing and warranty for your system.</p></div></li>
+      <li class="step" style="--x:32px" tabindex="0"><div><h3>Tell Us What You Need</h3><p>Share your building type, hot-water needs and location.</p></div></li>
+      <li class="step" style="--x:71.6px" tabindex="0"><div><h3>Book A Free Site Visit</h3><p>We assess the space, estimate demand and recommend a suitable system.</p></div></li>
+      <li class="step" style="--x:71.6px" tabindex="0"><div><h3>Plan The Installation</h3><p>Review your quote and agree on the installation plan.</p></div></li>
+      <li class="step" style="--x:32px" tabindex="0"><div><h3>Get Ongoing Support</h3><p>Ask about maintenance, servicing and warranty for your system.</p></div></li>
     </ol>
   </div>
 </div></div></div></section>
 
 <section class="sec" id="clients" aria-labelledby="h-cli"><div class="wrap">
-  <div class="shead reveal"><div class="stxt"><h2 id="h-cli">Trusted across sectors</h2></div></div>
+  <div class="shead reveal"><div class="stxt"><h2 id="h-cli">Trusted Across Sectors</h2></div></div>
   <div class="logos reveal"><div class="ltrack"><div class="logo"><img src="img/client-rajagiri.webp" width="300" height="120" alt="Rajagiri Hospital" loading="lazy"></div><div class="logo"><img src="img/client-arctic.webp" width="300" height="120" alt="Arctic Hotels &amp; Resorts" loading="lazy"></div><div class="logo"><img src="img/client-bhima.webp" width="300" height="120" alt="Bhima Jewellers" loading="lazy"></div><div class="logo"><img src="img/client-kovilakam.webp" width="300" height="120" alt="Kovilakam Heritage" loading="lazy"></div><div class="logo"><img src="img/client-rajagiri.webp" width="300" height="120" alt="" loading="lazy"></div><div class="logo"><img src="img/client-arctic.webp" width="300" height="120" alt="" loading="lazy"></div><div class="logo"><img src="img/client-bhima.webp" width="300" height="120" alt="" loading="lazy"></div><div class="logo"><img src="img/client-kovilakam.webp" width="300" height="120" alt="" loading="lazy"></div><span aria-hidden="true" style="display:contents"><div class="logo"><img src="img/client-rajagiri.webp" width="300" height="120" alt="" loading="lazy"></div><div class="logo"><img src="img/client-arctic.webp" width="300" height="120" alt="" loading="lazy"></div><div class="logo"><img src="img/client-bhima.webp" width="300" height="120" alt="" loading="lazy"></div><div class="logo"><img src="img/client-kovilakam.webp" width="300" height="120" alt="" loading="lazy"></div><div class="logo"><img src="img/client-rajagiri.webp" width="300" height="120" alt="" loading="lazy"></div><div class="logo"><img src="img/client-arctic.webp" width="300" height="120" alt="" loading="lazy"></div><div class="logo"><img src="img/client-bhima.webp" width="300" height="120" alt="" loading="lazy"></div><div class="logo"><img src="img/client-kovilakam.webp" width="300" height="120" alt="" loading="lazy"></div></span></div></div>
 </div></section>
 <style>
@@ -607,7 +621,7 @@ table th:nth-child(2),table td:nth-child(2){background:rgba(255,196,60,.15)}
 </style>
 <section id="service" aria-labelledby="h-svc"><div class="pw"><div class="panel svc">
   <div class="svctxt">
-    <h2 id="h-svc">Support after installation</h2>
+    <h2 id="h-svc">Support After Installation</h2>
     <p class="lede">From routine maintenance to warranty questions, Kairos helps you keep your system running.</p>
     <ul class="checks">
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6l-11 11-5-5"/></svg><div><b>Maintenance &amp; AMC</b><span>Ask what’s included in an annual maintenance contract.</span></div></li>
@@ -635,7 +649,7 @@ table th:nth-child(2),table td:nth-child(2){background:rgba(255,196,60,.15)}
 @media (max-width:480px){.pbadge{font-size:11px;padding:7px 10px}}
 </style>
 <section class="sec" id="partners" aria-labelledby="h-par"><div class="wrap">
-  <div class="shead reveal"><div class="stxt"><h2 id="h-par">Authorized distributor</h2><p class="lede">Kairos supplies Racold water heaters and ESPA water pumps.</p></div></div>
+  <div class="shead reveal"><div class="stxt"><h2 id="h-par">Authorized Distributor</h2><p class="lede">Kairos supplies Racold water heaters and ESPA water pumps.</p></div></div>
   <div class="partners reveal stag">
     <article class="partner rac">
       <div class="ptop"><h3><img class="plogo" src="img/logo-racold.png" width="1527" height="232" alt="Racold"></h3><span class="pbadge">Authorized distributor</span></div>
@@ -664,7 +678,7 @@ details[open] summary::after{content:"–"}
 details p{padding:0 56px 18px var(--cp);font-size:15.5px}
 </style>
 <section class="sec" id="faq" aria-labelledby="h-faq"><div class="wrap">
-  <div class="shead wide reveal"><div class="stxt"><h2 id="h-faq">Good to know</h2><p class="lede">Answers to common questions before you choose a water-heating system.</p></div><a class="btn btn-soft" href="#quote">Ask Kairos a question <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a></div>
+  <div class="shead wide reveal"><div class="stxt"><h2 id="h-faq">Good To Know</h2><p class="lede">Answers to common questions before you choose a water-heating system.</p></div><a class="btn btn-soft" href="#quote">Ask Kairos a question <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a></div>
   <div class="card qa reveal">
     <details name="faq" open><summary>How does a heat pump water heater work?</summary><p>It moves heat from the surrounding air into stored water. It uses electricity to run, but it does not rely on direct sunlight to heat water.</p></details>
     <details name="faq"><summary>How do I choose the right capacity?</summary><p>Capacity depends on daily use, peak demand and available space. Kairos confirms the size during the site visit.</p></details>
@@ -751,7 +765,7 @@ form .half{grid-column:span 1}
 <section id="quote" aria-labelledby="h-quote"><div class="pw"><div class="panel">
   <div class="qgrid">
     <div class="qleft">
-      <h2 id="h-quote">Let’s find the right system for your site.</h2>
+      <h2 id="h-quote">Let’s Find The Right System For Your Site.</h2>
       <p class="lede">Tell us what you need. We’ll call to discuss your requirements and arrange a free site visit before preparing a quote.</p>
       <svg class="qart" id="qart" viewBox="-14 -16 428 300" aria-hidden="true">
         <defs>
@@ -767,7 +781,7 @@ form .half{grid-column:span 1}
       </svg>
     </div>
     <form id="qform" novalidate>
-      <div class="fhead"><h3>Request a callback</h3><p>Fields marked * are required.</p></div>
+      <div class="fhead"><h3>Request A Callback</h3><p>Fields marked * are required.</p></div>
       <div class="fld half"><input id="f-name" name="name" autocomplete="name" placeholder=" "><label for="f-name">Name</label></div>
       <div class="fld half" id="fld-phone"><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+91 00000 00000" aria-describedby="f-phone-err"><label for="f-phone">Phone number *</label><p class="ferr" id="f-phone-err"></p></div>
       <div class="fld half"><input id="f-loc" name="location" autocomplete="address-level2" placeholder=" "><label for="f-loc">Town or city</label></div>
@@ -803,7 +817,7 @@ footer{background:radial-gradient(60% 90% at 50% 0%,rgba(255,160,72,.3),rgba(255
 <footer>
   <div class="wrap fcols">
     <div><a class="brand" href="#top"><img src="img/logo-mark.webp" width="400" height="272" alt="" loading="lazy"><span><b>KAIROS SOLAR</b><small>THERMAL SOLUTIONS</small></span></a><p style="max-width:19em">Hot water and water management solutions for homes and businesses in Kerala.</p><p style="margin-top:12px;color:#fff;font-weight:600;display:flex;gap:16px"><span>Instagram</span><span>Facebook</span></p></div>
-    <div><h3>Explore</h3><ul><li><a href="#paths">Domestic Users</a></li><li><a href="#paths">Commercial Users</a></li><li><a href="#projects">Completed Projects</a></li><li><a href="#numbers">About us</a></li><li><a href="#quote">Contact us</a></li></ul></div>
+    <div><h3>Explore</h3><ul><li><a href="/domestic/">Domestic Users</a></li><li><a href="/commercial/">Commercial Users</a></li><li><a href="/projects/">Completed Projects</a></li><li><a href="/about/">About us</a></li><li><a href="/contact/">Contact us</a></li></ul></div>
     <div><h3>Solutions</h3><ul><li><a href="#heat-pumps">Heat pumps</a></li><li><a href="#solutions">Solar water heaters</a></li><li><a href="#solutions">Pressure boosters</a></li><li><a href="#solutions">Commercial drainage</a></li><li>Download catalogue</li></ul></div>
     <div><h3>Contact Kairos</h3><ul><li><a href="tel:+919895565246">+91 98955 65246</a> / <a href="tel:+917012530688">+91 70125 30688</a></li><li><a href="mailto:thermal@kairossolar.in">thermal@kairossolar.in</a></li><li style="max-width:22em">Building No. 56/B3, Ground floor, opposite Peringazha Temple, North Pipeline Road, HMT, Kalamassery 683503</li></ul></div>
   </div>
@@ -993,15 +1007,15 @@ stepCards.forEach((c, i) => {
   c.addEventListener('click', go); c.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
 });
 setStep(0);
-const navMap = [['#top', 'top'], ['solbtn', 'paths'], ['solbtn', 'heat-pumps'], ['solbtn', 'solutions'], ['solbtn', 'compare'], ['#numbers', 'numbers'], ['#projects', 'projects'], ['#projects', 'how'], ['#projects', 'clients'], ['#numbers', 'service'], ['#numbers', 'partners'], ['#quote', 'faq'], ['#quote', 'quote']]
-  .map(([k, id]) => ({ link: k === 'solbtn' ? document.getElementById('solbtn') : document.querySelector(`#menu>li>a[href="${k}"]`), sec: document.getElementById(id) })).filter(o => o.link && o.sec);
+const navMap = [['#top', 'top'], ['solbtn', 'paths'], ['solbtn', 'heat-pumps'], ['solbtn', 'solutions'], ['solbtn', 'compare'], [null, 'numbers'], ['#projects', 'projects'], ['#projects', 'how'], ['#projects', 'clients'], [null, 'service'], [null, 'partners'], ['#quote', 'faq'], ['#quote', 'quote']]
+  .map(([k, id]) => ({ link: k === 'solbtn' ? document.getElementById('solbtn') : k ? document.querySelector(`#menu>li>a[href="${k}"]`) : null, sec: document.getElementById(id) })).filter(o => o.sec);
 function onScrollUI(y, p) {
   pbar.style.transform = `scaleX(${p})`;
   totop.classList.toggle('show', y > vh * .9);
   howUpdate();
   let cur = navMap[0];
   for (const o of navMap) if (o.sec.getBoundingClientRect().top <= vh * .38) cur = o;
-  for (const o of navMap) o.link.classList.toggle('here', o.link === cur.link);
+  for (const o of navMap) if (o.link) o.link.classList.toggle('here', o.link === cur.link);
 }
 
 // Burger menu (tablet and phone)

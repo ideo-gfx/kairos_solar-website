@@ -148,9 +148,9 @@ main,footer{position:relative;z-index:2}
         <li><a href="/projects">Projects</a></li>
         <li><a href="/about" aria-current="page">About us</a></li>
         <li><a href="/contact">Contact us</a></li>
-        <li class="mcta"><a class="btn btn-main" href="/contact#quote">Get Free Quote</a></li>
+        <li class="mcta"><a class="btn btn-main" href="/contact#quote">Let’s Connect</a></li>
       </ul>
-      <a class="btn btn-main navcta" href="/contact#quote">Get Free Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>
+      <a class="btn btn-main navcta" href="/contact#quote">Let’s Connect <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>
       <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
 </nav></header>
 <main id="top">
@@ -726,6 +726,11 @@ details p{padding:0 56px 18px var(--cp);font-size:15.5px}
 .hcard.short .hphoto::after{background:linear-gradient(90deg,#06265c 0%,rgba(6,38,92,.97) 30%,rgba(8,45,106,.88) 46%,rgba(10,52,120,.55) 62%,rgba(10,52,120,0) 82%),linear-gradient(0deg,rgba(5,26,64,.45),rgba(5,26,64,0) 34%)}
 .hcard.short .htext h1,.hcard.short .htext .lede{text-shadow:0 2px 18px rgba(4,22,56,.45)}
 @media (max-width:1000px){.hcard.short .hphoto::after{background:linear-gradient(0deg,#08275c 0%,rgba(8,39,92,.94) 22%,rgba(8,39,92,.7) 48%,rgba(8,39,92,.2) 75%,rgba(8,39,92,0) 100%)}}
+/* story intro: text, numbers and logos fade up in turn when the section enters view */
+.sstory.reveal{transition:none}.sstory.reveal.out{opacity:1;transform:none}
+.sstory>.sside,.sstory .smain>*,.sstory>.slogos{transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.sstory .smain>h2{transition-delay:.12s}.sstory .smain>.sp{transition-delay:.24s}.sstory .smain>.snums{transition-delay:.36s}.sstory>.slogos{transition-delay:.5s}
+.sstory.out>.sside,.sstory.out .smain>*,.sstory.out>.slogos{opacity:0;transform:translate3d(0,26px,0)}
 /* hero intro: card fades in, then title, text and buttons fade up in turn */
 @keyframes hfade{from{opacity:0}}
 @keyframes hfadeup{from{opacity:0;transform:translate3d(0,22px,0)}}
@@ -743,7 +748,7 @@ details p{padding:0 56px 18px var(--cp);font-size:15.5px}
     <div class="hgrid"><div class="htext">
       <h1 id="h-hero"><span class="hl">Your Hot Water</span> <span class="hl">Partner in Kerala</span></h1>
       <p class="lede">We design, supply, install and service heat pumps, solar water heaters and pumping systems for homes and businesses.</p>
-      <div class="hact"><a class="btn btn-main" href="/contact#quote">Get Free Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a><a class="btn btn-ghost" href="#story">Our story <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a></div>
+      <div class="hact"><a class="btn btn-main" href="/contact#quote">Let’s Connect <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a><a class="btn btn-ghost" href="#story">Our story <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a></div>
     </div></div>
     <a class="scrolldown" id="scrolldown" href="#next" aria-label="Scroll down"><svg viewBox="0 0 24 30" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 6l5 5 5-5"/><path d="M7 13l5 5 5-5"/></svg></a>
   </div>

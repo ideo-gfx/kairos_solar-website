@@ -726,6 +726,16 @@ details p{padding:0 56px 18px var(--cp);font-size:15.5px}
 .hcard.short .hphoto::after{background:linear-gradient(90deg,#06265c 0%,rgba(6,38,92,.97) 30%,rgba(8,45,106,.88) 46%,rgba(10,52,120,.55) 62%,rgba(10,52,120,0) 82%),linear-gradient(0deg,rgba(5,26,64,.45),rgba(5,26,64,0) 34%)}
 .hcard.short .htext h1,.hcard.short .htext .lede{text-shadow:0 2px 18px rgba(4,22,56,.45)}
 @media (max-width:1000px){.hcard.short .hphoto::after{background:linear-gradient(0deg,#08275c 0%,rgba(8,39,92,.94) 22%,rgba(8,39,92,.7) 48%,rgba(8,39,92,.2) 75%,rgba(8,39,92,0) 100%)}}
+/* hero intro: card fades in, then title, text and buttons fade up in turn */
+@keyframes hfade{from{opacity:0}}
+@keyframes hfadeup{from{opacity:0;transform:translate3d(0,22px,0)}}
+@keyframes hsettle{from{transform:scale(1.06)}}
+.hcard.short{animation:hfade 1s ease-out backwards}
+.hcard.short .hphoto img{animation:hsettle 1.8s var(--ease) backwards}
+.hcard.short .hl{animation:hfadeup 1.2s var(--ease) backwards;animation-delay:.45s}
+.hcard.short .hl+.hl{animation-delay:.65s}
+.hcard.short .lede{animation:hfadeup 1.2s var(--ease) backwards;animation-delay:.9s}
+.hcard.short .hact{animation:hfadeup 1.2s var(--ease) backwards;animation-delay:1.1s}
 </style>
 <section class="hero" aria-labelledby="h-hero">
   <div class="hcard short">

@@ -731,6 +731,16 @@ details p{padding:0 56px 18px var(--cp);font-size:15.5px}
 .sstory>.sside,.sstory .smain>*,.sstory>.slogos{transition:opacity 1s var(--ease),transform 1s var(--ease)}
 .sstory .smain>h2{transition-delay:.12s}.sstory .smain>.sp{transition-delay:.24s}.sstory .smain>.snums{transition-delay:.36s}.sstory>.slogos{transition-delay:.5s}
 .sstory.out>.sside,.sstory.out .smain>*,.sstory.out>.slogos{opacity:0;transform:translate3d(0,26px,0)}
+/* milestones intro: heading fades up, then the cards appear one by one */
+#milestones .shead.reveal{transition:none}#milestones .shead.reveal.out{opacity:1;transform:none}
+#milestones .shead h2,#milestones .shead .lede{transition:opacity 1s var(--ease),transform 1s var(--ease)}
+#milestones .shead .lede{transition-delay:.15s}
+#milestones .shead.out h2,#milestones .shead.out .lede{opacity:0;transform:translate3d(0,26px,0)}
+@keyframes mspop{from{opacity:0;transform:translate3d(0,48px,0) scale(.94)}}
+#milestones .mslist:not(.out)>.mcard{animation:mspop .9s var(--ease) backwards;animation-delay:.1s}
+#milestones .mslist:not(.out)>.mcard:nth-child(2){animation-delay:.34s}
+#milestones .mslist:not(.out)>.mcard:nth-child(3){animation-delay:.58s}
+#milestones .mslist:not(.out)>.mcard:nth-child(4){animation-delay:.82s}
 /* hero intro: card fades in, then title, text and buttons fade up in turn */
 @keyframes hfade{from{opacity:0}}
 @keyframes hfadeup{from{opacity:0;transform:translate3d(0,22px,0)}}
